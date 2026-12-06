@@ -28,7 +28,7 @@ jobs:
           node-version: '24'
 
       - name: Install dependencies
-        run: npm install --no-audit --no-fund
+        run: npm install --no-audit --no-fund --legacy-peer-deps
 
       - name: Refresh open jobs JSON snapshot and sitemap
         run: npx tsx server/scripts/exportFeedSnapshot.ts
