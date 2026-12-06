@@ -1,0 +1,38 @@
+name: Daily Sarkari Jobs JSON Sync
+
+on:
+  schedule:
+    # Runs every day at 06:00 IST (00:30 UTC)
+    - cron: '30 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-jobs-json:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+
+      - name: Run feed sync and export public JSON snapshot
+        run: npx tsx server/scripts/exportFeedSnapshot.ts
+
+      - name: Commit updated JSON feed if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/feeds/jobs.json public/sitemap.xml
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: daily government jobs feed refresh"
+            git push
+          fi

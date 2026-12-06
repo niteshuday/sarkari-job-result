@@ -1,0 +1,6 @@
+{
+  "name": "Bharat Sarkari Jobs Portal",
+  "description": "Modern Glassmorphism Government Jobs Portal for latest Sarkari jobs, admit cards, results, answer keys, syllabus, and admissions with daily auto-sync and admin management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

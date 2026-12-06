@@ -1,0 +1,1006 @@
+{
+  "generatedAt": "2026-12-06T07:27:57.658Z",
+  "portal": "Bharat Sarkari Jobs Portal",
+  "counts": {
+    "jobs": 17,
+    "admitCards": 6,
+    "results": 6,
+    "answerKeys": 4
+  },
+  "expiredJobsCount": 1,
+  "jobs": [
+    {
+      "id": "feed-job-delhi-police-constable-2026",
+      "title": "SSC Delhi Police Constable (Executive) & Head Constable 2026",
+      "departmentName": "Delhi Police / Staff Selection Commission",
+      "advtNumber": "SSC/DP-CONST/2026",
+      "applicationStartDate": "2026-12-04",
+      "lastDateToApply": "2027-01-16",
+      "examDate": "March 2027",
+      "salaryDetails": "Pay Level 3 (Rs. 21,700 - 69,100)",
+      "totalVacancies": 7547,
+      "jobLocation": "New Delhi / NCR",
+      "state": "Delhi",
+      "officialNotificationPdf": "https://ssc.gov.in/",
+      "applyOnlineLink": "https://ssc.gov.in/",
+      "category": "Police Jobs",
+      "qualifications": [
+        "12th Pass Jobs",
+        "Police Jobs",
+        "SSC Jobs"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 25,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "As per Delhi Police Rules"
+      },
+      "shortDescription": "Male and Female Constable (Executive) recruitment in Delhi Police through Computer-Based Examination & PE&MT.",
+      "sourcePortal": "SSC Recruitment Notice Feed",
+      "isTrending": true,
+      "slug": "ssc-delhi-police-constable-executive-head-constable-2026-ssc-dp-const-2026",
+      "createdAt": "2026-12-06T07:27:57.330Z"
+    },
+    {
+      "id": "feed-job-afcat-01-2027",
+      "title": "Indian Air Force AFCAT 01/2027 Flying & Ground Duty Officers",
+      "departmentName": "Indian Air Force (Ministry of Defence)",
+      "advtNumber": "IAF/AFCAT/01-2027",
+      "applicationStartDate": "2026-12-01",
+      "lastDateToApply": "2026-12-31",
+      "examDate": "February 2027",
+      "salaryDetails": "Flying Officer Level 10 (Rs. 56,100 - 1,77,500 + MSP)",
+      "totalVacancies": 336,
+      "jobLocation": "Air Force Academy Dundigal & Stations",
+      "state": "All India",
+      "officialNotificationPdf": "https://afcat.cdac.in/",
+      "applyOnlineLink": "https://afcat.cdac.in/",
+      "category": "Defence Jobs",
+      "qualifications": [
+        "Graduates",
+        "Engineers",
+        "Defence Jobs"
+      ],
+      "ageLimit": {
+        "minAge": 20,
+        "maxAge": 26,
+        "relaxationScSt": "As per IAF Rules",
+        "relaxationObc": "As per IAF Rules",
+        "relaxationPwd": "Not Applicable"
+      },
+      "shortDescription": "Commissioned Officer entries in Flying Branch, Ground Duty (Technical & Non-Technical), and NCC Special Entry.",
+      "sourcePortal": "Indian Air Force Feed",
+      "isTrending": false,
+      "slug": "indian-air-force-afcat-01-2027-flying-ground-duty-officers-iaf-afcat-01-2027",
+      "createdAt": "2026-12-06T07:27:57.330Z"
+    },
+    {
+      "id": "feed-job-bpsc-71st-2026",
+      "title": "BPSC 71st Combined Competitive & Block Officer Recruitment 2026",
+      "departmentName": "Bihar Public Service Commission (BPSC)",
+      "advtNumber": "BPSC/ADVT-71/2026",
+      "applicationStartDate": "2026-12-02",
+      "lastDateToApply": "2027-01-14",
+      "examDate": "Prelims: February 2027",
+      "salaryDetails": "Pay Level 7 to Level 9 (Rs. 44,900 - 1,42,400)",
+      "totalVacancies": 1964,
+      "jobLocation": "Patna & Districts Across Bihar",
+      "state": "Bihar",
+      "officialNotificationPdf": "https://www.bpsc.bih.nic.in/",
+      "applyOnlineLink": "https://onlinebpsc.bihar.gov.in/",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "Graduates",
+        "State Government Jobs"
+      ],
+      "ageLimit": {
+        "minAge": 20,
+        "maxAge": 37,
+        "relaxationScSt": "5 Years (Bihar Domicile)",
+        "relaxationObc": "3 Years (BC/EBC Bihar)",
+        "relaxationPwd": "10 Years (As per State Rules)"
+      },
+      "shortDescription": "Sub-Divisional Officer, Deputy Superintendent of Police, Revenue Officer, and District Commandant vacancies.",
+      "sourcePortal": "State PSC Aggregated Adapter",
+      "isTrending": false,
+      "slug": "bpsc-71st-combined-competitive-block-officer-recruitment-2026-bpsc-advt-71-2026",
+      "createdAt": "2026-12-06T07:27:57.330Z"
+    },
+    {
+      "id": "feed-job-rbi-assistant-2026",
+      "title": "Reserve Bank of India (RBI) Assistant & Grade-B Officer Recruitment",
+      "departmentName": "Reserve Bank of India (RBI)",
+      "advtNumber": "RBI/ASST/2026-27",
+      "applicationStartDate": "2026-12-03",
+      "lastDateToApply": "2026-12-29",
+      "examDate": "Prelims: January 2027",
+      "salaryDetails": "Rs. 47,849/month Gross Emoluments",
+      "totalVacancies": 540,
+      "jobLocation": "RBI Regional Offices Across India",
+      "state": "Maharashtra",
+      "officialNotificationPdf": "https://opportunities.rbi.org.in/",
+      "applyOnlineLink": "https://opportunities.rbi.org.in/",
+      "category": "Banking Jobs",
+      "qualifications": [
+        "Graduates",
+        "Banking Jobs"
+      ],
+      "ageLimit": {
+        "minAge": 20,
+        "maxAge": 28,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Bachelor Degree holders with 50% marks invited for RBI Assistant positions across 17 regional offices.",
+      "sourcePortal": "IBPS / RBI Feed",
+      "isTrending": true,
+      "slug": "reserve-bank-of-india-rbi-assistant-grade-b-officer-recruitment-rbi-asst-2026-27",
+      "createdAt": "2026-12-06T07:27:57.330Z"
+    },
+    {
+      "id": "feed-job-rrb-group-d-2026",
+      "title": "RRB Group D (Level-1 Track Maintainer & Assistant) Recruitment 2026",
+      "departmentName": "Railway Recruitment Board (RRB)",
+      "advtNumber": "RRC CEN 07/2026",
+      "applicationStartDate": "2026-12-04",
+      "lastDateToApply": "2027-01-22",
+      "examDate": "March 2027 (CBT + PET)",
+      "salaryDetails": "Pay Level 1 (Rs. 18,000 - 56,900 + Allowances)",
+      "totalVacancies": 32438,
+      "jobLocation": "16 Railway Zones Across India",
+      "state": "All India",
+      "officialNotificationPdf": "https://indianrailways.gov.in/",
+      "applyOnlineLink": "https://www.rrbapply.gov.in/",
+      "category": "Railway Jobs",
+      "qualifications": [
+        "10th Pass Jobs",
+        "Railway Jobs"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 33,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Level-1 posts including Track Maintainer Grade-IV, Helper/Assistant in Electrical, Mechanical, and S&T Departments.",
+      "sourcePortal": "RRB Official Feed",
+      "isTrending": true,
+      "slug": "rrb-group-d-level-1-track-maintainer-assistant-recruitment-2026-rrc-cen-07-2026",
+      "createdAt": "2026-12-06T07:27:57.330Z"
+    },
+    {
+      "id": "feed-job-drdo-ceptam-2026",
+      "title": "DRDO Apprentice & Junior Research Fellow (JRF) Recruitment",
+      "departmentName": "Defence Research & Development Organisation (DRDO)",
+      "advtNumber": "DRDO/CEPTAM/2026-JRF",
+      "applicationStartDate": "2026-12-05",
+      "lastDateToApply": "2027-01-09",
+      "examDate": "Screening / Interview: Feb 2027",
+      "salaryDetails": "Rs. 37,000/month + HRA (JRF)",
+      "totalVacancies": 640,
+      "jobLocation": "Delhi, Hyderabad, Pune & Bengaluru Labs",
+      "state": "Delhi",
+      "officialNotificationPdf": "https://www.drdo.gov.in/careers",
+      "applyOnlineLink": "https://www.drdo.gov.in/careers",
+      "category": "Defence Jobs",
+      "qualifications": [
+        "Engineers",
+        "Diploma Holders",
+        "Defence Jobs"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 28,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "As per Government Rules"
+      },
+      "shortDescription": "Engineering Graduates and Diploma Technicians invited for Defence R&D laboratories under DRDO.",
+      "sourcePortal": "National Career Service Govt Feed",
+      "isTrending": false,
+      "slug": "drdo-apprentice-junior-research-fellow-jrf-recruitment-drdo-ceptam-2026-jrf",
+      "createdAt": "2026-12-06T07:27:57.330Z"
+    },
+    {
+      "id": "feed-job-ssc-phase-14",
+      "title": "SSC Selection Post Phase-XIV Matric to Graduate Recruitment",
+      "departmentName": "Staff Selection Commission (SSC)",
+      "advtNumber": "SSC/PHASE-XIV/2026",
+      "applicationStartDate": "2026-12-05",
+      "lastDateToApply": "2027-01-18",
+      "examDate": "April 2027",
+      "salaryDetails": "Pay Level 1 to Level 6 (Rs. 18,000 - 1,12,400)",
+      "totalVacancies": 2890,
+      "jobLocation": "Regional SSC Offices Nationwide",
+      "state": "All India",
+      "officialNotificationPdf": "https://ssc.gov.in/",
+      "applyOnlineLink": "https://ssc.gov.in/",
+      "category": "SSC Jobs",
+      "qualifications": [
+        "10th Pass Jobs",
+        "12th Pass Jobs",
+        "Graduates",
+        "SSC Jobs"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Multi-level Selection Post vacancies across Central Ministries for 10th, 12th, and Graduate applicants.",
+      "sourcePortal": "SSC Recruitment Notice Feed",
+      "isTrending": true,
+      "slug": "ssc-selection-post-phase-xiv-matric-to-graduate-recruitment-ssc-phase-xiv-2026",
+      "createdAt": "2026-12-06T07:27:57.330Z"
+    },
+    {
+      "id": "job-ssc-cgl-2026",
+      "slug": "ssc-combined-graduate-level-cgl-2026-advt-2026-cgl",
+      "title": "SSC Combined Graduate Level (CGL) Examination 2026",
+      "departmentName": "Staff Selection Commission (SSC)",
+      "advtNumber": "F.No. HQ-PPI03/2026-CGL",
+      "applicationStartDate": "2026-12-02",
+      "lastDateToApply": "2027-01-08",
+      "examDate": "Tier-I: March 2027",
+      "salaryDetails": "Pay Level 4 to Level 8 (Rs. 25,500 - 1,51,100)",
+      "totalVacancies": 17727,
+      "jobLocation": "All India Ministries & Departments",
+      "state": "All India",
+      "officialNotificationPdf": "https://ssc.gov.in/",
+      "applyOnlineLink": "https://ssc.gov.in/",
+      "category": "SSC Jobs",
+      "qualifications": [
+        "Graduates",
+        "SSC Jobs"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 32,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Recruitment for Group B and Group C posts including Assistant Section Officer, Income Tax Inspector, Sub-Inspector CBI, and Junior Statistical Officer.",
+      "sourcePortal": "SSC Official Portal",
+      "isTrending": true,
+      "createdAt": "2026-12-05T07:30:00.000Z"
+    },
+    {
+      "id": "job-rrb-ntpc-2026",
+      "slug": "rrb-ntpc-graduate-undergraduate-recruitment-cen-05-2026",
+      "title": "RRB NTPC Graduate & Undergraduate Recruitment 2026",
+      "departmentName": "Railway Recruitment Board (RRB)",
+      "advtNumber": "CEN 05/2026",
+      "applicationStartDate": "2026-12-01",
+      "lastDateToApply": "2027-01-12",
+      "examDate": "CBT-1: February 2027",
+      "salaryDetails": "Pay Level 2 to Level 6 (Rs. 19,900 - 35,400)",
+      "totalVacancies": 11558,
+      "jobLocation": "21 RRB Zones Across India",
+      "state": "All India",
+      "officialNotificationPdf": "https://indianrailways.gov.in/",
+      "applyOnlineLink": "https://www.rrbapply.gov.in/",
+      "category": "Railway Jobs",
+      "qualifications": [
+        "12th Pass Jobs",
+        "Graduates",
+        "Railway Jobs"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 33,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Non-Technical Popular Categories recruitment for Station Master, Goods Train Manager, Chief Commercial cum Ticket Supervisor, and Junior Clerk.",
+      "sourcePortal": "RRB Official Feed",
+      "isTrending": true,
+      "createdAt": "2026-12-04T09:00:00.000Z"
+    },
+    {
+      "id": "job-upsc-cse-2026",
+      "slug": "upsc-civil-services-preliminary-examination-2026",
+      "title": "UPSC Engineering Services & Combined Geo-Scientist 2026",
+      "departmentName": "Union Public Service Commission (UPSC)",
+      "advtNumber": "Exam Notice No. 02/2026-ENGG",
+      "applicationStartDate": "2026-11-26",
+      "lastDateToApply": "2026-12-18",
+      "examDate": "14 February 2027",
+      "salaryDetails": "Pay Level 10 (Rs. 56,100 - 1,77,500)",
+      "totalVacancies": 457,
+      "jobLocation": "New Delhi & Central Engineering Cadres",
+      "state": "Delhi",
+      "officialNotificationPdf": "https://upsc.gov.in/",
+      "applyOnlineLink": "https://upsconline.nic.in/",
+      "category": "UPSC Jobs",
+      "qualifications": [
+        "Engineers",
+        "Graduates",
+        "UPSC Jobs"
+      ],
+      "ageLimit": {
+        "minAge": 21,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Recruitment to Indian Railway Management Service, Central Engineering Service, Military Engineer Services, and Central Power Engineering Service.",
+      "sourcePortal": "UPSC Official Portal",
+      "isTrending": true,
+      "createdAt": "2026-12-03T10:15:00.000Z"
+    },
+    {
+      "id": "job-ibps-so-2026",
+      "slug": "ibps-specialist-officer-crp-spl-xvi-2026",
+      "title": "IBPS Specialist Officer (CRP SPL-XVI) & Clerk Recruitment",
+      "departmentName": "Institute of Banking Personnel Selection (IBPS)",
+      "advtNumber": "IBPS/CRP-SPL/2026-27",
+      "applicationStartDate": "2026-11-22",
+      "lastDateToApply": "2026-12-10",
+      "examDate": "Prelims: 28 December 2026",
+      "salaryDetails": "JMGS-I Scale (Rs. 48,480 - 85,920)",
+      "totalVacancies": 6128,
+      "jobLocation": "Public Sector Banks Nationwide",
+      "state": "All India",
+      "officialNotificationPdf": "https://www.ibps.in/",
+      "applyOnlineLink": "https://www.ibps.in/",
+      "category": "Banking Jobs",
+      "qualifications": [
+        "Graduates",
+        "Engineers",
+        "Banking Jobs"
+      ],
+      "ageLimit": {
+        "minAge": 20,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Specialist Officers (IT Officer, Agricultural Field Officer, Law Officer, HR/Personnel Officer) across 11 participating Public Sector Banks.",
+      "sourcePortal": "IBPS Portal",
+      "isTrending": true,
+      "createdAt": "2026-12-02T11:00:00.000Z"
+    },
+    {
+      "id": "job-up-police-si-2026",
+      "slug": "upprpb-police-sub-inspector-constable-2026",
+      "title": "UP Police Sub-Inspector & PAC Platoon Commander 2026",
+      "departmentName": "Uttar Pradesh Police Recruitment & Promotion Board",
+      "advtNumber": "PRPB-1-2026/SI",
+      "applicationStartDate": "2026-11-28",
+      "lastDateToApply": "2026-12-28",
+      "examDate": "February 2027",
+      "salaryDetails": "Pay Band Rs. 35,400 - 1,12,400 (Level 6)",
+      "totalVacancies": 4543,
+      "jobLocation": "Uttar Pradesh",
+      "state": "Uttar Pradesh",
+      "officialNotificationPdf": "https://uppbpb.gov.in/",
+      "applyOnlineLink": "https://uppbpb.gov.in/",
+      "category": "Police Jobs",
+      "qualifications": [
+        "Graduates",
+        "Police Jobs",
+        "State Government Jobs"
+      ],
+      "ageLimit": {
+        "minAge": 21,
+        "maxAge": 28,
+        "relaxationScSt": "5 Years (UP Domicile)",
+        "relaxationObc": "5 Years (UP Domicile)",
+        "relaxationPwd": "As per State Govt Rules"
+      },
+      "shortDescription": "Direct recruitment for Sub-Inspector (Civil Police), Platoon Commander PAC, and Fire Service Second Officer in Uttar Pradesh.",
+      "sourcePortal": "UPPRPB State Portal",
+      "isTrending": true,
+      "createdAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "job-indian-navy-ssr-2026",
+      "slug": "indian-navy-agniveer-ssr-mr-01-2027-batch",
+      "title": "Indian Navy Agniveer SSR & MR (01/2027 Batch)",
+      "departmentName": "Indian Navy (Ministry of Defence)",
+      "advtNumber": "NAVY/AGNIVEER/01-2027",
+      "applicationStartDate": "2026-12-03",
+      "lastDateToApply": "2026-12-24",
+      "examDate": "January 2027 (INET CBT)",
+      "salaryDetails": "Rs. 30,000 - 40,000 + Seva Nidhi Package",
+      "totalVacancies": 3200,
+      "jobLocation": "Naval Commands Across India",
+      "state": "All India",
+      "officialNotificationPdf": "https://www.joinindiannavy.gov.in/",
+      "applyOnlineLink": "https://agniveernavy.cdac.in/",
+      "category": "Defence Jobs",
+      "qualifications": [
+        "10th Pass Jobs",
+        "12th Pass Jobs",
+        "Defence Jobs"
+      ],
+      "ageLimit": {
+        "minAge": 17,
+        "maxAge": 21,
+        "relaxationScSt": "As per Defence Recruitment Rules",
+        "relaxationObc": "As per Defence Recruitment Rules",
+        "relaxationPwd": "Not Applicable for Combatant Trades"
+      },
+      "shortDescription": "Unmarried male and female candidates invited for Senior Secondary Recruit (10+2) and Matric Recruit (10th Pass) Naval entries.",
+      "sourcePortal": "Join Indian Navy",
+      "isTrending": false,
+      "createdAt": "2026-12-04T14:20:00.000Z"
+    },
+    {
+      "id": "job-isro-icrb-2026",
+      "slug": "isro-scientist-engineer-sc-diploma-technical-assistant-2026",
+      "title": "ISRO Scientist/Engineer SC & Technical Assistant Recruitment",
+      "departmentName": "Indian Space Research Organisation (ISRO)",
+      "advtNumber": "ISRO:ICRB:03(EMC):2026",
+      "applicationStartDate": "2026-11-25",
+      "lastDateToApply": "2026-12-22",
+      "examDate": "January 2027",
+      "salaryDetails": "Pay Level 7 to Level 10 (Rs. 44,900 - 1,77,500)",
+      "totalVacancies": 384,
+      "jobLocation": "Bengaluru, Thiruvananthapuram & Sriharikota",
+      "state": "Karnataka",
+      "officialNotificationPdf": "https://www.isro.gov.in/Careers.html",
+      "applyOnlineLink": "https://www.isro.gov.in/Careers.html",
+      "category": "Engineers",
+      "qualifications": [
+        "Engineers",
+        "Diploma Holders"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "B.E./B.Tech graduates in Electronics, Mechanical, Computer Science and Diploma holders in Engineering for ISRO Centres.",
+      "sourcePortal": "ISRO ICRB",
+      "isTrending": false,
+      "createdAt": "2026-11-25T10:00:00.000Z"
+    },
+    {
+      "id": "job-rrb-alp-technician-2026",
+      "slug": "rrb-technician-grade-i-iii-iti-diploma-2026",
+      "title": "RRB Technician Grade-I Signal & Grade-III Recruitment 2026",
+      "departmentName": "Railway Recruitment Board (RRB)",
+      "advtNumber": "CEN 06/2026",
+      "applicationStartDate": "2026-11-18",
+      "lastDateToApply": "2026-12-19",
+      "examDate": "February 2027",
+      "salaryDetails": "Level 2 & Level 5 (Rs. 19,900 - 29,200 + Allowances)",
+      "totalVacancies": 14298,
+      "jobLocation": "All Railway Zones",
+      "state": "All India",
+      "officialNotificationPdf": "https://indianrailways.gov.in/",
+      "applyOnlineLink": "https://www.rrbapply.gov.in/",
+      "category": "Railway Jobs",
+      "qualifications": [
+        "10th Pass Jobs",
+        "Diploma Holders",
+        "Engineers",
+        "Railway Jobs"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 36,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Recruitment for Technician Grade-I Signal (Diploma/Engineering) and Technician Grade-III (10th + ITI) across Indian Railways.",
+      "sourcePortal": "RRB Official Feed",
+      "isTrending": true,
+      "createdAt": "2026-11-21T08:30:00.000Z"
+    },
+    {
+      "id": "job-maha-metro-diploma-2026",
+      "slug": "maharashtra-psc-state-engineering-junior-engineer-2026",
+      "title": "MPSC Maharashtra Junior Engineer & State Services 2026",
+      "departmentName": "Maharashtra Public Service Commission (MPSC)",
+      "advtNumber": "MPSC/ADVT-18/2026",
+      "applicationStartDate": "2026-11-29",
+      "lastDateToApply": "2026-12-30",
+      "examDate": "March 2027",
+      "salaryDetails": "Pay Matrix S-14 (Rs. 38,600 - 1,22,800)",
+      "totalVacancies": 1245,
+      "jobLocation": "Mumbai, Pune, Nagpur & Across Maharashtra",
+      "state": "Maharashtra",
+      "officialNotificationPdf": "https://mpsc.gov.in/",
+      "applyOnlineLink": "https://mpsconline.gov.in/",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "Engineers",
+        "Diploma Holders",
+        "Graduates",
+        "State Government Jobs"
+      ],
+      "ageLimit": {
+        "minAge": 19,
+        "maxAge": 38,
+        "relaxationScSt": "5 Years (Backward Classes)",
+        "relaxationObc": "3 Years (Reserved Categories)",
+        "relaxationPwd": "Up to 45 Years (As per State Rules)"
+      },
+      "shortDescription": "Civil, Electrical, and Mechanical Junior Engineers along with State Administrative Gazetted Officer vacancies under Govt of Maharashtra.",
+      "sourcePortal": "MPSC Official Portal",
+      "isTrending": false,
+      "createdAt": "2026-12-01T12:00:00.000Z"
+    },
+    {
+      "id": "job-india-post-gds-2026",
+      "slug": "india-post-gramin-dak-sevak-gds-10th-pass-2026",
+      "title": "India Post Gramin Dak Sevak (GDS) Circle Recruitment 2026",
+      "departmentName": "Department of Posts (Ministry of Communications)",
+      "advtNumber": "DOP/GDS/CYCLE-VIII/2026",
+      "applicationStartDate": "2026-12-04",
+      "lastDateToApply": "2027-01-05",
+      "examDate": "Merit-Based (10th Marks)",
+      "salaryDetails": "TRCA Rs. 12,000 - 29,380",
+      "totalVacancies": 24500,
+      "jobLocation": "23 Postal Circles Across India",
+      "state": "All India",
+      "officialNotificationPdf": "https://indiapostgdsonline.gov.in/",
+      "applyOnlineLink": "https://indiapostgdsonline.gov.in/",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "10th Pass Jobs",
+        "State Government Jobs"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 40,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Branch Postmaster (BPM) and Assistant Branch Postmaster (ABPM) openings for 10th pass candidates with local language proficiency.",
+      "sourcePortal": "India Post Portal",
+      "isTrending": true,
+      "createdAt": "2026-12-05T05:00:00.000Z"
+    }
+  ],
+  "admitCards": [
+    {
+      "id": "feed-ac-ssc-gd-pet",
+      "slug": "ssc-cpo-si-paper-ii-admit-card-2026",
+      "examName": "SSC CPO Sub-Inspector Paper-II Admit Card 2026",
+      "organization": "Staff Selection Commission",
+      "category": "Police Jobs",
+      "releaseDate": "2026-12-06",
+      "examDate": "29 December 2026",
+      "downloadUrl": "https://ssc.gov.in/",
+      "officialSiteUrl": "https://ssc.gov.in/",
+      "status": "available",
+      "createdAt": "2026-12-06T07:27:57.330Z"
+    },
+    {
+      "id": "feed-ac-ibps-clerk",
+      "slug": "ibps-clerk-mains-admit-card-sync-2026",
+      "examName": "IBPS Clerk / CSA CRP-XVI Mains Call Letter",
+      "organization": "IBPS",
+      "category": "Banking Jobs",
+      "releaseDate": "2026-12-06",
+      "examDate": "27 December 2026",
+      "downloadUrl": "https://www.ibps.in/",
+      "officialSiteUrl": "https://www.ibps.in/",
+      "status": "available",
+      "createdAt": "2026-12-06T07:27:57.330Z"
+    },
+    {
+      "id": "ac-1",
+      "slug": "ssc-chsl-tier-ii-admit-card-2026",
+      "examName": "SSC CHSL (10+2) Tier-II Examination Admit Card 2026",
+      "organization": "Staff Selection Commission",
+      "category": "SSC Jobs",
+      "releaseDate": "2026-12-04",
+      "examDate": "14 December 2026",
+      "downloadUrl": "https://ssc.gov.in/",
+      "officialSiteUrl": "https://ssc.gov.in/",
+      "status": "available",
+      "createdAt": "2026-12-04T09:00:00.000Z"
+    },
+    {
+      "id": "ac-2",
+      "slug": "ibps-po-interview-call-letter-2026",
+      "examName": "IBPS PO/MT CRP-XV Phase-III Interview Call Letter",
+      "organization": "IBPS",
+      "category": "Banking Jobs",
+      "releaseDate": "2026-12-03",
+      "examDate": "18-24 December 2026",
+      "downloadUrl": "https://www.ibps.in/",
+      "officialSiteUrl": "https://www.ibps.in/",
+      "status": "available",
+      "createdAt": "2026-12-03T10:00:00.000Z"
+    },
+    {
+      "id": "ac-3",
+      "slug": "rrb-je-cbt-2-city-intimation-admit-card-2026",
+      "examName": "RRB Junior Engineer (JE) CBT-2 E-Call Letter & Exam City",
+      "organization": "Railway Recruitment Board",
+      "category": "Railway Jobs",
+      "releaseDate": "2026-12-02",
+      "examDate": "21 December 2026",
+      "downloadUrl": "https://www.rrbapply.gov.in/",
+      "officialSiteUrl": "https://indianrailways.gov.in/",
+      "status": "available",
+      "createdAt": "2026-12-02T11:30:00.000Z"
+    },
+    {
+      "id": "ac-4",
+      "slug": "upsc-cds-i-admit-card-upcoming-2027",
+      "examName": "UPSC Combined Defence Services (CDS-I) Admit Card",
+      "organization": "UPSC",
+      "category": "Defence Jobs",
+      "releaseDate": "2026-12-20",
+      "examDate": "January 2027",
+      "downloadUrl": "https://upsconline.nic.in/",
+      "officialSiteUrl": "https://upsc.gov.in/",
+      "status": "upcoming",
+      "createdAt": "2026-12-01T12:00:00.000Z"
+    }
+  ],
+  "results": [
+    {
+      "id": "feed-res-ibps-rrb-po",
+      "slug": "ibps-rrb-officer-scale-i-mains-result-2026",
+      "examName": "IBPS RRB Officer Scale-I, II & III Mains Result 2026",
+      "organization": "IBPS",
+      "category": "Banking Jobs",
+      "resultDate": "2026-12-06",
+      "resultType": "Mains Scorecard & Interview Shortlist",
+      "downloadUrl": "https://www.ibps.in/",
+      "cutoffNotes": "State-wise Cut-off Released",
+      "createdAt": "2026-12-06T07:27:57.330Z"
+    },
+    {
+      "id": "feed-res-upsc-capf",
+      "slug": "upsc-capf-assistant-commandant-written-result-2026",
+      "examName": "UPSC CAPF (AC) Written Exam Merit List 2026",
+      "organization": "Union Public Service Commission",
+      "category": "Police Jobs",
+      "resultDate": "2026-12-06",
+      "resultType": "PET/PST Shortlist PDF",
+      "downloadUrl": "https://upsc.gov.in/",
+      "cutoffNotes": "Physical Standards Test Schedule Attached",
+      "createdAt": "2026-12-06T07:27:57.330Z"
+    },
+    {
+      "id": "res-1",
+      "slug": "ssc-mts-havaldar-final-result-2026",
+      "examName": "SSC MTS & Havaldar (CBIC & CBN) Final Merit List 2026",
+      "organization": "Staff Selection Commission",
+      "category": "SSC Jobs",
+      "resultDate": "2026-12-05",
+      "resultType": "Final Merit List & Cut-off",
+      "downloadUrl": "https://ssc.gov.in/",
+      "cutoffNotes": "UR: 138.5 | OBC: 134.2 | SC: 126.0",
+      "createdAt": "2026-12-05T07:00:00.000Z"
+    },
+    {
+      "id": "res-2",
+      "slug": "sbi-clerk-junior-associate-mains-result-2026",
+      "examName": "SBI Junior Associate (Customer Support & Sales) Mains Result",
+      "organization": "State Bank of India",
+      "category": "Banking Jobs",
+      "resultDate": "2026-12-03",
+      "resultType": "Mains Scorecard & Roll Numbers",
+      "downloadUrl": "https://sbi.co.in/careers",
+      "cutoffNotes": "State-wise Cut-off PDF Released",
+      "createdAt": "2026-12-03T15:00:00.000Z"
+    },
+    {
+      "id": "res-3",
+      "slug": "upsc-nda-na-ii-written-result-2026",
+      "examName": "UPSC NDA & NA (II) Written Examination Result 2026",
+      "organization": "Union Public Service Commission",
+      "category": "Defence Jobs",
+      "resultDate": "2026-11-29",
+      "resultType": "Qualified Roll Numbers for SSB",
+      "downloadUrl": "https://upsc.gov.in/",
+      "cutoffNotes": "SSB Interview Registration Open",
+      "createdAt": "2026-11-29T16:00:00.000Z"
+    },
+    {
+      "id": "res-4",
+      "slug": "rrb-alp-cbt-1-scorecard-result-2026",
+      "examName": "RRB Assistant Loco Pilot (ALP) CBT-1 Normalized Result",
+      "organization": "Railway Recruitment Board",
+      "category": "Railway Jobs",
+      "resultDate": "2026-11-27",
+      "resultType": "CBT-1 Shortlist for CBT-2",
+      "downloadUrl": "https://www.rrbapply.gov.in/",
+      "cutoffNotes": "Zone-wise Normalized Cut-off Available",
+      "createdAt": "2026-11-27T12:00:00.000Z"
+    }
+  ],
+  "answerKeys": [
+    {
+      "id": "feed-ak-ssc-steno",
+      "slug": "ssc-stenographer-grade-c-d-cbt-answer-key-2026",
+      "examName": "SSC Stenographer Grade C & D CBT Response Sheet & Key",
+      "organization": "Staff Selection Commission",
+      "examDate": "01 December 2026",
+      "releaseDate": "2026-12-06",
+      "objectionLastDate": "2026-12-14",
+      "downloadUrl": "https://ssc.gov.in/",
+      "createdAt": "2026-12-06T07:27:57.330Z"
+    },
+    {
+      "id": "ak-1",
+      "slug": "ssc-je-paper-ii-provisional-answer-key-2026",
+      "examName": "SSC Junior Engineer (Civil/Mech/Elec) Paper-II Answer Key",
+      "organization": "Staff Selection Commission",
+      "examDate": "28 November 2026",
+      "releaseDate": "2026-12-04",
+      "objectionLastDate": "2026-12-11",
+      "downloadUrl": "https://ssc.gov.in/",
+      "createdAt": "2026-12-04T11:00:00.000Z"
+    },
+    {
+      "id": "ak-2",
+      "slug": "ctet-december-2026-official-answer-key",
+      "examName": "CBSE CTET Paper I & Paper II Official Answer Key",
+      "organization": "CBSE",
+      "examDate": "24 November 2026",
+      "releaseDate": "2026-12-02",
+      "objectionLastDate": "2026-12-09",
+      "downloadUrl": "https://ctet.nic.in/",
+      "createdAt": "2026-12-02T10:00:00.000Z"
+    },
+    {
+      "id": "ak-3",
+      "slug": "rpf-sub-inspector-cbt-answer-key-2026",
+      "examName": "RPF Sub-Inspector (Exe) CBT Response Sheet & Key",
+      "organization": "Railway Protection Force / RRB",
+      "examDate": "19 November 2026",
+      "releaseDate": "2026-11-30",
+      "objectionLastDate": "2026-12-07",
+      "downloadUrl": "https://www.rrbapply.gov.in/",
+      "createdAt": "2026-11-30T14:00:00.000Z"
+    }
+  ],
+  "syllabus": [
+    {
+      "id": "syl-1",
+      "slug": "upsc-cse-prelims-mains-syllabus-pdf",
+      "examName": "UPSC Civil Services (IAS/IPS) Prelims & Mains Syllabus",
+      "organization": "Union Public Service Commission",
+      "examPattern": "Prelims (GS + CSAT) + Mains (9 Papers) + Interview",
+      "subjectsSummary": "Indian Polity, Economy, History, Geography, Science & Tech, Ethics, Essay & Optional Subject.",
+      "pdfUrl": "https://upsc.gov.in/examinations/revised-syllabus-scheme",
+      "updatedYear": 2026
+    },
+    {
+      "id": "syl-2",
+      "slug": "ssc-cgl-tier-1-2-revised-syllabus-pdf",
+      "examName": "SSC CGL Tier-I & Tier-II Revised Syllabus & Pattern",
+      "organization": "Staff Selection Commission",
+      "examPattern": "Tier-I (100 Q / 200 Marks) + Tier-II (Mathematical, Reasoning, English, GA, Computer)",
+      "subjectsSummary": "Quantitative Aptitude, General Intelligence, English Comprehension, General Awareness, Computer Knowledge.",
+      "pdfUrl": "https://ssc.gov.in/",
+      "updatedYear": 2026
+    },
+    {
+      "id": "syl-3",
+      "slug": "rrb-ntpc-cbt-1-2-syllabus-pdf",
+      "examName": "RRB NTPC CBT-1 & CBT-2 Complete Syllabus",
+      "organization": "Railway Recruitment Board",
+      "examPattern": "CBT-1 (100 Q, 90 Min) + CBT-2 (120 Q, 90 Min) + Skill Test",
+      "subjectsSummary": "Mathematics, General Intelligence & Reasoning, General Awareness (Current Affairs, Indian Railways, Science).",
+      "pdfUrl": "https://indianrailways.gov.in/",
+      "updatedYear": 2026
+    },
+    {
+      "id": "syl-4",
+      "slug": "ibps-po-clerk-banking-syllabus-pdf",
+      "examName": "IBPS PO & Clerk Prelims + Mains Banking Syllabus",
+      "organization": "IBPS",
+      "examPattern": "Prelims (100 Marks) + Mains (Objective + Descriptive Letter/Essay)",
+      "subjectsSummary": "Data Analysis & Interpretation, Reasoning & Computer Aptitude, Banking & Financial Awareness, English.",
+      "pdfUrl": "https://www.ibps.in/",
+      "updatedYear": 2026
+    }
+  ],
+  "admissions": [
+    {
+      "id": "adm-1",
+      "slug": "cuet-ug-2027-central-university-admission",
+      "programName": "CUET (UG) 2027 Central & State University Admissions",
+      "conductingBody": "National Testing Agency (NTA)",
+      "admissionLevel": "Undergraduate (BA / B.Sc / B.Com / B.Tech)",
+      "lastDate": "2027-01-25",
+      "eligibility": "12th Pass or Appearing from Recognized Board",
+      "applyUrl": "https://exams.nta.ac.in/CUET-UG/",
+      "brochurePdfUrl": "https://exams.nta.ac.in/CUET-UG/"
+    },
+    {
+      "id": "adm-2",
+      "slug": "jee-main-2027-session-1-engineering-admission",
+      "programName": "JEE (Main) 2027 Session-1 B.E. / B.Tech & B.Arch Admission",
+      "conductingBody": "National Testing Agency (NTA)",
+      "admissionLevel": "NITs / IIITs / GFTIs Engineering Entrance",
+      "lastDate": "2026-12-26",
+      "eligibility": "12th Pass / Appearing with Physics, Chemistry & Mathematics",
+      "applyUrl": "https://jeemain.nta.nic.in/",
+      "brochurePdfUrl": "https://jeemain.nta.nic.in/"
+    },
+    {
+      "id": "adm-3",
+      "slug": "up-polytechnic-jeecup-2027-diploma-admission",
+      "programName": "JEECUP 2027 Government Polytechnic Diploma Admission",
+      "conductingBody": "Joint Entrance Examination Council, UP",
+      "admissionLevel": "3-Year Engineering & Pharmacy Diploma",
+      "lastDate": "2027-02-15",
+      "eligibility": "10th / 12th Pass (Group-wise)",
+      "applyUrl": "https://jeecup.admissions.nic.in/",
+      "brochurePdfUrl": "https://jeecup.admissions.nic.in/"
+    },
+    {
+      "id": "adm-4",
+      "slug": "ignou-january-2027-odl-online-admission",
+      "programName": "IGNOU January 2027 Session UG, PG & Diploma Admissions",
+      "conductingBody": "Indira Gandhi National Open University",
+      "admissionLevel": "Distance & Online University Degrees",
+      "lastDate": "2027-01-31",
+      "eligibility": "12th Pass (UG) / Bachelor Degree (PG)",
+      "applyUrl": "https://ignouadmission.samarth.edu.in/",
+      "brochurePdfUrl": "https://ignou.ac.in/"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat-ssc",
+      "name": "SSC Jobs",
+      "slug": "ssc-jobs",
+      "description": "Staff Selection Commission CGL, CHSL, MTS, GD & JE recruitments",
+      "isFeatured": true
+    },
+    {
+      "id": "cat-upsc",
+      "name": "UPSC Jobs",
+      "slug": "upsc-jobs",
+      "description": "Union Public Service Commission Civil Services, NDA, CDS & IES",
+      "isFeatured": true
+    },
+    {
+      "id": "cat-railway",
+      "name": "Railway Jobs",
+      "slug": "railway-jobs",
+      "description": "RRB NTPC, Group D, ALP, Technician & RPF vacancies",
+      "isFeatured": true
+    },
+    {
+      "id": "cat-banking",
+      "name": "Banking Jobs",
+      "slug": "banking-jobs",
+      "description": "IBPS PO/Clerk, SBI, RBI Grade B & NABARD notifications",
+      "isFeatured": true
+    },
+    {
+      "id": "cat-police",
+      "name": "Police Jobs",
+      "slug": "police-jobs",
+      "description": "CAPF, Delhi Police, State Police Constable & Sub-Inspector posts",
+      "isFeatured": true
+    },
+    {
+      "id": "cat-defence",
+      "name": "Defence Jobs",
+      "slug": "defence-jobs",
+      "description": "Indian Army, Navy, Air Force Agniveer & AFCAT openings",
+      "isFeatured": true
+    },
+    {
+      "id": "cat-state",
+      "name": "State Government Jobs",
+      "slug": "state-government-jobs",
+      "description": "State PSC, Teaching, Secretariat & District Court recruitments",
+      "isFeatured": true
+    },
+    {
+      "id": "cat-eng",
+      "name": "Engineers",
+      "slug": "engineering-psu",
+      "description": "ISRO, DRDO, GATE PSU, NTPC & BHEL Technical Executive roles",
+      "isFeatured": true
+    }
+  ],
+  "syncLogs": [
+    {
+      "id": "sync-07831e58",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 7,
+      "admitCardsAdded": 2,
+      "resultsAdded": 2,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 7 open jobs (17 total open), 2 admit cards, 2 results; archived 0 expired.",
+      "executedAt": "2026-12-06T07:27:57.330Z"
+    },
+    {
+      "id": "sync-init-1",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 2,
+      "admitCardsAdded": 1,
+      "resultsAdded": 1,
+      "expiredCleaned": 1,
+      "status": "success",
+      "summary": "Verified 6 recruitment feeds (SSC, UPSC, RRB, IBPS, State PSCs, India Post); archived 1 expired SBI PO posting.",
+      "executedAt": "2026-12-05T06:00:00.000Z"
+    }
+  ],
+  "customFeedUrl": "https://raw.githubusercontent.com/niteshuday/sarkari-job-result/master/public/feeds/jobs.json",
+  "cronStatus": {
+    "enabled": true,
+    "intervalHours": 24,
+    "lastRunAt": "2026-12-06T07:27:57.330Z",
+    "nextRunAt": "2026-12-07T07:27:57.658Z",
+    "feedSources": [
+      {
+        "id": "feed-github-repo",
+        "name": "GitHub Repo Jobs JSON Feed",
+        "authority": "niteshuday/sarkari-job-result",
+        "feedType": "Public JSON API",
+        "endpoint": "https://raw.githubusercontent.com/niteshuday/sarkari-job-result/master/public/feeds/jobs.json",
+        "defaultCategory": "State Government Jobs",
+        "status": "active"
+      },
+      {
+        "id": "feed-ssc",
+        "name": "SSC Recruitment Notice Feed",
+        "authority": "Staff Selection Commission",
+        "feedType": "Official Notice Board",
+        "endpoint": "https://ssc.gov.in/",
+        "defaultCategory": "SSC Jobs",
+        "status": "active"
+      },
+      {
+        "id": "feed-upsc",
+        "name": "UPSC Examination Alerts",
+        "authority": "Union Public Service Commission",
+        "feedType": "RSS / XML",
+        "endpoint": "https://upsc.gov.in/",
+        "defaultCategory": "UPSC Jobs",
+        "status": "active"
+      },
+      {
+        "id": "feed-rrb",
+        "name": "RRB Centralized Employment Notices",
+        "authority": "Railway Recruitment Board",
+        "feedType": "Public JSON API",
+        "endpoint": "https://www.rrbapply.gov.in/",
+        "defaultCategory": "Railway Jobs",
+        "status": "active"
+      },
+      {
+        "id": "feed-ibps",
+        "name": "IBPS Banking CRP Notifications",
+        "authority": "IBPS",
+        "feedType": "Official Notice Board",
+        "endpoint": "https://www.ibps.in/",
+        "defaultCategory": "Banking Jobs",
+        "status": "active"
+      },
+      {
+        "id": "feed-state-psc",
+        "name": "State PSC Aggregated Recruitment Adapter",
+        "authority": "UPPSC / MPSC / BPSC / RPSC",
+        "feedType": "RSS / XML",
+        "endpoint": "https://uppsc.up.nic.in/",
+        "defaultCategory": "State Government Jobs",
+        "status": "active"
+      }
+    ]
+  }
+}
