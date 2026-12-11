@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T15:38:35.028Z",
+  "generatedAt": "2026-12-11T15:39:31.989Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
@@ -1682,6 +1682,18 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-65411d24",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 0,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Verified 6 feeds: all 40 open jobs, admit cards & results are up to date.",
+      "executedAt": "2026-12-11T15:39:31.243Z"
+    },
+    {
       "id": "sync-1c148011",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -1722,8 +1734,8 @@
   "cronStatus": {
     "enabled": true,
     "intervalHours": 24,
-    "lastRunAt": "2026-12-11T15:38:34.337Z",
-    "nextRunAt": "2026-12-12T15:38:35.028Z",
+    "lastRunAt": "2026-12-11T15:39:31.243Z",
+    "nextRunAt": "2026-12-12T15:39:31.989Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
