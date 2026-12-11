@@ -83,7 +83,7 @@ async function createApp() {
     const db = readDatabase();
     const payload: PortalPayload = {
       jobs: db.jobs,
-      expiredJobsCount: db.expiredJobs.length,
+      expiredJobsCount: db.expiredJobs.length + (db.archivedExpiredCount ?? 0),
       admitCards: db.admitCards,
       results: db.results,
       answerKeys: db.answerKeys,
@@ -213,6 +213,7 @@ async function createApp() {
       return;
     }
     const token = createAdminToken();
+    exportPublicJsonFeedSnapshot();
     res.status(201).json({ token, message: 'Admin password configured successfully.' });
   });
 

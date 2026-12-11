@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
+  isRecruitmentFeedItem,
   parseJsonJobsFeed,
   parseRssOrAtomFeed,
   validatePublicFeedUrl,
@@ -32,7 +33,12 @@ test('parseRssOrAtomFeed extracts valid items and strips HTML tags', () => {
       </channel>
     </rss>
   `;
-  const jobs = parseRssOrAtomFeed(sampleRss, 'UPSC', 'UPSC Jobs');
+  const jobs = parseRssOrAtomFeed(
+    sampleRss,
+    'UPSC',
+    'UPSC Jobs',
+    new Date('2026-12-06T00:00:00Z')
+  );
   assert.equal(jobs.length, 1);
   assert.equal(jobs[0].title, 'UPSC Combined Medical Services Examination 2026');
   assert.equal(jobs[0].departmentName, 'UPSC');
@@ -59,4 +65,40 @@ test('parseJsonJobsFeed parses GitHub-style JSON feed arrays and objects', () =>
   assert.equal(jobs.length, 1);
   assert.equal(jobs[0].totalVacancies, 1950);
   assert.equal(jobs[0].slug, 'bpsc-71st-combined-competitive-exam-2026-bpsc-71-2026');
+});
+
+test('parseRssOrAtomFeed filters non-recruitment noise and extracts vacancy count', () => {
+  assert.equal(isRecruitmentFeedItem('SSC CGL 2026 Recruitment for 4,500 posts'), true);
+  assert.equal(isRecruitmentFeedItem('Nifty and Sensex close higher today'), false);
+
+  const mixedRss = `
+    <rss version="2.0">
+      <channel>
+        <item>
+          <title>RRB NTPC 2026 Notification Out for 4,500 Posts - Indian Express</title>
+          <link>https://indianrailways.gov.in/ntpc</link>
+          <source>Indian Express</source>
+          <description>Railway Recruitment Board opens online registration for graduates.</description>
+          <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
+        </item>
+        <item>
+          <title>IPL Auction 2027 Live Updates</title>
+          <link>https://example.com/ipl</link>
+          <description>Cricket auction news.</description>
+          <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
+        </item>
+      </channel>
+    </rss>
+  `;
+  const parsed = parseRssOrAtomFeed(
+    mixedRss,
+    'Central Govt News',
+    'State Government Jobs',
+    new Date('2026-12-11T00:00:00Z'),
+    { filterRecruitmentOnly: true }
+  );
+  assert.equal(parsed.length, 1);
+  assert.equal(parsed[0].totalVacancies, 4500);
+  assert.equal(parsed[0].category, 'Railway Jobs');
+  assert.equal(parsed[0].title, 'RRB NTPC 2026 Notification Out for 4,500 Posts');
 });

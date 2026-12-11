@@ -1,10 +1,11 @@
+import { GoogleGenAI } from '@google/genai';
 import type {
   AdmitCardItem,
   AnswerKeyItem,
   JobPosting,
   ResultItem,
 } from '../../shared/types';
-import { slugifyJobTitle } from '../../shared/portalLogic';
+import { isJobExpired, slugifyJobTitle } from '../../shared/portalLogic';
 import {
   parseJsonJobsFeed,
   parseRssOrAtomFeed,
@@ -88,10 +89,79 @@ export interface ParsedFeedBatch {
   answerKeys: AnswerKeyItem[];
   sourcesReachable: number;
   externalFeedUsed: string | null;
+  geminiUsed: boolean;
+}
+
+const LIVE_PUBLIC_RSS_SOURCES: Array<{
+  url: string;
+  authority: string;
+  category: string;
+  filterRecruitmentOnly: boolean;
+}> = [
+  {
+    url: 'https://www.indgovtjobs.in/feeds/posts/default?alt=rss',
+    authority: 'IndGovtJobs Employment News',
+    category: 'State Government Jobs',
+    filterRecruitmentOnly: false,
+  },
+  {
+    url: 'https://news.google.com/rss/search?q=SSC+OR+UPSC+OR+RRB+recruitment+notification+apply+online+India&hl=en-IN&gl=IN&ceid=IN:en',
+    authority: 'Central Govt Recruitment News',
+    category: 'SSC Jobs',
+    filterRecruitmentOnly: true,
+  },
+  {
+    url: 'https://news.google.com/rss/search?q=IBPS+OR+SBI+OR+RBI+OR+State+PSC+recruitment+vacancy+India&hl=en-IN&gl=IN&ceid=IN:en',
+    authority: 'Banking & State PSC News',
+    category: 'Banking Jobs',
+    filterRecruitmentOnly: true,
+  },
+];
+
+async function fetchGeminiLiveJobs(now: Date): Promise<JobPosting[]> {
+  const apiKey = process.env.GEMINI_API_KEY?.trim();
+  if (!apiKey || apiKey === 'MY_GEMINI_API_KEY') {
+    return [];
+  }
+
+  const today = now.toISOString().slice(0, 10);
+  const prompt = [
+    `Today's date is ${today}. Use Google Search to find up to 8 currently OPEN Indian Central or State Government job recruitments (SSC, UPSC, RRB/Railway, IBPS/SBI/RBI, Defence, Police, or State PSC) whose lastDateToApply is on or after ${today}.`,
+    'Return ONLY a valid JSON array (no markdown fences, no commentary) where each object has:',
+    'title, departmentName, advtNumber, applicationStartDate (YYYY-MM-DD), lastDateToApply (YYYY-MM-DD), examDate, salaryDetails, totalVacancies (number), jobLocation, state, officialNotificationPdf (https URL), applyOnlineLink (https URL), category (one of: SSC Jobs, UPSC Jobs, Railway Jobs, Banking Jobs, Police Jobs, Defence Jobs, State Government Jobs, Engineers), qualifications (string array), shortDescription.',
+  ].join('\n');
+
+  try {
+    const ai = new GoogleGenAI({ apiKey });
+    const response = await ai.models.generateContent({
+      model: 'gemini-2.5-flash',
+      contents: prompt,
+      config: {
+        tools: [{ googleSearch: {} }],
+      },
+    });
+    const rawText = (response.text ?? '').trim();
+    if (!rawText) return [];
+
+    const cleaned = rawText
+      .replace(/^```(?:json)?\s*/i, '')
+      .replace(/\s*```$/i, '')
+      .trim();
+    const jsonMatch = cleaned.match(/\[[\s\S]*\]/);
+    if (!jsonMatch) return [];
+
+    const parsed = JSON.parse(jsonMatch[0]);
+    return parseJsonJobsFeed(parsed, 'Gemini Search Govt Feed', now).filter(
+      (job) => !isJobExpired(job.lastDateToApply, now)
+    );
+  } catch (err) {
+    console.warn('[FeedAdapters] Gemini live job search skipped:', err instanceof Error ? err.message : err);
+    return [];
+  }
 }
 
 /**
- * Fetches live JSON feed from the repository (or configured override)
+ * Fetches live RSS/JSON feeds (and optional Gemini Google Search grounding)
  * and merges with currently open Central & State govt recruitments.
  */
 export async function fetchGovernmentFeedsBatch(
@@ -102,35 +172,43 @@ export async function fetchGovernmentFeedsBatch(
   const liveJobs: JobPosting[] = [];
   let externalFeedUsed: string | null = null;
 
-  const targetJsonUrl =
-    customFeedUrl?.trim() ||
-    process.env.EXTERNAL_JOBS_JSON_URL?.trim() ||
-    DEFAULT_REPO_JSON_URL;
+  const customOverride =
+    customFeedUrl?.trim() || process.env.EXTERNAL_JOBS_JSON_URL?.trim() || '';
 
   const candidateUrls: Array<{
     url: string;
     authority: string;
     category: string;
     isCustom: boolean;
-  }> = [
-    {
-      url: targetJsonUrl,
-      authority: 'niteshuday/sarkari-job-result JSON',
+    filterRecruitmentOnly: boolean;
+  }> = LIVE_PUBLIC_RSS_SOURCES.map((src) => ({
+    ...src,
+    isCustom: false,
+  }));
+
+  if (customOverride && customOverride !== DEFAULT_REPO_JSON_URL) {
+    candidateUrls.unshift({
+      url: customOverride,
+      authority: 'External Govt Jobs Feed',
       category: 'State Government Jobs',
       isCustom: true,
-    },
-  ];
+      filterRecruitmentOnly: false,
+    });
+  }
 
   await Promise.all(
     candidateUrls.map(async (target) => {
       const safeUrl = validatePublicFeedUrl(target.url);
       if (!safeUrl) return;
       const controller = new AbortController();
-      const timer = setTimeout(() => controller.abort(), 2400);
+      const timer = setTimeout(() => controller.abort(), 8000);
       try {
         const res = await fetch(safeUrl, {
           method: 'GET',
-          headers: { Accept: 'application/json, application/rss+xml, application/xml, text/xml, */*' },
+          headers: {
+            Accept: 'application/json, application/rss+xml, application/atom+xml, application/xml, text/xml, */*',
+            'User-Agent': 'BharatSarkariJobsBot/1.0 (+https://niteshuday.github.io/sarkari-job-result/)',
+          },
           signal: controller.signal,
         });
         if (!res.ok) return;
@@ -144,7 +222,9 @@ export async function fetchGovernmentFeedsBatch(
           text.trim().startsWith('[')
         ) {
           const parsedJson = JSON.parse(text);
-          const extracted = parseJsonJobsFeed(parsedJson, target.authority, now);
+          const extracted = parseJsonJobsFeed(parsedJson, target.authority, now).filter(
+            (job) => !isJobExpired(job.lastDateToApply, now)
+          );
           liveJobs.push(...extracted);
           if (target.isCustom && extracted.length > 0) {
             externalFeedUsed = safeUrl;
@@ -154,20 +234,27 @@ export async function fetchGovernmentFeedsBatch(
             text,
             target.authority,
             target.category,
-            now
-          );
+            now,
+            { filterRecruitmentOnly: target.filterRecruitmentOnly, maxAgeDays: 21, maxItems: 15 }
+          ).filter((job) => !isJobExpired(job.lastDateToApply, now));
           liveJobs.push(...extracted);
           if (target.isCustom && extracted.length > 0) {
             externalFeedUsed = safeUrl;
           }
         }
       } catch {
-        // Network restricted or non-feed HTML: structured open recruitment catalog covers all sectors
+        // Network restricted or feed temporarily unavailable; continue with remaining feeds
       } finally {
         clearTimeout(timer);
       }
     })
   );
+
+  const geminiJobs = await fetchGeminiLiveJobs(now);
+  if (geminiJobs.length > 0) {
+    liveJobs.push(...geminiJobs);
+    sourcesReachable += 1;
+  }
 
   const isoNow = now.toISOString();
 
@@ -373,11 +460,13 @@ export async function fetchGovernmentFeedsBatch(
     },
   ];
 
-  const catalogJobs: JobPosting[] = openCatalog.map((entry) => ({
-    ...entry,
-    slug: slugifyJobTitle(entry.title, entry.advtNumber),
-    createdAt: isoNow,
-  }));
+  const catalogJobs: JobPosting[] = openCatalog
+    .filter((entry) => !isJobExpired(entry.lastDateToApply, now))
+    .map((entry) => ({
+      ...entry,
+      slug: slugifyJobTitle(entry.title, entry.advtNumber),
+      createdAt: isoNow,
+    }));
 
   const jobs = [...liveJobs, ...catalogJobs];
 
@@ -456,7 +545,8 @@ export async function fetchGovernmentFeedsBatch(
     admitCards,
     results,
     answerKeys,
-    sourcesReachable: sourcesReachable || OFFICIAL_FEED_SOURCES.length,
+    sourcesReachable,
     externalFeedUsed,
+    geminiUsed: geminiJobs.length > 0,
   };
 }

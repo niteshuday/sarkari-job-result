@@ -16,6 +16,7 @@ import { isJobExpired } from '../shared/portalLogic';
 export interface PortalDatabase {
   adminCredentialHash: string | null;
   customFeedUrl: string | null;
+  archivedExpiredCount?: number;
   jobs: JobPosting[];
   expiredJobs: JobPosting[];
   admitCards: AdmitCardItem[];
@@ -30,6 +31,7 @@ export interface PortalDatabase {
 
 const DATA_DIR = path.resolve(process.cwd(), '.data');
 const DB_FILE = path.join(DATA_DIR, 'portal-db.json');
+const PUBLIC_SNAPSHOT_FILE = path.resolve(process.cwd(), 'public', 'feeds', 'jobs.json');
 
 function createInitialSeed(): PortalDatabase {
   return {
@@ -675,6 +677,59 @@ function createInitialSeed(): PortalDatabase {
 
 let cachedDb: PortalDatabase | null = null;
 
+function hydrateSeedFromPublicSnapshot(seed: PortalDatabase): PortalDatabase {
+  try {
+    if (!fs.existsSync(PUBLIC_SNAPSHOT_FILE)) return seed;
+    const raw = fs.readFileSync(PUBLIC_SNAPSHOT_FILE, 'utf-8');
+    const snap = JSON.parse(raw) as Record<string, unknown>;
+    if (!snap || typeof snap !== 'object') return seed;
+
+    return {
+      ...seed,
+      adminCredentialHash:
+        typeof snap.adminCredentialHash === 'string' && snap.adminCredentialHash.trim()
+          ? snap.adminCredentialHash.trim()
+          : seed.adminCredentialHash,
+      customFeedUrl:
+        typeof snap.customFeedUrl === 'string'
+          ? snap.customFeedUrl
+          : snap.customFeedUrl === null
+            ? null
+            : seed.customFeedUrl,
+      archivedExpiredCount:
+        typeof snap.expiredJobsCount === 'number' && Number.isFinite(snap.expiredJobsCount)
+          ? Math.max(0, snap.expiredJobsCount)
+          : seed.archivedExpiredCount ?? 0,
+      jobs: Array.isArray(snap.jobs) ? (snap.jobs as JobPosting[]) : seed.jobs,
+      expiredJobs: [],
+      admitCards: Array.isArray(snap.admitCards)
+        ? (snap.admitCards as AdmitCardItem[])
+        : seed.admitCards,
+      results: Array.isArray(snap.results)
+        ? (snap.results as ResultItem[])
+        : seed.results,
+      answerKeys: Array.isArray(snap.answerKeys)
+        ? (snap.answerKeys as AnswerKeyItem[])
+        : seed.answerKeys,
+      syllabus: Array.isArray(snap.syllabus)
+        ? (snap.syllabus as SyllabusItem[])
+        : seed.syllabus,
+      admissions: Array.isArray(snap.admissions)
+        ? (snap.admissions as AdmissionItem[])
+        : seed.admissions,
+      categories:
+        Array.isArray(snap.categories) && snap.categories.length > 0
+          ? (snap.categories as CategoryItem[])
+          : seed.categories,
+      syncLogs: Array.isArray(snap.syncLogs)
+        ? (snap.syncLogs as SyncLogEntry[])
+        : seed.syncLogs,
+    };
+  } catch {
+    return seed;
+  }
+}
+
 export function readDatabase(): PortalDatabase {
   if (cachedDb) return cachedDb;
   try {
@@ -682,7 +737,7 @@ export function readDatabase(): PortalDatabase {
       fs.mkdirSync(DATA_DIR, { recursive: true });
     }
     if (!fs.existsSync(DB_FILE)) {
-      const seed = createInitialSeed();
+      const seed = hydrateSeedFromPublicSnapshot(createInitialSeed());
       fs.writeFileSync(DB_FILE, JSON.stringify(seed, null, 2), 'utf-8');
       cachedDb = seed;
       return cachedDb;
@@ -691,7 +746,7 @@ export function readDatabase(): PortalDatabase {
     cachedDb = JSON.parse(raw) as PortalDatabase;
     return cachedDb;
   } catch {
-    cachedDb = createInitialSeed();
+    cachedDb = hydrateSeedFromPublicSnapshot(createInitialSeed());
     return cachedDb;
   }
 }

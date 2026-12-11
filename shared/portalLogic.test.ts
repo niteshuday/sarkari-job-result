@@ -9,6 +9,7 @@ import {
   slugifyJobTitle,
   validateSafeHttpUrl,
 } from './portalLogic';
+import { hashAdminPassword, verifyAdminPasswordHash } from './adminCrypto';
 import type { JobPosting } from './types';
 
 const sampleJobs: JobPosting[] = [
@@ -132,4 +133,12 @@ test('generateSitemapXml includes job slug URLs and escapes entities', () => {
   const xml = generateSitemapXml('https://example.in/', sampleJobs);
   assert.ok(xml.includes('<loc>https://example.in/jobs/rrb-ntpc-graduate-level-2026</loc>'));
   assert.ok(xml.includes('<loc>https://example.in/admit-cards</loc>'));
+});
+
+test('hashAdminPassword and verifyAdminPasswordHash verify credentials safely', async () => {
+  const hash = await hashAdminPassword('MySecretPass#2026');
+  assert.ok(hash.startsWith('pbkdf2_sha256$'));
+  assert.equal(await verifyAdminPasswordHash('MySecretPass#2026', hash), true);
+  assert.equal(await verifyAdminPasswordHash('WrongPass', hash), false);
+  assert.equal(await verifyAdminPasswordHash('MySecretPass#2026', 'invalid-format'), false);
 });

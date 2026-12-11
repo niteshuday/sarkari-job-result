@@ -93,6 +93,10 @@ function buildPayloadFromJsonSnapshot(raw: Record<string, unknown>): PortalPaylo
     subscriberCount: 0,
     customFeedUrl:
       typeof raw.customFeedUrl === 'string' ? raw.customFeedUrl : GITHUB_FEED_URL,
+    adminCredentialHash:
+      typeof raw.adminCredentialHash === 'string' && raw.adminCredentialHash.trim()
+        ? raw.adminCredentialHash.trim()
+        : null,
   };
 }
 
@@ -173,9 +177,7 @@ export default function App() {
   const loadStaticJsonFallback = useCallback(async (bustCache = false) => {
     const localStaticUrl = `${import.meta.env.BASE_URL}feeds/jobs.json${bustCache ? `?t=${Date.now()}` : ''}`;
     const remoteGitHubUrl = `${GITHUB_FEED_URL}${bustCache ? `?t=${Date.now()}` : ''}`;
-    const candidates = bustCache
-      ? [remoteGitHubUrl, localStaticUrl]
-      : [localStaticUrl, remoteGitHubUrl];
+    const candidates = [remoteGitHubUrl, localStaticUrl];
 
     for (const candidateUrl of candidates) {
       try {
@@ -197,31 +199,38 @@ export default function App() {
     throw new Error('Unable to load recruitment notifications.');
   }, []);
 
-  const fetchPortalData = useCallback(async () => {
-    try {
-      const res = await fetch('/api/portal');
-      const contentType = res.headers.get('content-type') || '';
-      if (res.ok && contentType.includes('application/json')) {
-        const data = (await res.json()) as PortalPayload;
-        setPortal(data);
-        setError('');
-        return;
-      }
-      const fallbackData = await loadStaticJsonFallback(false);
-      setPortal(fallbackData);
-      setError('');
-    } catch {
+  const fetchPortalData = useCallback(
+    async (bustStaticCache = false) => {
       try {
-        const fallbackData = await loadStaticJsonFallback(false);
+        const res = await fetch('/api/portal');
+        const contentType = res.headers.get('content-type') || '';
+        if (res.ok && contentType.includes('application/json')) {
+          const data = (await res.json()) as PortalPayload;
+          setPortal(data);
+          setError('');
+          return;
+        }
+        const fallbackData = await loadStaticJsonFallback(bustStaticCache);
         setPortal(fallbackData);
         setError('');
       } catch {
-        setError('Unable to load recruitment notifications. Please retry.');
+        try {
+          const fallbackData = await loadStaticJsonFallback(bustStaticCache);
+          setPortal(fallbackData);
+          setError('');
+        } catch {
+          setError('Unable to load recruitment notifications. Please retry.');
+        }
+      } finally {
+        setLoading(false);
       }
-    } finally {
-      setLoading(false);
-    }
-  }, [loadStaticJsonFallback]);
+    },
+    [loadStaticJsonFallback]
+  );
+
+  const applyStaticSnapshot = useCallback((raw: Record<string, unknown>) => {
+    setPortal(buildPayloadFromJsonSnapshot(raw));
+  }, []);
 
   useEffect(() => {
     fetchPortalData();
@@ -396,7 +405,7 @@ export default function App() {
               </p>
               <button
                 type="button"
-                onClick={fetchPortalData}
+                onClick={() => fetchPortalData(true)}
                 className="rounded-xl bg-blue-950 px-4 py-2 text-xs font-semibold text-white dark:bg-amber-500 dark:text-slate-950 cursor-pointer"
               >
                 Retry Loading
@@ -411,6 +420,7 @@ export default function App() {
               isDark={isDark}
               onAuthToken={setAdminToken}
               onRefreshPortal={fetchPortalData}
+              onApplyStaticSnapshot={applyStaticSnapshot}
               onToast={pushToast}
             />
           </div>

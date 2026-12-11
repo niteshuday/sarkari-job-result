@@ -28,13 +28,35 @@ export function getAdminAuthStatus(): {
   };
 }
 
+const PBKDF2_PREFIX = 'pbkdf2_sha256';
+const PBKDF2_ITERATIONS = 120_000;
+
 export function hashPassword(password: string): string {
-  const salt = crypto.randomBytes(16).toString('hex');
-  const derived = crypto.scryptSync(password, salt, 64).toString('hex');
-  return `${salt}:${derived}`;
+  const salt = crypto.randomBytes(16);
+  const derived = crypto
+    .pbkdf2Sync(password, salt, PBKDF2_ITERATIONS, 32, 'sha256')
+    .toString('hex');
+  return `${PBKDF2_PREFIX}$${PBKDF2_ITERATIONS}$${salt.toString('hex')}$${derived}`;
 }
 
 export function verifyPasswordHash(password: string, stored: string): boolean {
+  if (stored.startsWith(`${PBKDF2_PREFIX}$`)) {
+    const parts = stored.split('$');
+    if (parts.length !== 4) return false;
+    const iterations = Number.parseInt(parts[1], 10);
+    if (!Number.isFinite(iterations) || iterations < 10_000 || iterations > 1_000_000) {
+      return false;
+    }
+    const saltHex = parts[2];
+    const originalHex = parts[3];
+    if (!saltHex || !originalHex) return false;
+    const saltBuf = Buffer.from(saltHex, 'hex');
+    const originalBuf = Buffer.from(originalHex, 'hex');
+    const derivedBuf = crypto.pbkdf2Sync(password, saltBuf, iterations, originalBuf.length, 'sha256');
+    if (derivedBuf.length !== originalBuf.length) return false;
+    return crypto.timingSafeEqual(derivedBuf, originalBuf);
+  }
+
   const parts = stored.split(':');
   if (parts.length !== 2) return false;
   const [salt, originalHex] = parts;

@@ -55,7 +55,11 @@ function decodeXmlEntities(text: string): string {
     .replace(/&lt;/g, '<')
     .replace(/&gt;/g, '>')
     .replace(/&quot;/g, '"')
-    .replace(/&#39;/g, "'")
+    .replace(/&#39;|&apos;/g, "'")
+    .replace(/&nbsp;/g, ' ')
+    .replace(/&ndash;|&#8211;/g, '-')
+    .replace(/&mdash;|&#8212;/g, '—')
+    .replace(/&#(\d+);/g, (_, code) => String.fromCharCode(Number(code)))
     .replace(/<[^>]+>/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();
@@ -73,6 +77,67 @@ function extractAtomLink(block: string): string {
   return extractTag(block, 'link');
 }
 
+const RECRUITMENT_KEYWORDS_RE =
+  /\b(recruitment|vacancy|vacancies|notification|apply online|apprentice|bharti|constable|sub[- ]inspector|officer|clerk|cgl|chsl|mts|ntpc|alp|group d|gd|upsc|ssc|rrb|ibps|sbi|rbi|drdo|isro|afcat|agniveer|psc|posts?|hiring|exam|admit)\b/i;
+
+const NON_JOB_NOISE_RE =
+  /\b(stock|share price|sensex|nifty|cricket|ipl|movie|horoscope|weather|accident|murder|arrested|bail)\b/i;
+
+export function isRecruitmentFeedItem(title: string, description = ''): boolean {
+  const combined = `${title} ${description}`;
+  if (NON_JOB_NOISE_RE.test(combined)) return false;
+  return RECRUITMENT_KEYWORDS_RE.test(combined);
+}
+
+function extractVacancyCount(text: string): number {
+  const match = text.match(/\b(\d{1,3}(?:,\d{3})+|\d{2,6})\s+(?:posts?|vacancies|openings?|seats?)\b/i);
+  if (!match?.[1]) return 100;
+  const num = Number.parseInt(match[1].replace(/,/g, ''), 10);
+  return Number.isFinite(num) && num >= 1 && num <= 500_000 ? num : 100;
+}
+
+function inferCategoryAndQualifications(
+  text: string,
+  fallbackCategory: string
+): { category: string; qualifications: string[] } {
+  const lower = text.toLowerCase();
+  let category = fallbackCategory;
+
+  if (/\bssc\b|staff selection/.test(lower)) category = 'SSC Jobs';
+  else if (/\bupsc\b|union public service/.test(lower)) category = 'UPSC Jobs';
+  else if (/\brrb\b|\brrc\b|railway/.test(lower)) category = 'Railway Jobs';
+  else if (/\bibps\b|\bsbi\b|\brbi\b|bank(ing)?\b|nabard/.test(lower)) category = 'Banking Jobs';
+  else if (/police|constable|sub[- ]inspector|capf|bsf|crpf|cisf/.test(lower)) category = 'Police Jobs';
+  else if (/army|navy|air force|afcat|agniveer|defence|drdo/.test(lower)) category = 'Defence Jobs';
+  else if (/\bisro\b|engineer|b\.?tech|gate|psu/.test(lower)) category = 'Engineers';
+
+  const quals = new Set<string>([category]);
+  if (/10th|matric/.test(lower)) quals.add('10th Pass Jobs');
+  if (/12th|10\+2|intermediate/.test(lower)) quals.add('12th Pass Jobs');
+  if (/diploma|iti|polytechnic/.test(lower)) quals.add('Diploma Holders');
+  if (/engineer|b\.?tech|b\.?e\b/.test(lower)) quals.add('Engineers');
+  if (quals.size === 1 || /graduate|degree|bachelor/.test(lower)) {
+    quals.add('Graduates');
+  }
+
+  return { category, qualifications: Array.from(quals) };
+}
+
+function simpleHash8(input: string): string {
+  let hash = 2166136261;
+  for (let i = 0; i < input.length; i += 1) {
+    hash ^= input.charCodeAt(i);
+    hash = Math.imul(hash, 16777619);
+  }
+  return (hash >>> 0).toString(16).toUpperCase().padStart(8, '0');
+}
+
+export interface RssParseOptions {
+  filterRecruitmentOnly?: boolean;
+  maxAgeDays?: number;
+  maxItems?: number;
+}
+
 /**
  * Parses RSS 2.0 or Atom XML feeds into structured JobPosting entries.
  */
@@ -80,14 +145,22 @@ export function parseRssOrAtomFeed(
   xmlText: string,
   authority: string,
   defaultCategory: string,
-  now: Date = new Date()
+  now: Date = new Date(),
+  options: RssParseOptions = {}
 ): JobPosting[] {
   const items: JobPosting[] = [];
   const itemMatches = xmlText.match(/<(item|entry)\b[\s\S]*?<\/\1>/gi) ?? [];
+  const maxItems = options.maxItems ?? 15;
+  const maxAgeMs = (options.maxAgeDays ?? 30) * 24 * 60 * 60 * 1000;
 
-  for (const block of itemMatches.slice(0, 15)) {
-    const title = extractTag(block, 'title');
+  for (const block of itemMatches.slice(0, maxItems)) {
+    let title = extractTag(block, 'title');
     if (!title || title.length < 6) continue;
+
+    const sourceTag = extractTag(block, 'source');
+    if (sourceTag && title.endsWith(` - ${sourceTag}`)) {
+      title = title.slice(0, -(` - ${sourceTag}`.length)).trim();
+    }
 
     const rawLink = extractAtomLink(block);
     const safeLink = validateSafeHttpUrl(rawLink);
@@ -98,6 +171,10 @@ export function parseRssOrAtomFeed(
       extractTag(block, 'summary') ||
       `${authority} official recruitment / examination notice.`;
 
+    if (options.filterRecruitmentOnly && !isRecruitmentFeedItem(title, description)) {
+      continue;
+    }
+
     const pubRaw =
       extractTag(block, 'pubDate') ||
       extractTag(block, 'updated') ||
@@ -106,30 +183,40 @@ export function parseRssOrAtomFeed(
       ? new Date(pubRaw)
       : now;
 
+    if (now.getTime() - pubDate.getTime() > maxAgeMs) {
+      continue;
+    }
+
     // Default closing date 30 days from publication if feed item doesn't include explicit deadline
     const defaultLastDate = new Date(pubDate.getTime() + 30 * 24 * 60 * 60 * 1000)
       .toISOString()
       .slice(0, 10);
 
     const slug = slugifyJobTitle(title, authority.split(' ')[0] || 'GOV');
+    const { category, qualifications } = inferCategoryAndQualifications(
+      `${title} ${description}`,
+      defaultCategory
+    );
+    const totalVacancies = extractVacancyCount(`${title} ${description}`);
+    const deptLabel = sourceTag || authority;
 
     items.push({
       id: `rss-${slug.slice(0, 48)}`,
       slug,
       title: title.slice(0, 220),
-      departmentName: authority,
-      advtNumber: `FEED/${pubDate.getUTCFullYear()}/${slug.slice(0, 8).toUpperCase()}`,
+      departmentName: deptLabel,
+      advtNumber: `FEED/${pubDate.getUTCFullYear()}/${simpleHash8(slug)}`,
       applicationStartDate: pubDate.toISOString().slice(0, 10),
       lastDateToApply: defaultLastDate,
       examDate: 'As per Official Notice',
       salaryDetails: 'As per Government Pay Matrix',
-      totalVacancies: 100,
+      totalVacancies,
       jobLocation: 'All India',
       state: 'All India',
       officialNotificationPdf: safeLink,
       applyOnlineLink: safeLink,
-      category: defaultCategory,
-      qualifications: ['Graduates', defaultCategory],
+      category,
+      qualifications,
       ageLimit: {
         minAge: 18,
         maxAge: 30,
@@ -138,7 +225,7 @@ export function parseRssOrAtomFeed(
         relaxationPwd: '10 Years (As per Government Rules)',
       },
       shortDescription: description.slice(0, 450),
-      sourcePortal: `${authority} Live RSS`,
+      sourcePortal: `${deptLabel} Live RSS`,
       isTrending: false,
       createdAt: pubDate.toISOString(),
     });

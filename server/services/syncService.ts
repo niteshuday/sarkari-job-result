@@ -1,10 +1,14 @@
 import crypto from 'crypto';
 import fs from 'fs';
 import path from 'path';
-import { generateSitemapXml } from '../../shared/portalLogic';
+import { generateSitemapXml, isJobExpired } from '../../shared/portalLogic';
 import { cleanupExpiredJobsInDb, readDatabase, writeDatabase } from '../store';
 import { fetchGovernmentFeedsBatch, OFFICIAL_FEED_SOURCES } from './feedAdapters';
 import type { SyncLogEntry } from '../../shared/types';
+
+function normalizeJobTitleKey(title: string): string {
+  return title.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+}
 
 export function exportPublicJsonFeedSnapshot(): void {
   try {
@@ -18,13 +22,14 @@ export function exportPublicJsonFeedSnapshot(): void {
     const snapshot = {
       generatedAt: now.toISOString(),
       portal: 'Bharat Sarkari Jobs Portal',
+      adminCredentialHash: db.adminCredentialHash ?? null,
       counts: {
         jobs: db.jobs.length,
         admitCards: db.admitCards.length,
         results: db.results.length,
         answerKeys: db.answerKeys.length,
       },
-      expiredJobsCount: db.expiredJobs.length,
+      expiredJobsCount: db.expiredJobs.length + (db.archivedExpiredCount ?? 0),
       jobs: db.jobs,
       admitCards: db.admitCards,
       results: db.results,
@@ -71,16 +76,25 @@ export async function runDailySyncService(
   const feedUrlToUse = customFeedUrl !== undefined ? customFeedUrl : db.customFeedUrl;
 
   const batch = await fetchGovernmentFeedsBatch(now, feedUrlToUse);
+  const knownTitleKeys = new Set(
+    [...db.jobs, ...db.expiredJobs].map((j) => normalizeJobTitleKey(j.title))
+  );
 
   let jobsAdded = 0;
   for (const candidate of batch.jobs) {
-    const exists = db.jobs.some(
-      (j) =>
-        j.slug === candidate.slug ||
-        j.advtNumber.toLowerCase() === candidate.advtNumber.toLowerCase()
-    );
+    if (isJobExpired(candidate.lastDateToApply, now)) continue;
+    const titleKey = normalizeJobTitleKey(candidate.title);
+    const exists =
+      knownTitleKeys.has(titleKey) ||
+      db.jobs.some(
+        (j) =>
+          j.slug === candidate.slug ||
+          j.advtNumber.toLowerCase() === candidate.advtNumber.toLowerCase()
+      ) ||
+      db.expiredJobs.some((j) => j.slug === candidate.slug);
     if (!exists) {
       db.jobs.unshift(candidate);
+      knownTitleKeys.add(titleKey);
       jobsAdded += 1;
     }
   }
@@ -111,11 +125,17 @@ export async function runDailySyncService(
   }
 
   const totalOpen = db.jobs.length;
-  const feedNote = batch.externalFeedUsed ? ` + external JSON feed` : '';
+  const extras = [
+    batch.externalFeedUsed ? 'external JSON feed' : null,
+    batch.geminiUsed ? 'Gemini Search' : null,
+  ].filter(Boolean);
+  const feedNote = extras.length > 0 ? ` + ${extras.join(' + ')}` : '';
+  const sourcesCount = Math.max(OFFICIAL_FEED_SOURCES.length, batch.sourcesReachable);
+
   const logEntry: SyncLogEntry = {
     id: `sync-${crypto.randomUUID().slice(0, 8)}`,
     runType,
-    sourcesChecked: OFFICIAL_FEED_SOURCES.length + (batch.externalFeedUsed ? 1 : 0),
+    sourcesChecked: sourcesCount,
     jobsAdded,
     admitCardsAdded,
     resultsAdded,
@@ -123,8 +143,8 @@ export async function runDailySyncService(
     status: 'success',
     summary:
       jobsAdded + admitCardsAdded + resultsAdded + expiredCleaned > 0
-        ? `Synced ${OFFICIAL_FEED_SOURCES.length} feeds${feedNote}: added ${jobsAdded} open jobs (${totalOpen} total open), ${admitCardsAdded} admit cards, ${resultsAdded} results; archived ${expiredCleaned} expired.`
-        : `Verified ${OFFICIAL_FEED_SOURCES.length} feeds${feedNote}: all ${totalOpen} open jobs, admit cards & results are up to date.`,
+        ? `Synced ${sourcesCount} feeds${feedNote}: added ${jobsAdded} open jobs (${totalOpen} total open), ${admitCardsAdded} admit cards, ${resultsAdded} results; archived ${expiredCleaned} expired.`
+        : `Verified ${sourcesCount} feeds${feedNote}: all ${totalOpen} open jobs, admit cards & results are up to date.`,
     executedAt: now.toISOString(),
   };
 

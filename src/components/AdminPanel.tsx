@@ -1,5 +1,6 @@
 import {
   Edit3,
+  ExternalLink,
   KeyRound,
   LogOut,
   Plus,
@@ -7,8 +8,29 @@ import {
   ShieldCheck,
   Trash2,
 } from 'lucide-react';
-import { useEffect, useState, type FormEvent } from 'react';
-import type { JobPosting, PortalPayload } from '../../shared/types';
+import { useEffect, useRef, useState, type FormEvent } from 'react';
+import { hashAdminPassword, verifyAdminPasswordHash } from '../../shared/adminCrypto';
+import { slugifyJobTitle, validateSafeHttpUrl } from '../../shared/portalLogic';
+import type {
+  AdmissionItem,
+  AdmitCardItem,
+  AnswerKeyItem,
+  CategoryItem,
+  JobPosting,
+  PortalPayload,
+  ResultItem,
+  SyllabusItem,
+} from '../../shared/types';
+import {
+  commitRepoFeedFile,
+  fetchRemoteJobsSnapshot,
+  GITHUB_RAW_FEED_URL,
+  GITHUB_REPO_NAME,
+  GITHUB_REPO_OWNER,
+  LOCAL_ADMIN_HASH_KEY,
+  SESSION_GITHUB_PAT_KEY,
+  triggerGitHubDailySync,
+} from '../utils/githubAdminSync';
 import { VacancyCharts } from './VacancyCharts';
 
 interface AdminPanelProps {
@@ -16,7 +38,8 @@ interface AdminPanelProps {
   token: string | null;
   isDark: boolean;
   onAuthToken: (token: string | null) => void;
-  onRefreshPortal: () => Promise<void>;
+  onRefreshPortal: (bustStaticCache?: boolean) => Promise<void>;
+  onApplyStaticSnapshot: (raw: Record<string, unknown>) => void;
   onToast: (message: string) => void;
 }
 
@@ -76,6 +99,7 @@ export function AdminPanel({
   isDark,
   onAuthToken,
   onRefreshPortal,
+  onApplyStaticSnapshot,
   onToast,
 }: AdminPanelProps) {
   const [authStatus, setAuthStatus] = useState<{
@@ -87,8 +111,20 @@ export function AdminPanel({
 
   const [password, setPassword] = useState('');
   const [confirmPassword, setConfirmPassword] = useState('');
+  const [setupGithubToken, setSetupGithubToken] = useState('');
+  const [storedJsonHash, setStoredJsonHash] = useState<string | null>(
+    portal.adminCredentialHash ?? null
+  );
+  const [hashInRepo, setHashInRepo] = useState<boolean>(
+    Boolean(portal.adminCredentialHash)
+  );
+  const [githubToken, setGithubToken] = useState<string>(() => {
+    if (typeof window === 'undefined') return '';
+    return window.sessionStorage.getItem(SESSION_GITHUB_PAT_KEY) || '';
+  });
   const [authError, setAuthError] = useState('');
   const [authBusy, setAuthBusy] = useState(false);
+  const patInputRef = useRef<HTMLInputElement | null>(null);
 
   const [activeTab, setActiveTab] = useState<AdminTab>('analytics');
   const [syncing, setSyncing] = useState(false);
@@ -165,11 +201,26 @@ export function AdminPanel({
           staticHosting: false,
         });
       })
-      .catch(() => {
+      .catch(async () => {
+        const remoteSnap = await fetchRemoteJobsSnapshot(true);
         if (!mounted) return;
+        const remoteHash =
+          typeof remoteSnap?.adminCredentialHash === 'string' &&
+          remoteSnap.adminCredentialHash.trim()
+            ? remoteSnap.adminCredentialHash.trim()
+            : null;
+        const propHash = portal.adminCredentialHash?.trim() || null;
+        const localHash =
+          typeof window !== 'undefined'
+            ? window.localStorage.getItem(LOCAL_ADMIN_HASH_KEY)
+            : null;
+        const resolvedHash = remoteHash || propHash || localHash;
+
+        setStoredJsonHash(resolvedHash);
+        setHashInRepo(Boolean(remoteHash || propHash));
         setAuthStatus({
           loading: false,
-          needsBootstrap: false,
+          needsBootstrap: !resolvedHash,
           envConfigured: false,
           staticHosting: true,
         });
@@ -177,7 +228,30 @@ export function AdminPanel({
     return () => {
       mounted = false;
     };
-  }, []);
+  }, [portal.adminCredentialHash]);
+
+  const updateSessionGithubToken = (next: string) => {
+    setGithubToken(next);
+    if (typeof window !== 'undefined') {
+      if (next.trim()) {
+        window.sessionStorage.setItem(SESSION_GITHUB_PAT_KEY, next.trim());
+      } else {
+        window.sessionStorage.removeItem(SESSION_GITHUB_PAT_KEY);
+      }
+    }
+  };
+
+  const requireGithubPatForStaticWrite = (): string | null => {
+    const clean = githubToken.trim();
+    if (!clean) {
+      onToast(
+        'Enter your GitHub Personal Access Token above to save changes to jobs.json or trigger sync.'
+      );
+      patInputRef.current?.focus();
+      return null;
+    }
+    return clean;
+  };
 
   const authHeaders = (): Record<string, string> => ({
     'Content-Type': 'application/json',
@@ -197,6 +271,44 @@ export function AdminPanel({
     }
     setAuthBusy(true);
     try {
+      if (authStatus.staticHosting) {
+        const hash = await hashAdminPassword(password);
+        const pat = setupGithubToken.trim();
+        if (pat) {
+          const updatedSnap = await commitRepoFeedFile(
+            pat,
+            (current) => ({
+              ...current,
+              adminCredentialHash: hash,
+            }),
+            'chore: set admin password hash in public/feeds/jobs.json'
+          );
+          updateSessionGithubToken(pat);
+          if (typeof window !== 'undefined') {
+            window.localStorage.removeItem(LOCAL_ADMIN_HASH_KEY);
+          }
+          setStoredJsonHash(hash);
+          setHashInRepo(true);
+          onApplyStaticSnapshot(updatedSnap);
+          onToast('Admin password saved in public/feeds/jobs.json and signed in.');
+        } else {
+          if (typeof window !== 'undefined') {
+            window.localStorage.setItem(LOCAL_ADMIN_HASH_KEY, hash);
+          }
+          setStoredJsonHash(hash);
+          setHashInRepo(false);
+          onToast(
+            'Admin password created for this browser. Connect a GitHub token to save it to jobs.json.'
+          );
+        }
+        setPassword('');
+        setConfirmPassword('');
+        setSetupGithubToken('');
+        setAuthStatus((prev) => ({ ...prev, needsBootstrap: false }));
+        onAuthToken('static-admin-session');
+        return;
+      }
+
       const res = await fetch('/api/admin/bootstrap', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -212,8 +324,10 @@ export function AdminPanel({
         onAuthToken(data.token);
         onToast('Admin account configured and signed in.');
       }
-    } catch {
-      setAuthError('Network error during setup.');
+    } catch (err) {
+      setAuthError(
+        err instanceof Error ? err.message : 'Network error during setup.'
+      );
     } finally {
       setAuthBusy(false);
     }
@@ -224,6 +338,24 @@ export function AdminPanel({
     setAuthError('');
     setAuthBusy(true);
     try {
+      if (authStatus.staticHosting) {
+        const targetHash = storedJsonHash || portal.adminCredentialHash || null;
+        if (!targetHash) {
+          setAuthStatus((prev) => ({ ...prev, needsBootstrap: true }));
+          setAuthError('No admin password configured yet. Please create one first.');
+          return;
+        }
+        const ok = await verifyAdminPasswordHash(password, targetHash);
+        if (!ok) {
+          setAuthError('Invalid admin password.');
+          return;
+        }
+        setPassword('');
+        onAuthToken('static-admin-session');
+        onToast('Signed in to Admin Panel.');
+        return;
+      }
+
       const res = await fetch('/api/admin/login', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -247,6 +379,45 @@ export function AdminPanel({
   const handleRunSync = async () => {
     setSyncing(true);
     try {
+      if (authStatus.staticHosting) {
+        const pat = requireGithubPatForStaticWrite();
+        if (!pat) return;
+
+        const cleanFeedUrl = customFeedUrl.trim();
+        const currentFeedUrl = (portal.customFeedUrl ?? '').trim();
+        if (cleanFeedUrl !== currentFeedUrl || (!hashInRepo && storedJsonHash)) {
+          const updatedSnap = await commitRepoFeedFile(
+            pat,
+            (current) => ({
+              ...current,
+              ...(storedJsonHash && !current.adminCredentialHash
+                ? { adminCredentialHash: storedJsonHash }
+                : {}),
+              customFeedUrl: cleanFeedUrl || null,
+            }),
+            'chore: update feed configuration from Admin Panel'
+          );
+          if (storedJsonHash) setHashInRepo(true);
+          onApplyStaticSnapshot(updatedSnap);
+        }
+
+        onToast('Triggering Daily Sync workflow on GitHub Actions...');
+        const result = await triggerGitHubDailySync(pat);
+        if (result.completed) {
+          await onRefreshPortal(true);
+          onToast(
+            result.conclusion === 'success'
+              ? 'GitHub Actions job sync completed and feed refreshed!'
+              : `GitHub Actions sync finished with status: ${result.conclusion || 'unknown'}.`
+          );
+        } else {
+          onToast(
+            'Daily Sync workflow started on GitHub Actions! Click Refresh Feed in ~30 seconds.'
+          );
+        }
+        return;
+      }
+
       const res = await fetch('/api/admin/sync', {
         method: 'POST',
         headers: authHeaders(),
@@ -259,8 +430,8 @@ export function AdminPanel({
         await onRefreshPortal();
         onToast(data.summary || 'Daily sync completed.');
       }
-    } catch {
-      onToast('Sync request failed.');
+    } catch (err) {
+      onToast(err instanceof Error ? err.message : 'Sync request failed.');
     } finally {
       setSyncing(false);
     }
@@ -270,6 +441,120 @@ export function AdminPanel({
     e.preventDefault();
     setSavingJob(true);
     try {
+      if (authStatus.staticHosting) {
+        const pat = requireGithubPatForStaticWrite();
+        if (!pat) return;
+        const isEdit = Boolean(jobForm.id);
+        const updatedSnap = await commitRepoFeedFile(
+          pat,
+          (current) => {
+            const existingJobs = Array.isArray(current.jobs)
+              ? ([...current.jobs] as JobPosting[])
+              : [];
+            if (isEdit) {
+              const idx = existingJobs.findIndex((j) => j.id === jobForm.id);
+              if (idx === -1) throw new Error('Job not found in jobs.json.');
+              const prev = existingJobs[idx];
+              existingJobs[idx] = {
+                ...prev,
+                title: jobForm.title.trim() || prev.title,
+                departmentName: jobForm.departmentName.trim() || prev.departmentName,
+                advtNumber: jobForm.advtNumber.trim() || prev.advtNumber,
+                category: jobForm.category || prev.category,
+                applicationStartDate:
+                  jobForm.applicationStartDate || prev.applicationStartDate,
+                lastDateToApply: jobForm.lastDateToApply || prev.lastDateToApply,
+                examDate: jobForm.examDate.trim() || prev.examDate,
+                salaryDetails: jobForm.salaryDetails.trim() || prev.salaryDetails,
+                totalVacancies: Math.max(1, Number(jobForm.totalVacancies) || 1),
+                jobLocation: jobForm.jobLocation.trim() || prev.jobLocation,
+                state: jobForm.state.trim() || prev.state,
+                officialNotificationPdf: validateSafeHttpUrl(
+                  jobForm.officialNotificationPdf
+                ),
+                applyOnlineLink: validateSafeHttpUrl(jobForm.applyOnlineLink),
+                qualifications:
+                  jobForm.qualifications.length > 0
+                    ? jobForm.qualifications
+                    : prev.qualifications,
+                ageLimit: {
+                  minAge: Number(jobForm.minAge) || prev.ageLimit.minAge,
+                  maxAge: Number(jobForm.maxAge) || prev.ageLimit.maxAge,
+                  relaxationScSt: jobForm.relaxationScSt || prev.ageLimit.relaxationScSt,
+                  relaxationObc: jobForm.relaxationObc || prev.ageLimit.relaxationObc,
+                  relaxationPwd: jobForm.relaxationPwd || prev.ageLimit.relaxationPwd,
+                },
+                shortDescription:
+                  jobForm.shortDescription.trim() || prev.shortDescription,
+                isTrending: Boolean(jobForm.isTrending),
+              };
+            } else {
+              const title = jobForm.title.trim();
+              const advtNumber = jobForm.advtNumber.trim();
+              const newJob: JobPosting = {
+                id: `job-${Date.now().toString(36)}`,
+                slug: slugifyJobTitle(title, advtNumber),
+                title,
+                departmentName: jobForm.departmentName.trim(),
+                advtNumber,
+                applicationStartDate:
+                  jobForm.applicationStartDate || new Date().toISOString().slice(0, 10),
+                lastDateToApply: jobForm.lastDateToApply,
+                examDate: jobForm.examDate.trim() || 'To Be Notified',
+                salaryDetails: jobForm.salaryDetails.trim() || 'As per Govt Pay Matrix',
+                totalVacancies: Math.max(1, Number(jobForm.totalVacancies) || 1),
+                jobLocation: jobForm.jobLocation.trim() || 'All India',
+                state: jobForm.state.trim() || 'All India',
+                officialNotificationPdf: validateSafeHttpUrl(
+                  jobForm.officialNotificationPdf || 'https://ncs.gov.in/'
+                ),
+                applyOnlineLink: validateSafeHttpUrl(
+                  jobForm.applyOnlineLink || 'https://ncs.gov.in/'
+                ),
+                category: jobForm.category || 'State Government Jobs',
+                qualifications:
+                  jobForm.qualifications.length > 0
+                    ? jobForm.qualifications
+                    : ['Graduates'],
+                ageLimit: {
+                  minAge: Math.max(16, Number(jobForm.minAge) || 18),
+                  maxAge: Math.max(18, Number(jobForm.maxAge) || 30),
+                  relaxationScSt: jobForm.relaxationScSt || '5 Years',
+                  relaxationObc: jobForm.relaxationObc || '3 Years',
+                  relaxationPwd: jobForm.relaxationPwd || 'As per Government Rules',
+                },
+                shortDescription:
+                  jobForm.shortDescription.trim() ||
+                  `${jobForm.departmentName.trim()} recruitment notification (${advtNumber}).`,
+                sourcePortal: 'Admin Published',
+                isTrending: Boolean(jobForm.isTrending),
+                createdAt: new Date().toISOString(),
+              };
+              existingJobs.unshift(newJob);
+            }
+            return {
+              ...current,
+              ...(storedJsonHash && !current.adminCredentialHash
+                ? { adminCredentialHash: storedJsonHash }
+                : {}),
+              jobs: existingJobs,
+            };
+          },
+          isEdit
+            ? `chore: update job ${jobForm.title.trim()}`
+            : `feat: publish job ${jobForm.title.trim()}`
+        );
+        if (storedJsonHash) setHashInRepo(true);
+        setJobForm(EMPTY_JOB_FORM);
+        onApplyStaticSnapshot(updatedSnap);
+        onToast(
+          isEdit
+            ? 'Job notification updated in public/feeds/jobs.json.'
+            : 'New government job published to public/feeds/jobs.json.'
+        );
+        return;
+      }
+
       const isEdit = Boolean(jobForm.id);
       const url = isEdit ? `/api/admin/jobs/${jobForm.id}` : '/api/admin/jobs';
       const method = isEdit ? 'PUT' : 'POST';
@@ -292,8 +577,8 @@ export function AdminPanel({
         await onRefreshPortal();
         onToast(isEdit ? 'Job notification updated.' : 'New government job published.');
       }
-    } catch {
-      onToast('Network error saving job.');
+    } catch (err) {
+      onToast(err instanceof Error ? err.message : 'Network error saving job.');
     } finally {
       setSavingJob(false);
     }
@@ -329,6 +614,41 @@ export function AdminPanel({
 
   const deleteResource = async (endpoint: string, label: string) => {
     try {
+      if (authStatus.staticHosting) {
+        const pat = requireGithubPatForStaticWrite();
+        if (!pat) return;
+        const segments = endpoint.replace(/^\/api\/admin\//, '').split('/');
+        const collectionMap: Record<string, string> = {
+          jobs: 'jobs',
+          'admit-cards': 'admitCards',
+          results: 'results',
+          'answer-keys': 'answerKeys',
+          syllabus: 'syllabus',
+          admissions: 'admissions',
+          categories: 'categories',
+        };
+        const key = collectionMap[segments[0]];
+        const targetId = segments[1];
+        if (!key || !targetId) return;
+
+        const updatedSnap = await commitRepoFeedFile(
+          pat,
+          (current) => {
+            const list = Array.isArray(current[key]) ? current[key] : [];
+            return {
+              ...current,
+              [key]: list.filter(
+                (item) => (item as { id?: string })?.id !== targetId
+              ),
+            };
+          },
+          `chore: delete ${label} from ${key}`
+        );
+        onApplyStaticSnapshot(updatedSnap);
+        onToast(`${label} deleted from public/feeds/jobs.json.`);
+        return;
+      }
+
       const res = await fetch(endpoint, {
         method: 'DELETE',
         headers: authHeaders(),
@@ -339,8 +659,8 @@ export function AdminPanel({
         await onRefreshPortal();
         onToast(`${label} deleted.`);
       }
-    } catch {
-      onToast('Network error during deletion.');
+    } catch (err) {
+      onToast(err instanceof Error ? err.message : 'Network error during deletion.');
     }
   };
 
@@ -351,6 +671,118 @@ export function AdminPanel({
     label: string
   ) => {
     try {
+      if (authStatus.staticHosting) {
+        const pat = requireGithubPatForStaticWrite();
+        if (!pat) return;
+        const resourceType = endpoint.replace(/^\/api\/admin\//, '');
+        const nowIso = new Date().toISOString();
+        const idSuffix = Date.now().toString(36);
+
+        const updatedSnap = await commitRepoFeedFile(
+          pat,
+          (current) => {
+            if (resourceType === 'admit-cards') {
+              const item: AdmitCardItem = {
+                id: `ac-${idSuffix}`,
+                slug: slugifyJobTitle(String(body.examName || ''), 'admit-card'),
+                examName: String(body.examName || '').trim(),
+                organization: String(body.organization || '').trim(),
+                category: 'SSC Jobs',
+                releaseDate: nowIso.slice(0, 10),
+                examDate: String(body.examDate || 'Upcoming').trim(),
+                downloadUrl: validateSafeHttpUrl(String(body.downloadUrl || 'https://ssc.gov.in/')),
+                officialSiteUrl: validateSafeHttpUrl(String(body.downloadUrl || 'https://ssc.gov.in/')),
+                status: body.status === 'upcoming' ? 'upcoming' : 'available',
+                createdAt: nowIso,
+              };
+              const list = Array.isArray(current.admitCards) ? current.admitCards : [];
+              return { ...current, admitCards: [item, ...list] };
+            }
+            if (resourceType === 'results') {
+              const item: ResultItem = {
+                id: `res-${idSuffix}`,
+                slug: slugifyJobTitle(String(body.examName || ''), 'result'),
+                examName: String(body.examName || '').trim(),
+                organization: String(body.organization || '').trim(),
+                category: 'SSC Jobs',
+                resultDate: nowIso.slice(0, 10),
+                resultType: String(body.resultType || 'Merit List PDF').trim(),
+                downloadUrl: validateSafeHttpUrl(String(body.downloadUrl || 'https://ssc.gov.in/')),
+                cutoffNotes: String(body.cutoffNotes || 'Official Merit List Released').trim(),
+                createdAt: nowIso,
+              };
+              const list = Array.isArray(current.results) ? current.results : [];
+              return { ...current, results: [item, ...list] };
+            }
+            if (resourceType === 'answer-keys') {
+              const item: AnswerKeyItem = {
+                id: `ak-${idSuffix}`,
+                slug: slugifyJobTitle(String(body.examName || ''), 'answer-key'),
+                examName: String(body.examName || '').trim(),
+                organization: String(body.organization || '').trim(),
+                examDate: String(body.examDate || 'Recently Held').trim(),
+                releaseDate: nowIso.slice(0, 10),
+                objectionLastDate: String(body.objectionLastDate || 'Check Notice').trim(),
+                downloadUrl: validateSafeHttpUrl(String(body.downloadUrl || 'https://ssc.gov.in/')),
+                createdAt: nowIso,
+              };
+              const list = Array.isArray(current.answerKeys) ? current.answerKeys : [];
+              return { ...current, answerKeys: [item, ...list] };
+            }
+            if (resourceType === 'syllabus') {
+              const item: SyllabusItem = {
+                id: `syl-${idSuffix}`,
+                slug: slugifyJobTitle(String(body.examName || ''), 'syllabus'),
+                examName: String(body.examName || '').trim(),
+                organization: String(body.organization || '').trim(),
+                examPattern: String(body.examPattern || 'CBT + Skill Test').trim(),
+                subjectsSummary: String(
+                  body.subjectsSummary || 'General Awareness, Reasoning, Quantitative Aptitude'
+                ).trim(),
+                pdfUrl: validateSafeHttpUrl(String(body.pdfUrl || 'https://upsc.gov.in/')),
+                updatedYear: Number(body.updatedYear) || 2026,
+              };
+              const list = Array.isArray(current.syllabus) ? current.syllabus : [];
+              return { ...current, syllabus: [item, ...list] };
+            }
+            if (resourceType === 'admissions') {
+              const item: AdmissionItem = {
+                id: `adm-${idSuffix}`,
+                slug: slugifyJobTitle(String(body.programName || ''), 'admission'),
+                programName: String(body.programName || '').trim(),
+                conductingBody: String(body.conductingBody || '').trim(),
+                admissionLevel: String(body.admissionLevel || 'Entrance Exam').trim(),
+                lastDate: String(body.lastDate || '2027-01-31').trim(),
+                eligibility: String(body.eligibility || '12th Pass / Graduate').trim(),
+                applyUrl: validateSafeHttpUrl(String(body.applyUrl || 'https://exams.nta.ac.in/')),
+                brochurePdfUrl: validateSafeHttpUrl(String(body.applyUrl || 'https://exams.nta.ac.in/')),
+              };
+              const list = Array.isArray(current.admissions) ? current.admissions : [];
+              return { ...current, admissions: [item, ...list] };
+            }
+            if (resourceType === 'categories') {
+              const name = String(body.name || '').trim();
+              const item: CategoryItem = {
+                id: `cat-${idSuffix}`,
+                name,
+                slug: slugifyJobTitle(name),
+                description:
+                  String(body.description || '').trim() || `${name} recruitment notifications`,
+                isFeatured: true,
+              };
+              const list = Array.isArray(current.categories) ? current.categories : [];
+              return { ...current, categories: [...list, item] };
+            }
+            return current;
+          },
+          `feat: add ${label} via Admin Panel`
+        );
+        onSuccessReset();
+        onApplyStaticSnapshot(updatedSnap);
+        onToast(`${label} saved to public/feeds/jobs.json.`);
+        return;
+      }
+
       const res = await fetch(endpoint, {
         method: 'POST',
         headers: authHeaders(),
@@ -364,8 +796,8 @@ export function AdminPanel({
         await onRefreshPortal();
         onToast(`${label} added.`);
       }
-    } catch {
-      onToast(`Network error creating ${label}.`);
+    } catch (err) {
+      onToast(err instanceof Error ? err.message : `Network error creating ${label}.`);
     }
   };
 
@@ -396,36 +828,6 @@ export function AdminPanel({
             <p className="mt-6 text-sm text-slate-500 dark:text-slate-400">
               Checking admin configuration...
             </p>
-          ) : authStatus.staticHosting ? (
-            <div className="mt-6 space-y-4">
-              <div className="rounded-xl border border-amber-300/70 dark:border-amber-700/60 bg-amber-50/80 dark:bg-amber-950/30 p-4 text-xs text-amber-950 dark:text-amber-100 space-y-2">
-                <p className="font-semibold">
-                  Running in GitHub Pages Static JSON Mode
-                </p>
-                <p className="leading-relaxed">
-                  Visitors are reading live open notifications directly from your GitHub JSON feed. To add or update jobs, edit{' '}
-                  <code className="font-mono-tabular">public/feeds/jobs.json</code> in your repository or trigger the Daily Jobs JSON Sync workflow in GitHub Actions.
-                </p>
-              </div>
-              <div className="flex flex-wrap gap-2.5">
-                <a
-                  href="https://raw.githubusercontent.com/niteshuday/sarkari-job-result/master/public/feeds/jobs.json"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="rounded-xl bg-blue-950 px-4 py-2 text-xs font-semibold text-white hover:bg-blue-900 dark:bg-amber-500 dark:text-slate-950"
-                >
-                  Open Live GitHub JSON Feed
-                </a>
-                <a
-                  href="https://github.com/niteshuday/sarkari-job-result/actions"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="rounded-xl border border-slate-200 dark:border-slate-700 px-4 py-2 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800"
-                >
-                  Open GitHub Actions Sync
-                </a>
-              </div>
-            </div>
           ) : authStatus.needsBootstrap ? (
             <form onSubmit={handleBootstrap} className="mt-6 space-y-4">
               <div>
@@ -462,6 +864,37 @@ export function AdminPanel({
                   className="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-white/90 dark:bg-slate-900/90 px-3.5 py-2.5 text-sm text-slate-900 dark:text-white"
                 />
               </div>
+              {authStatus.staticHosting && (
+                <div>
+                  <div className="flex items-center justify-between mb-1">
+                    <label
+                      htmlFor="admin-setup-gh-token"
+                      className="block text-xs font-semibold text-slate-700 dark:text-slate-200"
+                    >
+                      GitHub Personal Access Token (to save password in jobs.json)
+                    </label>
+                    <a
+                      href="https://github.com/settings/tokens?type=beta"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-[11px] font-medium text-blue-900 dark:text-amber-400 hover:underline"
+                    >
+                      Create Token
+                    </a>
+                  </div>
+                  <input
+                    id="admin-setup-gh-token"
+                    type="password"
+                    value={setupGithubToken}
+                    onChange={(e) => setSetupGithubToken(e.target.value)}
+                    placeholder="github_pat_... (Contents + Actions write)"
+                    className="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-white/90 dark:bg-slate-900/90 px-3.5 py-2.5 text-sm text-slate-900 dark:text-white"
+                  />
+                  <p className="mt-1 text-[11px] text-slate-500 dark:text-slate-400">
+                    Stores your salted password hash in <code className="font-mono-tabular">public/feeds/jobs.json</code> so every browser asks for this password.
+                  </p>
+                </div>
+              )}
               {authError && (
                 <p role="alert" className="text-xs font-medium text-rose-600 dark:text-rose-400">
                   {authError}
@@ -570,6 +1003,79 @@ export function AdminPanel({
         </div>
       </div>
 
+      {/* GitHub Pages Sync & Commit Token Connection */}
+      {authStatus.staticHosting && (
+        <div className="glass-surface rounded-2xl p-4 sm:p-5 flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+          <div className="space-y-0.5">
+            <div className="flex items-center gap-2">
+              <span className="text-xs font-bold text-slate-900 dark:text-white">
+                GitHub Actions &amp; JSON Sync Connection
+              </span>
+              <span
+                className={`rounded-full px-2 py-0.5 text-[10px] font-semibold ${
+                  githubToken.trim()
+                    ? 'bg-emerald-100 text-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300'
+                    : 'bg-amber-100 text-amber-800 dark:bg-amber-950/60 dark:text-amber-300'
+                }`}
+              >
+                {githubToken.trim() ? 'Token Ready' : 'Token Needed for Write/Sync'}
+              </span>
+            </div>
+            <p className="text-[11px] text-slate-500 dark:text-slate-400">
+              Repository: <code className="font-mono-tabular">{GITHUB_REPO_OWNER}/{GITHUB_REPO_NAME}</code> · Token stays only in this browser tab session.
+            </p>
+          </div>
+
+          <div className="flex flex-wrap items-center gap-2">
+            <input
+              ref={patInputRef}
+              type="password"
+              value={githubToken}
+              onChange={(e) => updateSessionGithubToken(e.target.value)}
+              placeholder="Paste GitHub PAT (Contents + Actions write)"
+              aria-label="GitHub Personal Access Token"
+              className="w-full sm:w-72 rounded-xl border border-slate-200 dark:border-slate-700 bg-white/90 dark:bg-slate-900/90 px-3 py-2 text-xs text-slate-900 dark:text-slate-100"
+            />
+            {!hashInRepo && storedJsonHash && githubToken.trim() && (
+              <button
+                type="button"
+                onClick={async () => {
+                  try {
+                    const updatedSnap = await commitRepoFeedFile(
+                      githubToken.trim(),
+                      (current) => ({ ...current, adminCredentialHash: storedJsonHash }),
+                      'chore: save admin password hash to jobs.json'
+                    );
+                    setHashInRepo(true);
+                    if (typeof window !== 'undefined') {
+                      window.localStorage.removeItem(LOCAL_ADMIN_HASH_KEY);
+                    }
+                    onApplyStaticSnapshot(updatedSnap);
+                    onToast('Admin password hash saved to public/feeds/jobs.json.');
+                  } catch (err) {
+                    onToast(
+                      err instanceof Error ? err.message : 'Failed to save password hash.'
+                    );
+                  }
+                }}
+                className="rounded-xl bg-emerald-700 px-3 py-2 text-xs font-semibold text-white hover:bg-emerald-600 cursor-pointer"
+              >
+                Save Password to jobs.json
+              </button>
+            )}
+            <a
+              href={`https://github.com/${GITHUB_REPO_OWNER}/${GITHUB_REPO_NAME}/actions/workflows/daily-sync.yml`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1 rounded-xl border border-slate-200 dark:border-slate-700 px-3 py-2 text-xs font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800"
+            >
+              <span>Actions</span>
+              <ExternalLink className="h-3 w-3" aria-hidden="true" />
+            </a>
+          </div>
+        </div>
+      )}
+
       {/* Admin Sub-Navigation Tabs */}
       <div className="flex flex-wrap items-center gap-1.5">
         {ADMIN_TABS.map((tab) => (
@@ -669,7 +1175,7 @@ export function AdminPanel({
                     Custom GitHub / JSON Feed URL (Optional)
                   </label>
                   <a
-                    href="/api/feeds/jobs.json"
+                    href={authStatus.staticHosting ? GITHUB_RAW_FEED_URL : '/api/feeds/jobs.json'}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-[11px] font-medium text-blue-900 dark:text-amber-400 hover:underline"

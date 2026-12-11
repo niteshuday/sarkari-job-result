@@ -165,6 +165,7 @@ export interface PortalPayload {
   cronStatus: CronStatus;
   subscriberCount: number;
   customFeedUrl?: string | null;
+  adminCredentialHash?: string | null;
 }
 
 export interface JobFilterInput {

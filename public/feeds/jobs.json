@@ -1,6 +1,7 @@
 {
   "generatedAt": "2026-12-06T07:27:57.658Z",
   "portal": "Bharat Sarkari Jobs Portal",
+  "adminCredentialHash": null,
   "counts": {
     "jobs": 17,
     "admitCards": 6,

@@ -31,6 +31,9 @@ jobs:
         run: npm install --no-audit --no-fund --legacy-peer-deps
 
       - name: Refresh open jobs JSON snapshot and sitemap
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          EXTERNAL_JOBS_JSON_URL: ${{ secrets.EXTERNAL_JOBS_JSON_URL }}
         run: npx tsx server/scripts/exportFeedSnapshot.ts
 
       - name: Build static portal for GitHub Pages
