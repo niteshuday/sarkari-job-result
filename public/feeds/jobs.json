@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-06T07:27:57.658Z",
+  "generatedAt": "2026-12-11T15:38:04.870Z",
   "portal": "Bharat Sarkari Jobs Portal",
-  "adminCredentialHash": null,
+  "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
     "jobs": 17,
     "admitCards": 6,
