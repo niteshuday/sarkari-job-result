@@ -1,15 +1,254 @@
 {
-  "generatedAt": "2026-12-11T15:39:31.989Z",
+  "generatedAt": "2026-12-12T15:01:04.187Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 40,
+    "jobs": 47,
     "admitCards": 6,
     "results": 6,
     "answerKeys": 4
   },
   "expiredJobsCount": 2,
   "jobs": [
+    {
+      "id": "rss-ssc-chsl-exam-date-2026-out-check-revised-tier-1",
+      "slug": "ssc-chsl-exam-date-2026-out-check-revised-tier-1-exam-schedule-and-shift-central",
+      "title": "SSC CHSL Exam Date 2026 Out, Check Revised Tier 1 Exam Schedule and Shift",
+      "departmentName": "Adda247",
+      "advtNumber": "FEED/2026/B08F0482",
+      "applicationStartDate": "2026-12-10",
+      "lastDateToApply": "2027-01-09",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 100,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1saGZTV0tqYUEtVU11eS0wTFlqRGhuSWRWbEU1S3hES3czRUdFMTRXUjVWTWJYVV9vV3pNLXVDYmVmQ0J1Q2t0LVliREFWV21Hb2x3cTN0cExFWUZ5UVpxWU0tbDdQQVBQT3FfSnlINGhzaDg?oc=5",
+      "applyOnlineLink": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1saGZTV0tqYUEtVU11eS0wTFlqRGhuSWRWbEU1S3hES3czRUdFMTRXUjVWTWJYVV9vV3pNLXVDYmVmQ0J1Q2t0LVliREFWV21Hb2x3cTN0cExFWUZ5UVpxWU0tbDdQQVBQT3FfSnlINGhzaDg?oc=5",
+      "category": "SSC Jobs",
+      "qualifications": [
+        "SSC Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "SSC CHSL Exam Date 2026 Out, Check Revised Tier 1 Exam Schedule and Shift Adda247",
+      "sourcePortal": "Adda247 Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-10T08:00:00.000Z"
+    },
+    {
+      "id": "rss-rbi-grade-a-notification-2026-out-for-40-posts-l",
+      "slug": "rbi-grade-a-notification-2026-out-for-40-posts-last-date-24-december-central",
+      "title": "RBI Grade A Notification 2026 Out for 40 Posts, Last Date 24 December",
+      "departmentName": "Bankersadda",
+      "advtNumber": "FEED/2026/B429CF3E",
+      "applicationStartDate": "2026-12-10",
+      "lastDateToApply": "2027-01-09",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 40,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyeWoybnZoRzVqekdKRnRib0pQdGRMR2JLTWhVRm5vOVYzQmF5NWhpVnIwbm9KUkFfSW9rdXk1eEx2VnMtZDJmYzRna2lBNXk4dzAybWRreXRGZWNDUWRaSklidXpnUGhsVEV0dWUtaw?oc=5",
+      "applyOnlineLink": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyeWoybnZoRzVqekdKRnRib0pQdGRMR2JLTWhVRm5vOVYzQmF5NWhpVnIwbm9KUkFfSW9rdXk1eEx2VnMtZDJmYzRna2lBNXk4dzAybWRreXRGZWNDUWRaSklidXpnUGhsVEV0dWUtaw?oc=5",
+      "category": "Banking Jobs",
+      "qualifications": [
+        "Banking Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "RBI Grade A Notification 2026 Out for 40 Posts, Last Date 24 December Bankersadda",
+      "sourcePortal": "Bankersadda Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-10T08:00:00.000Z"
+    },
+    {
+      "id": "rss-latest-government-jobs-on-12-december-2026-24906",
+      "slug": "latest-government-jobs-on-12-december-2026-24906-all-india-vacancies-open-now-indgovtjobs",
+      "title": "Latest Government Jobs on 12 December 2026 (24906+ All India Vacancies Open Now)",
+      "departmentName": "IndGovtJobs Employment News",
+      "advtNumber": "FEED/2026/D67CFA9E",
+      "applicationStartDate": "2026-12-11",
+      "lastDateToApply": "2027-01-10",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 100,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://www.indgovtjobs.in/2015/10/Government-Jobs.html",
+      "applyOnlineLink": "https://www.indgovtjobs.in/2015/10/Government-Jobs.html",
+      "category": "SSC Jobs",
+      "qualifications": [
+        "SSC Jobs",
+        "10th Pass Jobs",
+        "12th Pass Jobs",
+        "Diploma Holders",
+        "Engineers",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "IndGovtJobs.in daily updates latest Government Jobs (Sarkari Naukri) opening in Central Government, State Government, Public Sector Companies, Public Sector Banks, Indian Railway, Army, Navy, Air Force and Government organizing Institutions, Organizations and Universities. ✅ Education wise Government Jobs List Indian citizens find your qualification based government job vacancies like 8th Passed Govt Jobs, 10th Passed Govt Jobs, 12th Pass Govt Jo",
+      "sourcePortal": "IndGovtJobs Employment News Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-11T15:54:51.000Z"
+    },
+    {
+      "id": "rss-latest-graduate-govt-jobs-2026-all-india-degree-",
+      "slug": "latest-graduate-govt-jobs-2026-all-india-degree-govt-job-notifications-indgovtjobs",
+      "title": "Latest Graduate Govt Jobs 2026 – All India Degree Govt Job Notifications",
+      "departmentName": "IndGovtJobs Employment News",
+      "advtNumber": "FEED/2026/BD5BE9CE",
+      "applicationStartDate": "2026-12-11",
+      "lastDateToApply": "2027-01-10",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 100,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://www.indgovtjobs.in/2013/09/government-jobs-for-graduates-2013-2014.html",
+      "applyOnlineLink": "https://www.indgovtjobs.in/2013/09/government-jobs-for-graduates-2013-2014.html",
+      "category": "SSC Jobs",
+      "qualifications": [
+        "SSC Jobs",
+        "Diploma Holders",
+        "Engineers",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Latest Graduate Govt Jobs 2026-27 across India: Candidates who have completed BA, B.Sc, B.Com or any 3-Year Degree (UG) and are searching for Government Jobs in India can find the latest and upcoming Graduate Govt Job vacancies here. Central Government, State Government, Public Sector Undertakings (PSUs) and Government organizations regularly recruit Degree holders for various posts across India. ✅ Latest Fresher Graduate Govt Job Notifications 2",
+      "sourcePortal": "IndGovtJobs Employment News Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-11T16:01:13.000Z"
+    },
+    {
+      "id": "rss-latest-driver-govt-jobs-2026-100-vacancies-open-",
+      "slug": "latest-driver-govt-jobs-2026-100-vacancies-open-indgovtjobs",
+      "title": "Latest Driver Govt Jobs 2026 (100+ Vacancies Open)",
+      "departmentName": "IndGovtJobs Employment News",
+      "advtNumber": "FEED/2026/B138F72F",
+      "applicationStartDate": "2026-12-11",
+      "lastDateToApply": "2027-01-10",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 100,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://www.indgovtjobs.in/2015/10/Driver-Govt-Jobs.html",
+      "applyOnlineLink": "https://www.indgovtjobs.in/2015/10/Driver-Govt-Jobs.html",
+      "category": "SSC Jobs",
+      "qualifications": [
+        "SSC Jobs",
+        "10th Pass Jobs",
+        "12th Pass Jobs",
+        "Diploma Holders",
+        "Engineers",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Latest and Upcoming Driver Jobs 2026 in Government Sector: Various Driver Jobs, driving vacancies are available in State and Central Government Sectors, Govt Organizations and Public Sector Companies. Heavy Motor Vehicle (HMV) / Light Motor Vehicle (LMV) License Holders are eligible to apply for Driver Vacancies in Indian Government Recruitment in the Year 2026. Every week, the IndGovtJobs Blog updates driver government vacancies. ✅ Latest Driver",
+      "sourcePortal": "IndGovtJobs Employment News Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-11T16:10:19.000Z"
+    },
+    {
+      "id": "rss-heavy-water-board-recruitment-2027-apply-online-",
+      "slug": "heavy-water-board-recruitment-2027-apply-online-for-15-nurse-scientific-officer-posts-last-date-",
+      "title": "Heavy Water Board Recruitment 2027 - Apply Online for 15 Nurse & Scientific Officer Posts | Last Date 06-01-2027",
+      "departmentName": "IndGovtJobs Employment News",
+      "advtNumber": "FEED/2026/082CE7E4",
+      "applicationStartDate": "2026-12-12",
+      "lastDateToApply": "2027-01-11",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 15,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://www.indgovtjobs.in/2026/12/heavy-water-board-recruitment.html",
+      "applyOnlineLink": "https://www.indgovtjobs.in/2026/12/heavy-water-board-recruitment.html",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "12th Pass Jobs",
+        "Diploma Holders",
+        "Engineers",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Heavy Water Board Recruitment 2027 apply for Nurse and Scientific Officer Posts: Heavy Water Board (HWB), under the Department of Atomic Energy, Government of India, has invited online applications from eligible Indian citizens for 15 vacancies of Scientific Officer-C (General Duty Medical Officer) and Nurse-A in its industrial establishments across India. Online applications can be submitted from 7 December 2026 to 6 January 2027. On this page, ",
+      "sourcePortal": "IndGovtJobs Employment News Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-12T04:16:30.000Z"
+    },
+    {
+      "id": "rss-latest-nursing-govt-jobs-2026-staff-nurse-anm-nu",
+      "slug": "latest-nursing-govt-jobs-2026-staff-nurse-anm-nursing-officer-vacancies-indgovtjobs",
+      "title": "Latest Nursing Govt Jobs 2026 – Staff Nurse, ANM, Nursing Officer Vacancies",
+      "departmentName": "IndGovtJobs Employment News",
+      "advtNumber": "FEED/2026/01875B38",
+      "applicationStartDate": "2026-12-12",
+      "lastDateToApply": "2027-01-11",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 100,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://www.indgovtjobs.in/2013/12/nursing-govt-jobs-vacancy.html",
+      "applyOnlineLink": "https://www.indgovtjobs.in/2013/12/nursing-govt-jobs-vacancy.html",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Diploma Holders",
+        "Engineers",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "All India Latest and Upcoming Nursing Jobs 2026-27 in Government Hospitals and Govt Sectors - Staff Nurse, ANM, Midwife, and Nursing Officer Vacancies: Both fresher and experienced nurses can find the latest government job notifications in the following table. ✅ Latest Nurse Jobs 2026 in Govt Hospitals &amp; Govt Sectors: Name of the Post - Total Vacancies Last Date Govt Organization Nurse-A - 09 06/01/2027 Heavy Water Board Apprentice (Nursing) ",
+      "sourcePortal": "IndGovtJobs Employment News Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-12T04:17:31.000Z"
+    },
     {
       "id": "rss-fci-recruitment-2026-for-33-566-expected-vacanci",
       "slug": "fci-recruitment-2026-for-33-566-expected-vacancies-check-eligibility-and-exam-details-central",
@@ -1682,6 +1921,18 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-bc895b69",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 7,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 7 open jobs (47 total open), 0 admit cards, 0 results; archived 0 expired.",
+      "executedAt": "2026-12-12T15:01:03.484Z"
+    },
+    {
       "id": "sync-65411d24",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -1734,8 +1985,8 @@
   "cronStatus": {
     "enabled": true,
     "intervalHours": 24,
-    "lastRunAt": "2026-12-11T15:39:31.243Z",
-    "nextRunAt": "2026-12-12T15:39:31.989Z",
+    "lastRunAt": "2026-12-12T15:01:03.484Z",
+    "nextRunAt": "2026-12-13T15:01:04.187Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
