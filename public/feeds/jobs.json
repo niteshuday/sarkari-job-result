@@ -1,15 +1,80 @@
 {
-  "generatedAt": "2026-12-13T06:25:13.160Z",
+  "generatedAt": "2026-12-13T06:47:14.917Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 0,
+    "jobs": 2,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 5
   },
   "expiredJobsCount": 0,
-  "jobs": [],
+  "jobs": [
+    {
+      "id": "rss-tmc-hbch-varanasi-recruitment-2026-apply-online-",
+      "slug": "tmc-hbch-varanasi-recruitment-2026-apply-online-for-2-senior-resident-fellowship-and-more-posts-",
+      "title": "TMC HBCH Varanasi Recruitment 2026 – Apply Online for 2 Senior Resident, Fellowship and More Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/A1B4A73C",
+      "applicationStartDate": "2026-12-12",
+      "lastDateToApply": "2026-12-27",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 100,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://tmc.gov.in/postmaster/ViewFile.aspx?FileId=ze0Am9IIv6zuR53a8JOqsQ==",
+      "applyOnlineLink": "https://tmc.gov.in/postmaster/Careers",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Tata Memorial Centre - Homi Bhabha Cancer Hospital, Varanasi (TMC HBCH Varanasi) has released Notification No. VAR/ACA/58/2026 for 2 vacancies, including One Year Fellowship in Patient Blood Management in Oncology and Senior Resident posts. Eligible candidates can apply online at tmc.gov.in till 27 December 2026.",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-12T11:36:53.000Z"
+    },
+    {
+      "id": "rss-cdpo-basohli-recruitment-2026-apply-offline-for-",
+      "slug": "cdpo-basohli-recruitment-2026-apply-offline-for-8-anganwadi-worker-anganwadi-helper-posts-freejo",
+      "title": "CDPO Basohli Recruitment 2026 – Apply Offline for 8 Anganwadi Worker, Anganwadi Helper Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/9EA449BE",
+      "applicationStartDate": "2026-12-12",
+      "lastDateToApply": "2026-12-28",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 100,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s3eb163727917cbba1eea208541a643e74/uploads/2026/12/17970725381683.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Office of the Child Development Project Officer, POSHAN Basohli (ICDS Project Basohli) (CDPO Basohli) has invited offline applications for 8 vacancies, including Anganwadi Worker (Sangini) and Anganwadi Helper (Sahayika) posts. Applications can be submitted from 14 December 2026 to 28 December 2026.",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-12T11:40:28.000Z"
+    }
+  ],
   "admitCards": [
     {
       "id": "rss-ac-166DBA65",
@@ -394,6 +459,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-86741902",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 4,
+      "jobsAdded": 2,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 4 feeds: added 2 open jobs (2 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
+      "executedAt": "2026-12-13T06:47:04.435Z"
+    },
+    {
       "id": "sync-4578cd5e",
       "runType": "scheduled_cron",
       "sourcesChecked": 4,
@@ -411,8 +489,8 @@
   "cronStatus": {
     "enabled": true,
     "intervalHours": 6,
-    "lastRunAt": "2026-12-13T06:25:03.974Z",
-    "nextRunAt": "2026-12-13T12:25:13.160Z",
+    "lastRunAt": "2026-12-13T06:47:04.435Z",
+    "nextRunAt": "2026-12-13T12:47:14.917Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
