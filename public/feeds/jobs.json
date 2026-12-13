@@ -1,15 +1,193 @@
 {
-  "generatedAt": "2026-12-13T07:02:45.916Z",
+  "generatedAt": "2026-12-13T07:25:47.280Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 3,
+    "jobs": 8,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 5
   },
   "expiredJobsCount": 0,
   "jobs": [
+    {
+      "id": "rss-rbi-officers-grade-a-notification-2026-apply-onl",
+      "slug": "rbi-officers-grade-a-notification-2026-apply-online-fastjob",
+      "title": "RBI Officers Grade A Notification 2026 Apply Online",
+      "departmentName": "FastJob Live Feed",
+      "advtNumber": "FEED/2026/B1BE88B0",
+      "applicationStartDate": "2026-12-08",
+      "lastDateToApply": "2026-12-24",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 2026,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://rbi.org.in/",
+      "applyOnlineLink": "https://ibpsreg.ibps.in/rbiocsgaug26/",
+      "category": "Banking Jobs",
+      "qualifications": [
+        "Banking Jobs",
+        "10th Pass Jobs",
+        "12th Pass Jobs",
+        "Diploma Holders",
+        "Engineers",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "RBI Officers Grade A Notification 2026: The Reserve Bank of India has released the application form for the Officers in Grade ‘A’ (DR) (General) in the CSG Cadre – PY 2026 post. The official website for the RBI Officers Grade A Notification 2026 Apply Online is https://rbi.org.in/ . This blog post provides comprehensive information on the RBI Officers Grade A Vacancy 2026, including educational qualifications, age limits, reservation details, syl",
+      "sourcePortal": "FastJob Live Feed Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-08T18:43:00.000Z"
+    },
+    {
+      "id": "rss-delhi-state-health-mission-recruitment-2026-appl",
+      "slug": "delhi-state-health-mission-recruitment-2026-apply-online-fastjob",
+      "title": "Delhi State Health Mission Recruitment 2026 Apply Online",
+      "departmentName": "FastJob Live Feed",
+      "advtNumber": "FEED/2026/A7DB1AC2",
+      "applicationStartDate": "2026-12-09",
+      "lastDateToApply": "2026-12-16",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 2026,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://dshm.delhi.gov.in/PDF/052026_PMABHIM.pdf",
+      "applyOnlineLink": "https://dshm.delhi.gov.in/mis/(S(texyzl0kwumx2v51molyjcm2))/VaccinationSite/RegistrationForm.aspx",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "10th Pass Jobs",
+        "12th Pass Jobs",
+        "Diploma Holders",
+        "Engineers",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Delhi State Health Mission Recruitment 2026: The Delhi State Health Mission has released the application form for the Medical Officer/Pharmacist/Multipurpose Health Worker (MPHW) posts. The official website for the Delhi State Health Mission Recruitment 2026 Apply Online is https://dshm.delhi.gov.in/ . This blog post provides comprehensive information on the Delhi State Health Mission Recruitment 2026 Notification, including educational qualifica",
+      "sourcePortal": "FastJob Live Feed Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-09T18:31:04.000Z"
+    },
+    {
+      "id": "rss-2026-40-000-fastjob",
+      "slug": "2026-40-000-fastjob",
+      "title": "यूपी में कौन-कौन सी वैकेंसी निकली है 2026 (40,000+ वैकेंसी)",
+      "departmentName": "FastJob Live Feed",
+      "advtNumber": "FEED/2026/26E43123",
+      "applicationStartDate": "2026-12-10",
+      "lastDateToApply": "2026-12-16",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 17735,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s349182f81e6a13cf5eaa496d51fea6406/uploads/2026/12/17966416284278.pdf",
+      "applyOnlineLink": "#",
+      "category": "Police Jobs",
+      "qualifications": [
+        "Police Jobs",
+        "10th Pass Jobs",
+        "12th Pass Jobs",
+        "Diploma Holders",
+        "Engineers",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "यूपी में कौन-कौन सी वैकेंसी निकली है 2026 ( November 2026 Me Kon Kon Si Vacancy Nikli Hai ): उत्तर प्रदेश के युवाओं में सालों से सरकारी नौकरी का बहुत तगड़ा क्रेज रहा है। उत्तर प्रदेश में प्रत्येक वर्ष लाखों युवा सरकारी नौकरी की तैयारी के लिए अपने घरों से निकलकर दूसरे शहरों में जाकर पढ़ाई करते हैं। तो यदि आप उन आकांक्षी युवाओं में से एक हैं तो आपको यह जानकारी अवश्य होनी चाहिए कि यूपी में कौन-कौन सी वैकेंसी निकली है, जिससे आप अपना एप्लीकेशन फॉर्म स",
+      "sourcePortal": "FastJob Live Feed Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-10T14:07:19.000Z"
+    },
+    {
+      "id": "rss-cgssb-forest-guard-recruitment-2026-apply-online",
+      "slug": "cgssb-forest-guard-recruitment-2026-apply-online-fastjob",
+      "title": "CGSSB Forest Guard Recruitment 2026 Apply Online",
+      "departmentName": "FastJob Live Feed",
+      "advtNumber": "FEED/2026/90791DFE",
+      "applicationStartDate": "2026-12-11",
+      "lastDateToApply": "2026-12-21",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 2026,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cgssb.cgstate.gov.in/uploads/pdfs/435c5243-3074-49c8-aec2-22b36de0fe47.pdf",
+      "applyOnlineLink": "https://cgssb.cgstate.gov.in/Post?PostID=FDFG26ONLINE",
+      "category": "SSC Jobs",
+      "qualifications": [
+        "SSC Jobs",
+        "10th Pass Jobs",
+        "12th Pass Jobs",
+        "Diploma Holders",
+        "Engineers",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "CGSSB Forest Guard Recruitment 2026: The Chhattisgarh Staff Selection Board, Raipur (CGSSB), has released the application form for the Forest Guard post. The official website for the CGSSB Forest Guard Recruitment 2026 Apply Online is https://cgssb.cgstate.gov.in/ . This blog post provides comprehensive information on the CGSSB Forest Guard Recruitment 2026 Notification, including educational qualifications, age limits, reservation details, sylla",
+      "sourcePortal": "FastJob Live Feed Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-11T19:44:51.000Z"
+    },
+    {
+      "id": "rss-bpsc-aedo-vacancy-2026-apply-online-935-posts-fa",
+      "slug": "bpsc-aedo-vacancy-2026-apply-online-935-posts-fastjob",
+      "title": "BPSC AEDO Vacancy 2026 Apply Online: 935 Posts",
+      "departmentName": "FastJob Live Feed",
+      "advtNumber": "FEED/2026/DA2AB9BF",
+      "applicationStartDate": "2026-12-11",
+      "lastDateToApply": "2026-12-31",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 935,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/AEDO-Advt-No.-16-2026_BPSC-20261126-d39c5b.pdf",
+      "applyOnlineLink": "https://bpsconline.bihar.gov.in/candidate/login",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Diploma Holders",
+        "Engineers",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "BPSC AEDO Vacancy 2026 Apply Online For 935 Posts BPSC AEDO Vacancy 2026 Apply Online: The Bihar Public Service Commission has released the application form for the post of AEDO (सहायक शिक्षा विकास पदाधिकारी) . The official website of the BPSC AEDO Recruitment 2026 is https://bpsc.bihar.gov.in/. This blog post provides comprehensive information on the BPSC AEDO Vacancy 2026, including educational qualifications, age limits, reservation details, s",
+      "sourcePortal": "FastJob Live Feed Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-11T20:07:47.000Z"
+    },
     {
       "id": "rss-chengalpattu-dhs-recruitment-2026-apply-offline-",
       "slug": "chengalpattu-dhs-recruitment-2026-apply-offline-for-113-deo-lab-technician-and-more-posts-freejo",
@@ -491,6 +669,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-d71fd934",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 5,
+      "jobsAdded": 5,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 5 feeds: added 5 open jobs (8 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
+      "executedAt": "2026-12-13T07:25:27.305Z"
+    },
+    {
       "id": "sync-ab3a5a3e",
       "runType": "scheduled_cron",
       "sourcesChecked": 4,
@@ -560,8 +751,8 @@
   "cronStatus": {
     "enabled": true,
     "intervalHours": 6,
-    "lastRunAt": "2026-12-13T07:02:35.345Z",
-    "nextRunAt": "2026-12-13T13:02:45.916Z",
+    "lastRunAt": "2026-12-13T07:25:27.305Z",
+    "nextRunAt": "2026-12-13T13:25:47.280Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
