@@ -15,7 +15,8 @@ import { useEffect, useState } from 'react';
 import {
   calculateExpiryCountdown,
   isJobNew,
-  validateSafeHttpUrl,
+  validateOfficialApplicationUrl,
+  validateOfficialRecruitmentUrl,
 } from '../../shared/portalLogic';
 import type { JobPosting } from '../../shared/types';
 
@@ -90,6 +91,8 @@ export function JobDetailModal({
   if (!job) return null;
 
   const countdown = calculateExpiryCountdown(job.lastDateToApply);
+  const applyOnlineUrl = validateOfficialApplicationUrl(job.applyOnlineLink);
+  const notificationUrl = validateOfficialRecruitmentUrl(job.officialNotificationPdf);
   const shareUrl = `${window.location.origin}/jobs/${job.slug}`;
   const shareText = `${job.title} (${job.totalVacancies.toLocaleString('en-IN')} Vacancies) — Last Date: ${job.lastDateToApply}`;
 
@@ -291,25 +294,29 @@ export function JobDetailModal({
 
         {/* Primary Action Links */}
         <div className="mt-6 flex flex-wrap items-center gap-3 border-t border-slate-200 dark:border-slate-800 pt-5">
-          <a
-            href={validateSafeHttpUrl(job.applyOnlineLink)}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-xl bg-blue-950 px-5 py-2.5 text-sm font-semibold text-white hover:bg-blue-900 dark:bg-amber-500 dark:text-slate-950 dark:hover:bg-amber-400 transition-colors"
-          >
-            <span>Apply Online</span>
-            <ExternalLink className="h-4 w-4" aria-hidden="true" />
-          </a>
+          {applyOnlineUrl !== '#' && (
+            <a
+              href={applyOnlineUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 rounded-xl bg-blue-950 px-5 py-2.5 text-sm font-semibold text-white hover:bg-blue-900 dark:bg-amber-500 dark:text-slate-950 dark:hover:bg-amber-400 transition-colors"
+            >
+              <span>Apply Online</span>
+              <ExternalLink className="h-4 w-4" aria-hidden="true" />
+            </a>
+          )}
 
-          <a
-            href={validateSafeHttpUrl(job.officialNotificationPdf)}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-xl border border-slate-200 dark:border-slate-700 px-4 py-2.5 text-sm font-medium text-slate-800 dark:text-slate-100 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
-          >
-            <FileText className="h-4 w-4" aria-hidden="true" />
-            <span>Official Notification PDF</span>
-          </a>
+          {notificationUrl !== '#' && (
+            <a
+              href={notificationUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 rounded-xl border border-slate-200 dark:border-slate-700 px-4 py-2.5 text-sm font-medium text-slate-800 dark:text-slate-100 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+            >
+              <FileText className="h-4 w-4" aria-hidden="true" />
+              <span>Official Notice / PDF</span>
+            </a>
+          )}
 
           <button
             type="button"

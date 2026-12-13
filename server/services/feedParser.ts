@@ -1,6 +1,16 @@
 import net from 'net';
-import { slugifyJobTitle, validateSafeHttpUrl } from '../../shared/portalLogic';
-import type { AdmitCardItem, JobPosting, ResultItem } from '../../shared/types';
+import {
+  isOfficialApplicationUrl,
+  isOfficialRecruitmentUrl,
+  slugifyJobTitle,
+  validateSafeHttpUrl,
+} from '../../shared/portalLogic';
+import type {
+  AdmitCardItem,
+  AnswerKeyItem,
+  JobPosting,
+  ResultItem,
+} from '../../shared/types';
 
 function isPrivateOrLocalIp(ip: string): boolean {
   if (net.isIPv4(ip)) {
@@ -78,7 +88,7 @@ function extractAtomLink(block: string): string {
 }
 
 const RECRUITMENT_KEYWORDS_RE =
-  /\b(recruitment|vacancy|vacancies|notification|apply online|apprentice|bharti|constable|sub[- ]inspector|officer|clerk|cgl|chsl|mts|ntpc|alp|group d|gd|upsc|ssc|rrb|ibps|sbi|rbi|drdo|isro|afcat|agniveer|psc|posts?|hiring|exam|admit)\b/i;
+  /\b(recruitment|vacancy|vacancies|notification|apply online|apprentice|bharti|constable|sub[- ]inspector|officer|clerk|cgl|chsl|mts|ntpc|alp|group d|gd|upsc|ssc|rrb|ibps|sbi|rbi|drdo|isro|afcat|agniveer|psc|posts?|hiring|exam|admit|hall ticket|answer key|response sheet|result|merit list|scorecard)\b/i;
 
 const NON_JOB_NOISE_RE =
   /\b(stock|share price|sensex|nifty|cricket|ipl|movie|horoscope|weather|accident|murder|arrested|bail)\b/i;
@@ -136,21 +146,212 @@ export interface RssParseOptions {
   filterRecruitmentOnly?: boolean;
   maxAgeDays?: number;
   maxItems?: number;
+  followSourceLinksForEnrichment?: boolean;
+}
+
+export interface ExtractedDirectLinks {
+  applyOnlineLink: string;
+  officialNotificationPdf: string;
+  downloadUrl: string;
+  lastDateToApply: string | null;
+}
+
+const SOCIAL_OR_NOISE_HOST_RE =
+  /(whatsapp\.com|wa\.me|t\.me|telegram\.|facebook\.com|twitter\.com|x\.com|instagram\.com|youtube\.com|linkedin\.com|pinterest\.com|play\.google\.com)/i;
+
+function isOfficialPortalUrl(rawUrl: string): boolean {
+  return isOfficialRecruitmentUrl(rawUrl);
+}
+
+function isHomepageOnlyUrl(rawUrl: string): boolean {
+  try {
+    const parsed = new URL(rawUrl);
+    return parsed.pathname === '/' || parsed.pathname === '';
+  } catch {
+    return true;
+  }
+}
+
+export function pickMoreSpecificUrl(currentUrl: string, candidateUrl: string): string {
+  const safeCurrent = validateSafeHttpUrl(currentUrl);
+  const safeCandidate = validateSafeHttpUrl(candidateUrl);
+  const officialCurrent = isOfficialPortalUrl(safeCurrent) ? safeCurrent : '#';
+  const officialCandidate = isOfficialPortalUrl(safeCandidate) ? safeCandidate : '#';
+  if (officialCandidate === '#') return officialCurrent;
+  if (officialCurrent === '#') return officialCandidate;
+
+  const currentIsPdf = /\.pdf(\?|$)/i.test(officialCurrent);
+  const candidateIsPdf = /\.pdf(\?|$)/i.test(officialCandidate);
+  if (candidateIsPdf && !currentIsPdf) return officialCandidate;
+  if (isHomepageOnlyUrl(officialCurrent) && !isHomepageOnlyUrl(officialCandidate)) {
+    return officialCandidate;
+  }
+  return officialCurrent;
+}
+
+function resolveSafeLink(rawHref: string, baseUrl: string): string {
+  try {
+    const resolved = new URL(rawHref.replace(/&amp;/g, '&'), baseUrl);
+    return validateSafeHttpUrl(resolved.toString());
+  } catch {
+    return '#';
+  }
+}
+
+function parseLastDateFromText(text: string): string | null {
+  const dmyMatch = text.match(
+    /(?:last\s+date(?:\s+to\s+apply|\s+for\s+apply|\s+of\s+registration)?|closing\s+date)\s*[:\-–]?\s*(\d{1,2})[\/\-](\d{1,2})[\/\-](20\d{2})/i
+  );
+  if (dmyMatch) {
+    const day = dmyMatch[1].padStart(2, '0');
+    const month = dmyMatch[2].padStart(2, '0');
+    const year = dmyMatch[3];
+    if (Number(month) >= 1 && Number(month) <= 12 && Number(day) >= 1 && Number(day) <= 31) {
+      return `${year}-${month}-${day}`;
+    }
+  }
+
+  const monthMap: Record<string, string> = {
+    jan: '01', january: '01', feb: '02', february: '02', mar: '03', march: '03',
+    apr: '04', april: '04', may: '05', jun: '06', june: '06', jul: '07', july: '07',
+    aug: '08', august: '08', sep: '09', sept: '09', september: '09',
+    oct: '10', october: '10', nov: '11', november: '11', dec: '12', december: '12',
+  };
+  const namedMatch = text.match(
+    /(?:last\s+date(?:\s+to\s+apply|\s+for\s+apply)?|closing\s+date)\s*[:\-–]?\s*(\d{1,2})\s+([A-Za-z]{3,9})\s+(20\d{2})/i
+  );
+  if (namedMatch) {
+    const month = monthMap[namedMatch[2].toLowerCase()];
+    if (month) {
+      const day = namedMatch[1].padStart(2, '0');
+      return `${namedMatch[3]}-${month}-${day}`;
+    }
+  }
+  return null;
 }
 
 /**
- * Parses RSS 2.0 or Atom XML feeds into structured JobPosting entries.
+ * Extracts direct Apply Online, Official Notification PDF, and Download URLs from HTML snippets/pages.
  */
-export function parseRssOrAtomFeed(
+export function extractDirectLinksFromHtml(
+  html: string,
+  fallbackUrl: string
+): ExtractedDirectLinks {
+  const safeBaseUrl = validateSafeHttpUrl(fallbackUrl);
+  const safeFallback = isOfficialPortalUrl(fallbackUrl)
+    ? validateSafeHttpUrl(fallbackUrl)
+    : '#';
+  const safeApplyFallback = isOfficialApplicationUrl(fallbackUrl)
+    ? validateSafeHttpUrl(fallbackUrl)
+    : '#';
+  let applyOnlineLink = '';
+  let officialNotificationPdf = '';
+  let downloadUrl = '';
+
+  const anchorRe = /<a\b[^>]*href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi;
+  let match: RegExpExecArray | null;
+  while ((match = anchorRe.exec(html)) !== null) {
+    const href = resolveSafeLink(match[1], safeBaseUrl);
+    if (href === '#' || SOCIAL_OR_NOISE_HOST_RE.test(href)) continue;
+
+    const label = decodeXmlEntities(match[2]).toLowerCase();
+    const isOfficial = isOfficialPortalUrl(href);
+    if (!isOfficial) continue;
+    const isPdf = /\.pdf(\?|$)/i.test(href);
+
+    if (
+      isPdf ||
+      /\b(notification|advertisement|advt|official\s+notice|official\s+pdf|brochure|download\s+pdf)\b/i.test(
+        label
+      )
+    ) {
+      if (!officialNotificationPdf || isPdf || !isOfficialPortalUrl(officialNotificationPdf)) {
+        officialNotificationPdf = href;
+      }
+    }
+
+    if (
+      /\b(apply\s+online|apply\s+now|online\s+form|registration|candidate\s+login|submit\s+form|direct\s+apply)\b/i.test(
+        label
+      ) ||
+      (isOfficial && /\b(click\s+here|apply|official\s+website)\b/i.test(label))
+    ) {
+      if (!applyOnlineLink || !isOfficialApplicationUrl(applyOnlineLink)) {
+        applyOnlineLink = href;
+      }
+    }
+
+    if (
+      /\b(admit\s+card|hall\s+ticket|call\s+letter|download\s+result|merit\s+list|scorecard|answer\s+key|response\s+sheet|download\s+key|check\s+result)\b/i.test(
+        label
+      ) ||
+      isPdf
+    ) {
+      if (!downloadUrl || isPdf) {
+        downloadUrl = href;
+      }
+    }
+  }
+
+  const plainText = decodeXmlEntities(html);
+  const lastDateToApply = parseLastDateFromText(plainText);
+  const defaultOfficialUrl = safeFallback !== '#' ? safeFallback : '';
+
+  return {
+    applyOnlineLink: applyOnlineLink || safeApplyFallback || '#',
+    officialNotificationPdf:
+      officialNotificationPdf || defaultOfficialUrl || applyOnlineLink || '#',
+    downloadUrl:
+      downloadUrl ||
+      officialNotificationPdf ||
+      applyOnlineLink ||
+      defaultOfficialUrl ||
+      '#',
+    lastDateToApply,
+  };
+}
+
+function classifyRssItemKind(
+  title: string
+): 'answer-key' | 'admit-card' | 'result' | 'job' {
+  const lower = title.toLowerCase();
+  if (/\b(answer\s*key|response\s*sheet|provisional\s*key|final\s*key)\b/.test(lower)) {
+    return 'answer-key';
+  }
+  if (/\b(admit\s*card|hall\s*ticket|call\s*letter|exam\s*city|city\s*intimation)\b/.test(lower)) {
+    return 'admit-card';
+  }
+  if (/\b(result|merit\s*list|score\s*card|scorecard|cut\s*off|cutoff|final\s*list)\b/.test(lower)) {
+    return 'result';
+  }
+  return 'job';
+}
+
+export interface ParsedRssPortalItems {
+  jobs: JobPosting[];
+  admitCards: AdmitCardItem[];
+  results: ResultItem[];
+  answerKeys: AnswerKeyItem[];
+}
+
+/**
+ * Parses RSS 2.0 or Atom XML feeds into Jobs, Admit Cards, Results, and Answer Keys,
+ * extracting direct Apply / Notification PDF URLs from <content:encoded> or <description> when present.
+ */
+export function parseRssOrAtomPortalItems(
   xmlText: string,
   authority: string,
   defaultCategory: string,
   now: Date = new Date(),
   options: RssParseOptions = {}
-): JobPosting[] {
-  const items: JobPosting[] = [];
+): ParsedRssPortalItems {
+  const jobs: JobPosting[] = [];
+  const admitCards: AdmitCardItem[] = [];
+  const results: ResultItem[] = [];
+  const answerKeys: AnswerKeyItem[] = [];
+
   const itemMatches = xmlText.match(/<(item|entry)\b[\s\S]*?<\/\1>/gi) ?? [];
-  const maxItems = options.maxItems ?? 15;
+  const maxItems = options.maxItems ?? 25;
   const maxAgeMs = (options.maxAgeDays ?? 30) * 24 * 60 * 60 * 1000;
 
   for (const block of itemMatches.slice(0, maxItems)) {
@@ -166,9 +367,22 @@ export function parseRssOrAtomFeed(
     const safeLink = validateSafeHttpUrl(rawLink);
     if (safeLink === '#') continue;
 
+    const rawContentMatch =
+      block.match(/<content:encoded[^>]*>([\s\S]*?)<\/content:encoded>/i)?.[1] ??
+      block.match(/<content[^>]*>([\s\S]*?)<\/content>/i)?.[1] ??
+      block.match(/<description[^>]*>([\s\S]*?)<\/description>/i)?.[1] ??
+      block.match(/<summary[^>]*>([\s\S]*?)<\/summary>/i)?.[1] ??
+      '';
+
+    const rawHtmlDecoded = rawContentMatch
+      .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
+      .replace(/&lt;/g, '<')
+      .replace(/&gt;/g, '>')
+      .replace(/&quot;/g, '"')
+      .replace(/&amp;/g, '&');
+
     const description =
-      extractTag(block, 'description') ||
-      extractTag(block, 'summary') ||
+      decodeXmlEntities(rawContentMatch) ||
       `${authority} official recruitment / examination notice.`;
 
     if (options.filterRecruitmentOnly && !isRecruitmentFeedItem(title, description)) {
@@ -187,34 +401,103 @@ export function parseRssOrAtomFeed(
       continue;
     }
 
-    // Default closing date 30 days from publication if feed item doesn't include explicit deadline
-    const defaultLastDate = new Date(pubDate.getTime() + 30 * 24 * 60 * 60 * 1000)
-      .toISOString()
-      .slice(0, 10);
-
+    const directLinks = extractDirectLinksFromHtml(rawHtmlDecoded, safeLink);
     const slug = slugifyJobTitle(title, authority.split(' ')[0] || 'GOV');
     const { category, qualifications } = inferCategoryAndQualifications(
       `${title} ${description}`,
       defaultCategory
     );
-    const totalVacancies = extractVacancyCount(`${title} ${description}`);
     const deptLabel = sourceTag || authority;
+    const pubIso = pubDate.toISOString();
+    const pubDay = pubIso.slice(0, 10);
+    const kind = classifyRssItemKind(title);
+    const sourceFallback = options.followSourceLinksForEnrichment ? safeLink : '#';
 
-    items.push({
+    if (kind === 'admit-card') {
+      if (directLinks.downloadUrl === '#' && sourceFallback === '#') continue;
+      admitCards.push({
+        id: `rss-ac-${simpleHash8(slug)}`,
+        slug,
+        examName: title.slice(0, 220),
+        organization: deptLabel,
+        category,
+        releaseDate: pubDay,
+        examDate: 'Check Official Notice',
+        downloadUrl:
+          directLinks.downloadUrl === '#' ? sourceFallback : directLinks.downloadUrl,
+        officialSiteUrl:
+          directLinks.applyOnlineLink === '#' ? sourceFallback : directLinks.applyOnlineLink,
+        status: 'available',
+        createdAt: pubIso,
+      });
+      continue;
+    }
+
+    if (kind === 'result') {
+      if (directLinks.downloadUrl === '#' && sourceFallback === '#') continue;
+      results.push({
+        id: `rss-res-${simpleHash8(slug)}`,
+        slug,
+        examName: title.slice(0, 220),
+        organization: deptLabel,
+        category,
+        resultDate: pubDay,
+        resultType: 'Official Merit List / Result',
+        downloadUrl:
+          directLinks.downloadUrl === '#' ? sourceFallback : directLinks.downloadUrl,
+        cutoffNotes: description.slice(0, 140),
+        createdAt: pubIso,
+      });
+      continue;
+    }
+
+    if (kind === 'answer-key') {
+      if (directLinks.downloadUrl === '#' && sourceFallback === '#') continue;
+      answerKeys.push({
+        id: `rss-ak-${simpleHash8(slug)}`,
+        slug,
+        examName: title.slice(0, 220),
+        organization: deptLabel,
+        examDate: 'Recently Held',
+        releaseDate: pubDay,
+        objectionLastDate: directLinks.lastDateToApply || 'Check Notice',
+        downloadUrl:
+          directLinks.downloadUrl === '#' ? sourceFallback : directLinks.downloadUrl,
+        createdAt: pubIso,
+      });
+      continue;
+    }
+
+    if (
+      !directLinks.lastDateToApply ||
+      (!options.followSourceLinksForEnrichment &&
+        directLinks.applyOnlineLink === '#' &&
+        directLinks.officialNotificationPdf === '#')
+    ) {
+      continue;
+    }
+
+    const totalVacancies = extractVacancyCount(`${title} ${description}`);
+
+    jobs.push({
       id: `rss-${slug.slice(0, 48)}`,
       slug,
       title: title.slice(0, 220),
       departmentName: deptLabel,
       advtNumber: `FEED/${pubDate.getUTCFullYear()}/${simpleHash8(slug)}`,
-      applicationStartDate: pubDate.toISOString().slice(0, 10),
-      lastDateToApply: defaultLastDate,
+      applicationStartDate: pubDay,
+      lastDateToApply: directLinks.lastDateToApply,
       examDate: 'As per Official Notice',
       salaryDetails: 'As per Government Pay Matrix',
       totalVacancies,
       jobLocation: 'All India',
       state: 'All India',
-      officialNotificationPdf: safeLink,
-      applyOnlineLink: safeLink,
+      officialNotificationPdf:
+        directLinks.officialNotificationPdf === '#'
+          ? sourceFallback
+          : directLinks.officialNotificationPdf,
+      applyOnlineLink:
+        directLinks.applyOnlineLink === '#' ? sourceFallback : directLinks.applyOnlineLink,
       category,
       qualifications,
       ageLimit: {
@@ -227,17 +510,136 @@ export function parseRssOrAtomFeed(
       shortDescription: description.slice(0, 450),
       sourcePortal: `${deptLabel} Live RSS`,
       isTrending: false,
-      createdAt: pubDate.toISOString(),
+      createdAt: pubIso,
     });
   }
 
-  return items;
+  return { jobs, admitCards, results, answerKeys };
+}
+
+/**
+ * Parses RSS 2.0 or Atom XML feeds into structured JobPosting entries.
+ */
+export function parseRssOrAtomFeed(
+  xmlText: string,
+  authority: string,
+  defaultCategory: string,
+  now: Date = new Date(),
+  options: RssParseOptions = {}
+): JobPosting[] {
+  return parseRssOrAtomPortalItems(
+    xmlText,
+    authority,
+    defaultCategory,
+    now,
+    options
+  ).jobs;
 }
 
 export interface JsonFeedPayload {
   jobs?: Partial<JobPosting>[];
   admitCards?: Partial<AdmitCardItem>[];
   results?: Partial<ResultItem>[];
+  answerKeys?: Partial<AnswerKeyItem>[];
+}
+
+export function parseJsonAdmitCardsFeed(
+  rawList: Partial<AdmitCardItem>[],
+  now: Date = new Date()
+): AdmitCardItem[] {
+  const parsed: AdmitCardItem[] = [];
+  const isoNow = now.toISOString();
+  for (const raw of rawList) {
+    if (!raw || typeof raw.examName !== 'string' || !raw.examName.trim()) continue;
+    const examName = raw.examName.trim().slice(0, 220);
+    const organization =
+      typeof raw.organization === 'string' && raw.organization.trim()
+        ? raw.organization.trim()
+        : 'Government Exam Board';
+    const slug = raw.slug?.trim() || slugifyJobTitle(examName, 'admit-card');
+    const downloadUrl = validateSafeHttpUrl(raw.downloadUrl || raw.officialSiteUrl || '');
+    if (!isOfficialPortalUrl(downloadUrl)) continue;
+    if (downloadUrl === '#') continue;
+    parsed.push({
+      id: raw.id?.trim() || `ac-${simpleHash8(slug)}`,
+      slug,
+      examName,
+      organization,
+      category: raw.category?.trim() || 'SSC Jobs',
+      releaseDate: raw.releaseDate?.trim() || isoNow.slice(0, 10),
+      examDate: raw.examDate?.trim() || 'Upcoming',
+      downloadUrl,
+      officialSiteUrl: isOfficialPortalUrl(raw.officialSiteUrl || '')
+        ? validateSafeHttpUrl(raw.officialSiteUrl || '')
+        : downloadUrl,
+      status: raw.status === 'upcoming' ? 'upcoming' : 'available',
+      createdAt: raw.createdAt || isoNow,
+    });
+  }
+  return parsed;
+}
+
+export function parseJsonResultsFeed(
+  rawList: Partial<ResultItem>[],
+  now: Date = new Date()
+): ResultItem[] {
+  const parsed: ResultItem[] = [];
+  const isoNow = now.toISOString();
+  for (const raw of rawList) {
+    if (!raw || typeof raw.examName !== 'string' || !raw.examName.trim()) continue;
+    const examName = raw.examName.trim().slice(0, 220);
+    const organization =
+      typeof raw.organization === 'string' && raw.organization.trim()
+        ? raw.organization.trim()
+        : 'Government Exam Board';
+    const slug = raw.slug?.trim() || slugifyJobTitle(examName, 'result');
+    const downloadUrl = validateSafeHttpUrl(raw.downloadUrl || '');
+    if (!isOfficialPortalUrl(downloadUrl)) continue;
+    parsed.push({
+      id: raw.id?.trim() || `res-${simpleHash8(slug)}`,
+      slug,
+      examName,
+      organization,
+      category: raw.category?.trim() || 'SSC Jobs',
+      resultDate: raw.resultDate?.trim() || isoNow.slice(0, 10),
+      resultType: raw.resultType?.trim() || 'Merit List / Result',
+      downloadUrl,
+      cutoffNotes: raw.cutoffNotes?.trim() || 'Official Result Released',
+      createdAt: raw.createdAt || isoNow,
+    });
+  }
+  return parsed;
+}
+
+export function parseJsonAnswerKeysFeed(
+  rawList: Partial<AnswerKeyItem>[],
+  now: Date = new Date()
+): AnswerKeyItem[] {
+  const parsed: AnswerKeyItem[] = [];
+  const isoNow = now.toISOString();
+  for (const raw of rawList) {
+    if (!raw || typeof raw.examName !== 'string' || !raw.examName.trim()) continue;
+    const examName = raw.examName.trim().slice(0, 220);
+    const organization =
+      typeof raw.organization === 'string' && raw.organization.trim()
+        ? raw.organization.trim()
+        : 'Government Exam Board';
+    const slug = raw.slug?.trim() || slugifyJobTitle(examName, 'answer-key');
+    const downloadUrl = validateSafeHttpUrl(raw.downloadUrl || '');
+    if (!isOfficialPortalUrl(downloadUrl)) continue;
+    parsed.push({
+      id: raw.id?.trim() || `ak-${simpleHash8(slug)}`,
+      slug,
+      examName,
+      organization,
+      examDate: raw.examDate?.trim() || 'Recently Held',
+      releaseDate: raw.releaseDate?.trim() || isoNow.slice(0, 10),
+      objectionLastDate: raw.objectionLastDate?.trim() || 'Check Notice',
+      downloadUrl,
+      createdAt: raw.createdAt || isoNow,
+    });
+  }
+  return parsed;
 }
 
 /**
@@ -258,6 +660,16 @@ export function parseJsonJobsFeed(
   for (const raw of rawList) {
     if (!raw || typeof raw.title !== 'string' || !raw.title.trim()) continue;
     const title = raw.title.trim().slice(0, 240);
+    const lastDateToApply =
+      typeof raw.lastDateToApply === 'string' ? raw.lastDateToApply.trim() : '';
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(lastDateToApply)) continue;
+    const parsedDeadline = new Date(`${lastDateToApply}T00:00:00Z`);
+    if (
+      Number.isNaN(parsedDeadline.getTime()) ||
+      parsedDeadline.toISOString().slice(0, 10) !== lastDateToApply
+    ) {
+      continue;
+    }
     const departmentName =
       typeof raw.departmentName === 'string' && raw.departmentName.trim()
         ? raw.departmentName.trim()
@@ -266,11 +678,6 @@ export function parseJsonJobsFeed(
       typeof raw.advtNumber === 'string' && raw.advtNumber.trim()
         ? raw.advtNumber.trim()
         : `JSON/${now.getUTCFullYear()}`;
-    const lastDateToApply =
-      typeof raw.lastDateToApply === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(raw.lastDateToApply)
-        ? raw.lastDateToApply
-        : new Date(now.getTime() + 25 * 24 * 60 * 60 * 1000).toISOString().slice(0, 10);
-
     const slug = raw.slug?.trim() || slugifyJobTitle(title, advtNumber);
 
     parsed.push({
@@ -289,12 +696,14 @@ export function parseJsonJobsFeed(
       totalVacancies: Math.max(1, Number(raw.totalVacancies) || 1),
       jobLocation: raw.jobLocation?.trim() || 'All India',
       state: raw.state?.trim() || 'All India',
-      officialNotificationPdf: validateSafeHttpUrl(
-        raw.officialNotificationPdf || 'https://www.ncs.gov.in/'
-      ),
-      applyOnlineLink: validateSafeHttpUrl(
-        raw.applyOnlineLink || 'https://www.ncs.gov.in/'
-      ),
+      officialNotificationPdf: isOfficialPortalUrl(raw.officialNotificationPdf || '')
+        ? validateSafeHttpUrl(raw.officialNotificationPdf || '')
+        : isOfficialPortalUrl(raw.applyOnlineLink || '')
+          ? validateSafeHttpUrl(raw.applyOnlineLink || '')
+          : '#',
+      applyOnlineLink: isOfficialApplicationUrl(raw.applyOnlineLink || '')
+        ? validateSafeHttpUrl(raw.applyOnlineLink || '')
+          : '#',
       category: raw.category?.trim() || 'State Government Jobs',
       qualifications:
         Array.isArray(raw.qualifications) && raw.qualifications.length > 0
@@ -315,5 +724,9 @@ export function parseJsonJobsFeed(
       createdAt: raw.createdAt || now.toISOString(),
     });
   }
-  return parsed;
+  return parsed.filter(
+    (job) =>
+      isOfficialApplicationUrl(job.applyOnlineLink) ||
+      isOfficialPortalUrl(job.officialNotificationPdf)
+  );
 }

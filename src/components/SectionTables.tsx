@@ -1,6 +1,6 @@
 import { Download, ExternalLink, Search } from 'lucide-react';
 import { useMemo, useState } from 'react';
-import { validateSafeHttpUrl } from '../../shared/portalLogic';
+import { validateOfficialRecruitmentUrl } from '../../shared/portalLogic';
 import type {
   AdmissionItem,
   AdmitCardItem,
@@ -101,7 +101,7 @@ export function AdmitCardsSection({ items }: AdmitCardsViewProps) {
                   </td>
                   <td className="py-3.5 pl-4 text-right">
                     <a
-                      href={validateSafeHttpUrl(item.downloadUrl)}
+                      href={validateOfficialRecruitmentUrl(item.downloadUrl)}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-1.5 rounded-lg bg-blue-950 px-3 py-1.5 text-xs font-semibold text-white hover:bg-blue-900 dark:bg-amber-500 dark:text-slate-950 dark:hover:bg-amber-400 whitespace-nowrap"
@@ -196,7 +196,7 @@ export function ResultsSection({ items }: { items: ResultItem[] }) {
                 </td>
                 <td className="py-3.5 pl-4 text-right">
                   <a
-                    href={validateSafeHttpUrl(item.downloadUrl)}
+                    href={validateOfficialRecruitmentUrl(item.downloadUrl)}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1.5 rounded-lg bg-blue-950 px-3 py-1.5 text-xs font-semibold text-white hover:bg-blue-900 dark:bg-amber-500 dark:text-slate-950 dark:hover:bg-amber-400 whitespace-nowrap"
@@ -285,7 +285,7 @@ export function AnswerKeysSection({ items }: { items: AnswerKeyItem[] }) {
                 </td>
                 <td className="py-3.5 pl-4 text-right">
                   <a
-                    href={validateSafeHttpUrl(item.downloadUrl)}
+                    href={validateOfficialRecruitmentUrl(item.downloadUrl)}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1.5 rounded-lg bg-blue-950 px-3 py-1.5 text-xs font-semibold text-white hover:bg-blue-900 dark:bg-amber-500 dark:text-slate-950 dark:hover:bg-amber-400 whitespace-nowrap"
@@ -370,7 +370,7 @@ export function SyllabusSection({ items }: { items: SyllabusItem[] }) {
             </div>
             <div>
               <a
-                href={validateSafeHttpUrl(item.pdfUrl)}
+                href={validateOfficialRecruitmentUrl(item.pdfUrl)}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 rounded-lg bg-blue-950 px-3.5 py-2 text-xs font-semibold text-white hover:bg-blue-900 dark:bg-amber-500 dark:text-slate-950 dark:hover:bg-amber-400"
@@ -461,7 +461,7 @@ export function AdmissionsSection({ items }: { items: AdmissionItem[] }) {
             </div>
             <div className="flex flex-wrap items-center gap-2">
               <a
-                href={validateSafeHttpUrl(item.applyUrl)}
+                href={validateOfficialRecruitmentUrl(item.applyUrl)}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 rounded-lg bg-blue-950 px-3.5 py-2 text-xs font-semibold text-white hover:bg-blue-900 dark:bg-amber-500 dark:text-slate-950 dark:hover:bg-amber-400"
@@ -470,7 +470,7 @@ export function AdmissionsSection({ items }: { items: AdmissionItem[] }) {
                 <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
               </a>
               <a
-                href={validateSafeHttpUrl(item.brochurePdfUrl)}
+                href={validateOfficialRecruitmentUrl(item.brochurePdfUrl)}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 dark:border-slate-700 px-3.5 py-2 text-xs font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800"

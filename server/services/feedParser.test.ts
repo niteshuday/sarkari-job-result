@@ -1,9 +1,12 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
+  extractDirectLinksFromHtml,
+  parseRssOrAtomPortalItems,
   isRecruitmentFeedItem,
   parseJsonJobsFeed,
   parseRssOrAtomFeed,
+  pickMoreSpecificUrl,
   validatePublicFeedUrl,
 } from './feedParser';
 
@@ -27,7 +30,7 @@ test('parseRssOrAtomFeed extracts valid items and strips HTML tags', () => {
         <item>
           <title><![CDATA[UPSC Combined Medical Services Examination 2026]]></title>
           <link>https://upsc.gov.in/cms-2026</link>
-          <description>&lt;p&gt;Apply online for 827 Medical Officer posts.&lt;/p&gt;</description>
+          <description>&lt;p&gt;Apply online for 827 Medical Officer posts. Last date to apply: 20/12/2026.&lt;/p&gt;</description>
           <pubDate>Thu, 04 Dec 2026 08:00:00 GMT</pubDate>
         </item>
       </channel>
@@ -57,7 +60,7 @@ test('parseJsonJobsFeed parses GitHub-style JSON feed arrays and objects', () =>
         totalVacancies: 1950,
         category: 'State Government Jobs',
         qualifications: ['Graduates', 'State Government Jobs'],
-        applyOnlineLink: 'https://www.bpsc.bih.nic.in/',
+        applyOnlineLink: 'https://www.bpsc.bih.nic.in/apply-online',
       },
     ],
   };
@@ -65,6 +68,72 @@ test('parseJsonJobsFeed parses GitHub-style JSON feed arrays and objects', () =>
   assert.equal(jobs.length, 1);
   assert.equal(jobs[0].totalVacancies, 1950);
   assert.equal(jobs[0].slug, 'bpsc-71st-combined-competitive-exam-2026-bpsc-71-2026');
+});
+
+test('parseJsonJobsFeed skips jobs without a verified application deadline', () => {
+  const jobs = parseJsonJobsFeed({
+    jobs: [
+      {
+        title: 'Unverified recruitment listing',
+        applyOnlineLink: 'https://example.gov.in/apply',
+      },
+    ],
+  });
+  assert.equal(jobs.length, 0);
+});
+
+test('job links from external aggregators are discarded', () => {
+  const parsed = parseJsonJobsFeed({
+    jobs: [
+      {
+        title: 'Verified deadline but aggregator-only links',
+        lastDateToApply: '2027-01-25',
+        applyOnlineLink: 'https://indgovtjobs.in/apply',
+        officialNotificationPdf: 'https://freejobalert.com/notice.pdf',
+      },
+    ],
+  });
+  assert.equal(parsed.length, 0);
+
+  const links = extractDirectLinksFromHtml(
+    '<a href="https://freejobalert.com/apply">Apply Online</a>',
+    'https://sarkariresult.com.cm/example/'
+  );
+  assert.equal(links.applyOnlineLink, '#');
+  assert.equal(links.officialNotificationPdf, '#');
+});
+
+test('job links to official homepages are not exposed as direct apply destinations', () => {
+  const [job] = parseJsonJobsFeed({
+    jobs: [
+      {
+        title: 'Official notice with a homepage-only apply URL',
+        lastDateToApply: '2027-01-25',
+        applyOnlineLink: 'https://ssc.gov.in/',
+        officialNotificationPdf: 'https://ssc.gov.in/notices/recruitment-2027.pdf',
+      },
+    ],
+  });
+  assert.equal(job.applyOnlineLink, '#');
+  assert.equal(
+    job.officialNotificationPdf,
+    'https://ssc.gov.in/notices/recruitment-2027.pdf'
+  );
+});
+
+test('RSS job entries without official destinations are excluded outside sync enrichment', () => {
+  const parsed = parseRssOrAtomPortalItems(
+    `<rss><channel><item>
+      <title>Government Recruitment 2027</title>
+      <link>https://sarkariresult.com.cm/recruitment/</link>
+      <description>Last date to apply: 25/01/2027.</description>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
+    </item></channel></rss>`,
+    'SarkariResult Live Feed',
+    'State Government Jobs',
+    new Date('2026-12-11T00:00:00Z')
+  );
+  assert.equal(parsed.jobs.length, 0);
 });
 
 test('parseRssOrAtomFeed filters non-recruitment noise and extracts vacancy count', () => {
@@ -78,7 +147,7 @@ test('parseRssOrAtomFeed filters non-recruitment noise and extracts vacancy coun
           <title>RRB NTPC 2026 Notification Out for 4,500 Posts - Indian Express</title>
           <link>https://indianrailways.gov.in/ntpc</link>
           <source>Indian Express</source>
-          <description>Railway Recruitment Board opens online registration for graduates.</description>
+          <description>Railway Recruitment Board opens online registration for graduates. Last date to apply: 30/12/2026.</description>
           <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
         </item>
         <item>
@@ -101,4 +170,44 @@ test('parseRssOrAtomFeed filters non-recruitment noise and extracts vacancy coun
   assert.equal(parsed[0].totalVacancies, 4500);
   assert.equal(parsed[0].category, 'Railway Jobs');
   assert.equal(parsed[0].title, 'RRB NTPC 2026 Notification Out for 4,500 Posts');
+});
+
+test('RSS answer-key notices are retained and expose their direct official download link', () => {
+  const feed = `
+    <rss><channel><item>
+      <title>UP TET 2026 Answer Key and Response Sheet Released</title>
+      <link>https://sarkariresult.com.cm/ssc-cgl-answer-key-2026/</link>
+      <description><![CDATA[
+        <a href="https://ssc.gov.in/login">Answer Key / Response Sheet</a>
+      ]]></description>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
+    </item></channel></rss>
+  `;
+  const parsed = parseRssOrAtomPortalItems(
+    feed,
+    'SarkariResult Live Feed',
+    'SSC Jobs',
+    new Date('2026-12-11T00:00:00Z'),
+    { filterRecruitmentOnly: true }
+  );
+
+  assert.equal(parsed.answerKeys.length, 1);
+  assert.equal(parsed.answerKeys[0].downloadUrl, 'https://ssc.gov.in/login');
+});
+
+test('direct official URLs replace aggregator article links during feed enrichment', () => {
+  assert.equal(
+    pickMoreSpecificUrl(
+      'https://sarkariresult.com.cm/ssc-cgl-2026/',
+      'https://ssc.gov.in/login'
+    ),
+    'https://ssc.gov.in/login'
+  );
+  assert.equal(
+    pickMoreSpecificUrl(
+      'https://ssc.gov.in/',
+      'https://ssc.gov.in/login'
+    ),
+    'https://ssc.gov.in/login'
+  );
 });

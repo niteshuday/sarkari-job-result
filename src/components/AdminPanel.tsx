@@ -87,7 +87,7 @@ const EMPTY_JOB_FORM = {
   relaxationObc: '3 Years',
   relaxationPwd: '10 Years (As per Government Rules)',
   officialNotificationPdf: 'https://ssc.gov.in/',
-  applyOnlineLink: 'https://ssc.gov.in/',
+  applyOnlineLink: 'https://ssc.gov.in/login',
   shortDescription: '',
   qualifications: ['Graduates'] as string[],
   isTrending: true,

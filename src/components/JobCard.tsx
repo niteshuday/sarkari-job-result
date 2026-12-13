@@ -8,7 +8,8 @@ import {
 import {
   calculateExpiryCountdown,
   isJobNew,
-  validateSafeHttpUrl,
+  validateOfficialApplicationUrl,
+  validateOfficialRecruitmentUrl,
 } from '../../shared/portalLogic';
 import type { JobPosting } from '../../shared/types';
 
@@ -27,6 +28,8 @@ export function JobCard({
 }: JobCardProps) {
   const showNewBadge = isJobNew(job.createdAt);
   const countdown = calculateExpiryCountdown(job.lastDateToApply);
+  const applyOnlineUrl = validateOfficialApplicationUrl(job.applyOnlineLink);
+  const notificationUrl = validateOfficialRecruitmentUrl(job.officialNotificationPdf);
 
   const countdownStyle =
     countdown.status === 'expired'
@@ -159,16 +162,29 @@ export function JobCard({
           </span>
         </div>
 
-        <div className="flex items-center gap-2 shrink-0">
-          <a
-            href={validateSafeHttpUrl(job.officialNotificationPdf)}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 dark:border-slate-700 px-3 py-1.5 text-xs font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors whitespace-nowrap"
-          >
-            <FileText className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>Notification PDF</span>
-          </a>
+        <div className="flex flex-wrap items-center justify-end gap-2 shrink-0">
+          {applyOnlineUrl !== '#' && (
+            <a
+              href={applyOnlineUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 rounded-lg bg-blue-950 px-3.5 py-1.5 text-xs font-semibold text-white hover:bg-blue-900 dark:bg-amber-500 dark:text-slate-950 dark:hover:bg-amber-400 transition-colors whitespace-nowrap"
+            >
+              <span>Apply Now</span>
+              <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+            </a>
+          )}
+          {notificationUrl !== '#' && (
+            <a
+              href={notificationUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 dark:border-slate-700 px-3 py-1.5 text-xs font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors whitespace-nowrap"
+            >
+              <FileText className="h-3.5 w-3.5" aria-hidden="true" />
+              <span>Official Notice / PDF</span>
+            </a>
+          )}
 
           <button
             type="button"

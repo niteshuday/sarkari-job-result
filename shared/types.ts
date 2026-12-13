@@ -131,6 +131,7 @@ export interface SyncLogEntry {
   jobsAdded: number;
   admitCardsAdded: number;
   resultsAdded: number;
+  answerKeysAdded?: number;
   expiredCleaned: number;
   status: 'success' | 'partial' | 'failed';
   summary: string;

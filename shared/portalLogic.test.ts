@@ -4,6 +4,8 @@ import {
   calculateExpiryCountdown,
   filterJobs,
   generateSitemapXml,
+  isOfficialApplicationUrl,
+  isOfficialRecruitmentUrl,
   isJobExpired,
   isJobNew,
   slugifyJobTitle,
@@ -127,6 +129,16 @@ test('validateSafeHttpUrl rejects dangerous schemes', () => {
   assert.equal(validateSafeHttpUrl('javascript:alert(1)'), '#');
   assert.equal(validateSafeHttpUrl('data:text/html,<script>'), '#');
   assert.equal(validateSafeHttpUrl('https://ssc.gov.in/'), 'https://ssc.gov.in/');
+});
+
+test('isOfficialRecruitmentUrl accepts official hosts and rejects aggregators or lookalikes', () => {
+  assert.equal(isOfficialRecruitmentUrl('https://ssc.gov.in/login'), true);
+  assert.equal(isOfficialRecruitmentUrl('https://ibpsreg.ibps.in/'), true);
+  assert.equal(isOfficialRecruitmentUrl('https://sarkariresult.com.cm/job/'), false);
+  assert.equal(isOfficialRecruitmentUrl('https://ssc.gov.in.example.com/login'), false);
+  assert.equal(isOfficialRecruitmentUrl('http://ssc.gov.in/login'), false);
+  assert.equal(isOfficialApplicationUrl('https://ssc.gov.in/login'), true);
+  assert.equal(isOfficialApplicationUrl('https://ssc.gov.in/'), false);
 });
 
 test('generateSitemapXml includes job slug URLs and escapes entities', () => {

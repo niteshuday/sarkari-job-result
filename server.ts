@@ -20,6 +20,8 @@ import {
 import { readDatabase, writeDatabase } from './server/store';
 import {
   generateSitemapXml,
+  isOfficialApplicationUrl,
+  isOfficialRecruitmentUrl,
   slugifyJobTitle,
   validateSafeHttpUrl,
 } from './shared/portalLogic';
@@ -244,10 +246,21 @@ async function createApp() {
     const advtNumber = sanitizeString(body.advtNumber, 120);
     const lastDateToApply = sanitizeString(body.lastDateToApply, 20);
     const applicationStartDate = sanitizeString(body.applicationStartDate, 20);
+    const officialNotificationPdf = sanitizeString(body.officialNotificationPdf, 500);
+    const applyOnlineLink = sanitizeString(body.applyOnlineLink, 500);
 
     if (!title || !departmentName || !advtNumber || !lastDateToApply) {
       res.status(400).json({
         error: 'Title, department name, advertisement number, and last date are required.',
+      });
+      return;
+    }
+    if (
+      !isOfficialRecruitmentUrl(officialNotificationPdf) ||
+      !isOfficialApplicationUrl(applyOnlineLink)
+    ) {
+      res.status(400).json({
+        error: 'Use a specific official HTTPS application page and an official notification page.',
       });
       return;
     }
@@ -278,12 +291,8 @@ async function createApp() {
       totalVacancies: Math.max(1, Number(body.totalVacancies) || 1),
       jobLocation: sanitizeString(body.jobLocation, 150) || 'All India',
       state: sanitizeString(body.state, 100) || 'All India',
-      officialNotificationPdf: validateSafeHttpUrl(
-        sanitizeString(body.officialNotificationPdf, 500) || 'https://ncs.gov.in/'
-      ),
-      applyOnlineLink: validateSafeHttpUrl(
-        sanitizeString(body.applyOnlineLink, 500) || 'https://ncs.gov.in/'
-      ),
+      officialNotificationPdf,
+      applyOnlineLink,
       category: sanitizeString(body.category, 100) || 'State Government Jobs',
       qualifications,
       ageLimit: {
@@ -321,6 +330,22 @@ async function createApp() {
     const title = sanitizeString(body.title, 255) || current.title;
     const departmentName =
       sanitizeString(body.departmentName, 200) || current.departmentName;
+    const officialNotificationPdf = body.officialNotificationPdf
+      ? sanitizeString(body.officialNotificationPdf, 500)
+      : current.officialNotificationPdf;
+    const applyOnlineLink = body.applyOnlineLink
+      ? sanitizeString(body.applyOnlineLink, 500)
+      : current.applyOnlineLink;
+
+    if (
+      !isOfficialRecruitmentUrl(officialNotificationPdf) ||
+      !isOfficialApplicationUrl(applyOnlineLink)
+    ) {
+      res.status(400).json({
+        error: 'Use a specific official HTTPS application page and an official notification page.',
+      });
+      return;
+    }
 
     const updated: JobPosting = {
       ...current,
@@ -339,12 +364,8 @@ async function createApp() {
       ),
       jobLocation: sanitizeString(body.jobLocation, 150) || current.jobLocation,
       state: sanitizeString(body.state, 100) || current.state,
-      officialNotificationPdf: body.officialNotificationPdf
-        ? validateSafeHttpUrl(sanitizeString(body.officialNotificationPdf, 500))
-        : current.officialNotificationPdf,
-      applyOnlineLink: body.applyOnlineLink
-        ? validateSafeHttpUrl(sanitizeString(body.applyOnlineLink, 500))
-        : current.applyOnlineLink,
+      officialNotificationPdf,
+      applyOnlineLink,
       category: sanitizeString(body.category, 100) || current.category,
       qualifications: Array.isArray(body.qualifications)
         ? body.qualifications.map((q: unknown) => sanitizeString(q, 80)).filter(Boolean)

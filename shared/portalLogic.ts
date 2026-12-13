@@ -173,6 +173,46 @@ export function validateSafeHttpUrl(rawUrl: string): string {
   }
 }
 
+export function isOfficialRecruitmentUrl(rawUrl: string): boolean {
+  try {
+    const url = new URL(rawUrl);
+    if (url.protocol !== 'https:') return false;
+    const host = url.hostname.toLowerCase();
+    const officialSuffixes = ['.gov.in', '.nic.in', '.gov', '.mil.in'];
+    const officialDomains = [
+      'cdac.in',
+      'ibps.in',
+      'sbi.co.in',
+      'rbi.org.in',
+      'nta.ac.in',
+      'isro.gov',
+      'drdo.gov',
+    ];
+    return (
+      officialSuffixes.some((suffix) => host.endsWith(suffix)) ||
+      officialDomains.some((domain) => host === domain || host.endsWith(`.${domain}`))
+    );
+  } catch {
+    return false;
+  }
+}
+
+export function isOfficialApplicationUrl(rawUrl: string): boolean {
+  if (!isOfficialRecruitmentUrl(rawUrl)) return false;
+  const url = new URL(rawUrl);
+  return url.pathname !== '/' || Boolean(url.search);
+}
+
+export function validateOfficialRecruitmentUrl(rawUrl: string): string {
+  if (!isOfficialRecruitmentUrl(rawUrl)) return '#';
+  return validateSafeHttpUrl(rawUrl);
+}
+
+export function validateOfficialApplicationUrl(rawUrl: string): string {
+  if (!isOfficialApplicationUrl(rawUrl)) return '#';
+  return validateSafeHttpUrl(rawUrl);
+}
+
 /**
  * Generates an XML sitemap string for active jobs and core portal routes.
  */

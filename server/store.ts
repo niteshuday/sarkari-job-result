@@ -11,7 +11,11 @@ import type {
   SyllabusItem,
   SyncLogEntry,
 } from '../shared/types';
-import { isJobExpired } from '../shared/portalLogic';
+import {
+  validateOfficialApplicationUrl,
+  isJobExpired,
+  validateOfficialRecruitmentUrl,
+} from '../shared/portalLogic';
 
 export interface PortalDatabase {
   adminCredentialHash: string | null;
@@ -32,6 +36,31 @@ export interface PortalDatabase {
 const DATA_DIR = path.resolve(process.cwd(), '.data');
 const DB_FILE = path.join(DATA_DIR, 'portal-db.json');
 const PUBLIC_SNAPSHOT_FILE = path.resolve(process.cwd(), 'public', 'feeds', 'jobs.json');
+const LEGACY_SEEDED_JOB_IDS = new Set([
+  'job-ssc-cgl-2026',
+  'job-rrb-ntpc-2026',
+  'job-upsc-cse-2026',
+  'job-ibps-so-2026',
+  'job-up-police-si-2026',
+  'job-indian-navy-ssr-2026',
+  'job-isro-icrb-2026',
+  'job-rrb-alp-technician-2026',
+  'job-maha-metro-diploma-2026',
+  'job-india-post-gds-2026',
+  'job-expired-sbi-po-nov',
+]);
+
+function isLegacySeedJob(job: JobPosting): boolean {
+  return job.id.startsWith('feed-job-') || LEGACY_SEEDED_JOB_IDS.has(job.id);
+}
+
+function sanitizeJobLinks(job: JobPosting): JobPosting {
+  return {
+    ...job,
+    applyOnlineLink: validateOfficialApplicationUrl(job.applyOnlineLink),
+    officialNotificationPdf: validateOfficialRecruitmentUrl(job.officialNotificationPdf),
+  };
+}
 
 function createInitialSeed(): PortalDatabase {
   return {
@@ -96,339 +125,8 @@ function createInitialSeed(): PortalDatabase {
         isFeatured: true,
       },
     ],
-    jobs: [
-      {
-        id: 'job-ssc-cgl-2026',
-        slug: 'ssc-combined-graduate-level-cgl-2026-advt-2026-cgl',
-        title: 'SSC Combined Graduate Level (CGL) Examination 2026',
-        departmentName: 'Staff Selection Commission (SSC)',
-        advtNumber: 'F.No. HQ-PPI03/2026-CGL',
-        applicationStartDate: '2026-12-02',
-        lastDateToApply: '2027-01-08',
-        examDate: 'Tier-I: March 2027',
-        salaryDetails: 'Pay Level 4 to Level 8 (Rs. 25,500 - 1,51,100)',
-        totalVacancies: 17727,
-        jobLocation: 'All India Ministries & Departments',
-        state: 'All India',
-        officialNotificationPdf: 'https://ssc.gov.in/',
-        applyOnlineLink: 'https://ssc.gov.in/',
-        category: 'SSC Jobs',
-        qualifications: ['Graduates', 'SSC Jobs'],
-        ageLimit: {
-          minAge: 18,
-          maxAge: 32,
-          relaxationScSt: '5 Years',
-          relaxationObc: '3 Years',
-          relaxationPwd: '10 Years (As per Government Rules)',
-        },
-        shortDescription:
-          'Recruitment for Group B and Group C posts including Assistant Section Officer, Income Tax Inspector, Sub-Inspector CBI, and Junior Statistical Officer.',
-        sourcePortal: 'SSC Official Portal',
-        isTrending: true,
-        createdAt: '2026-12-05T07:30:00.000Z',
-      },
-      {
-        id: 'job-rrb-ntpc-2026',
-        slug: 'rrb-ntpc-graduate-undergraduate-recruitment-cen-05-2026',
-        title: 'RRB NTPC Graduate & Undergraduate Recruitment 2026',
-        departmentName: 'Railway Recruitment Board (RRB)',
-        advtNumber: 'CEN 05/2026',
-        applicationStartDate: '2026-12-01',
-        lastDateToApply: '2027-01-12',
-        examDate: 'CBT-1: February 2027',
-        salaryDetails: 'Pay Level 2 to Level 6 (Rs. 19,900 - 35,400)',
-        totalVacancies: 11558,
-        jobLocation: '21 RRB Zones Across India',
-        state: 'All India',
-        officialNotificationPdf: 'https://indianrailways.gov.in/',
-        applyOnlineLink: 'https://www.rrbapply.gov.in/',
-        category: 'Railway Jobs',
-        qualifications: ['12th Pass Jobs', 'Graduates', 'Railway Jobs'],
-        ageLimit: {
-          minAge: 18,
-          maxAge: 33,
-          relaxationScSt: '5 Years',
-          relaxationObc: '3 Years',
-          relaxationPwd: '10 Years (As per Government Rules)',
-        },
-        shortDescription:
-          'Non-Technical Popular Categories recruitment for Station Master, Goods Train Manager, Chief Commercial cum Ticket Supervisor, and Junior Clerk.',
-        sourcePortal: 'RRB Official Feed',
-        isTrending: true,
-        createdAt: '2026-12-04T09:00:00.000Z',
-      },
-      {
-        id: 'job-upsc-cse-2026',
-        slug: 'upsc-civil-services-preliminary-examination-2026',
-        title: 'UPSC Engineering Services & Combined Geo-Scientist 2026',
-        departmentName: 'Union Public Service Commission (UPSC)',
-        advtNumber: 'Exam Notice No. 02/2026-ENGG',
-        applicationStartDate: '2026-11-26',
-        lastDateToApply: '2026-12-18',
-        examDate: '14 February 2027',
-        salaryDetails: 'Pay Level 10 (Rs. 56,100 - 1,77,500)',
-        totalVacancies: 457,
-        jobLocation: 'New Delhi & Central Engineering Cadres',
-        state: 'Delhi',
-        officialNotificationPdf: 'https://upsc.gov.in/',
-        applyOnlineLink: 'https://upsconline.nic.in/',
-        category: 'UPSC Jobs',
-        qualifications: ['Engineers', 'Graduates', 'UPSC Jobs'],
-        ageLimit: {
-          minAge: 21,
-          maxAge: 30,
-          relaxationScSt: '5 Years',
-          relaxationObc: '3 Years',
-          relaxationPwd: '10 Years (As per Government Rules)',
-        },
-        shortDescription:
-          'Recruitment to Indian Railway Management Service, Central Engineering Service, Military Engineer Services, and Central Power Engineering Service.',
-        sourcePortal: 'UPSC Official Portal',
-        isTrending: true,
-        createdAt: '2026-12-03T10:15:00.000Z',
-      },
-      {
-        id: 'job-ibps-so-2026',
-        slug: 'ibps-specialist-officer-crp-spl-xvi-2026',
-        title: 'IBPS Specialist Officer (CRP SPL-XVI) & Clerk Recruitment',
-        departmentName: 'Institute of Banking Personnel Selection (IBPS)',
-        advtNumber: 'IBPS/CRP-SPL/2026-27',
-        applicationStartDate: '2026-11-22',
-        lastDateToApply: '2026-12-10',
-        examDate: 'Prelims: 28 December 2026',
-        salaryDetails: 'JMGS-I Scale (Rs. 48,480 - 85,920)',
-        totalVacancies: 6128,
-        jobLocation: 'Public Sector Banks Nationwide',
-        state: 'All India',
-        officialNotificationPdf: 'https://www.ibps.in/',
-        applyOnlineLink: 'https://www.ibps.in/',
-        category: 'Banking Jobs',
-        qualifications: ['Graduates', 'Engineers', 'Banking Jobs'],
-        ageLimit: {
-          minAge: 20,
-          maxAge: 30,
-          relaxationScSt: '5 Years',
-          relaxationObc: '3 Years',
-          relaxationPwd: '10 Years (As per Government Rules)',
-        },
-        shortDescription:
-          'Specialist Officers (IT Officer, Agricultural Field Officer, Law Officer, HR/Personnel Officer) across 11 participating Public Sector Banks.',
-        sourcePortal: 'IBPS Portal',
-        isTrending: true,
-        createdAt: '2026-12-02T11:00:00.000Z',
-      },
-      {
-        id: 'job-up-police-si-2026',
-        slug: 'upprpb-police-sub-inspector-constable-2026',
-        title: 'UP Police Sub-Inspector & PAC Platoon Commander 2026',
-        departmentName: 'Uttar Pradesh Police Recruitment & Promotion Board',
-        advtNumber: 'PRPB-1-2026/SI',
-        applicationStartDate: '2026-11-28',
-        lastDateToApply: '2026-12-28',
-        examDate: 'February 2027',
-        salaryDetails: 'Pay Band Rs. 35,400 - 1,12,400 (Level 6)',
-        totalVacancies: 4543,
-        jobLocation: 'Uttar Pradesh',
-        state: 'Uttar Pradesh',
-        officialNotificationPdf: 'https://uppbpb.gov.in/',
-        applyOnlineLink: 'https://uppbpb.gov.in/',
-        category: 'Police Jobs',
-        qualifications: ['Graduates', 'Police Jobs', 'State Government Jobs'],
-        ageLimit: {
-          minAge: 21,
-          maxAge: 28,
-          relaxationScSt: '5 Years (UP Domicile)',
-          relaxationObc: '5 Years (UP Domicile)',
-          relaxationPwd: 'As per State Govt Rules',
-        },
-        shortDescription:
-          'Direct recruitment for Sub-Inspector (Civil Police), Platoon Commander PAC, and Fire Service Second Officer in Uttar Pradesh.',
-        sourcePortal: 'UPPRPB State Portal',
-        isTrending: true,
-        createdAt: '2026-12-01T08:00:00.000Z',
-      },
-      {
-        id: 'job-indian-navy-ssr-2026',
-        slug: 'indian-navy-agniveer-ssr-mr-01-2027-batch',
-        title: 'Indian Navy Agniveer SSR & MR (01/2027 Batch)',
-        departmentName: 'Indian Navy (Ministry of Defence)',
-        advtNumber: 'NAVY/AGNIVEER/01-2027',
-        applicationStartDate: '2026-12-03',
-        lastDateToApply: '2026-12-24',
-        examDate: 'January 2027 (INET CBT)',
-        salaryDetails: 'Rs. 30,000 - 40,000 + Seva Nidhi Package',
-        totalVacancies: 3200,
-        jobLocation: 'Naval Commands Across India',
-        state: 'All India',
-        officialNotificationPdf: 'https://www.joinindiannavy.gov.in/',
-        applyOnlineLink: 'https://agniveernavy.cdac.in/',
-        category: 'Defence Jobs',
-        qualifications: ['10th Pass Jobs', '12th Pass Jobs', 'Defence Jobs'],
-        ageLimit: {
-          minAge: 17,
-          maxAge: 21,
-          relaxationScSt: 'As per Defence Recruitment Rules',
-          relaxationObc: 'As per Defence Recruitment Rules',
-          relaxationPwd: 'Not Applicable for Combatant Trades',
-        },
-        shortDescription:
-          'Unmarried male and female candidates invited for Senior Secondary Recruit (10+2) and Matric Recruit (10th Pass) Naval entries.',
-        sourcePortal: 'Join Indian Navy',
-        isTrending: false,
-        createdAt: '2026-12-04T14:20:00.000Z',
-      },
-      {
-        id: 'job-isro-icrb-2026',
-        slug: 'isro-scientist-engineer-sc-diploma-technical-assistant-2026',
-        title: 'ISRO Scientist/Engineer SC & Technical Assistant Recruitment',
-        departmentName: 'Indian Space Research Organisation (ISRO)',
-        advtNumber: 'ISRO:ICRB:03(EMC):2026',
-        applicationStartDate: '2026-11-25',
-        lastDateToApply: '2026-12-22',
-        examDate: 'January 2027',
-        salaryDetails: 'Pay Level 7 to Level 10 (Rs. 44,900 - 1,77,500)',
-        totalVacancies: 384,
-        jobLocation: 'Bengaluru, Thiruvananthapuram & Sriharikota',
-        state: 'Karnataka',
-        officialNotificationPdf: 'https://www.isro.gov.in/Careers.html',
-        applyOnlineLink: 'https://www.isro.gov.in/Careers.html',
-        category: 'Engineers',
-        qualifications: ['Engineers', 'Diploma Holders'],
-        ageLimit: {
-          minAge: 18,
-          maxAge: 30,
-          relaxationScSt: '5 Years',
-          relaxationObc: '3 Years',
-          relaxationPwd: '10 Years (As per Government Rules)',
-        },
-        shortDescription:
-          'B.E./B.Tech graduates in Electronics, Mechanical, Computer Science and Diploma holders in Engineering for ISRO Centres.',
-        sourcePortal: 'ISRO ICRB',
-        isTrending: false,
-        createdAt: '2026-11-25T10:00:00.000Z',
-      },
-      {
-        id: 'job-rrb-alp-technician-2026',
-        slug: 'rrb-technician-grade-i-iii-iti-diploma-2026',
-        title: 'RRB Technician Grade-I Signal & Grade-III Recruitment 2026',
-        departmentName: 'Railway Recruitment Board (RRB)',
-        advtNumber: 'CEN 06/2026',
-        applicationStartDate: '2026-11-18',
-        lastDateToApply: '2026-12-19',
-        examDate: 'February 2027',
-        salaryDetails: 'Level 2 & Level 5 (Rs. 19,900 - 29,200 + Allowances)',
-        totalVacancies: 14298,
-        jobLocation: 'All Railway Zones',
-        state: 'All India',
-        officialNotificationPdf: 'https://indianrailways.gov.in/',
-        applyOnlineLink: 'https://www.rrbapply.gov.in/',
-        category: 'Railway Jobs',
-        qualifications: ['10th Pass Jobs', 'Diploma Holders', 'Engineers', 'Railway Jobs'],
-        ageLimit: {
-          minAge: 18,
-          maxAge: 36,
-          relaxationScSt: '5 Years',
-          relaxationObc: '3 Years',
-          relaxationPwd: '10 Years (As per Government Rules)',
-        },
-        shortDescription:
-          'Recruitment for Technician Grade-I Signal (Diploma/Engineering) and Technician Grade-III (10th + ITI) across Indian Railways.',
-        sourcePortal: 'RRB Official Feed',
-        isTrending: true,
-        createdAt: '2026-11-21T08:30:00.000Z',
-      },
-      {
-        id: 'job-maha-metro-diploma-2026',
-        slug: 'maharashtra-psc-state-engineering-junior-engineer-2026',
-        title: 'MPSC Maharashtra Junior Engineer & State Services 2026',
-        departmentName: 'Maharashtra Public Service Commission (MPSC)',
-        advtNumber: 'MPSC/ADVT-18/2026',
-        applicationStartDate: '2026-11-29',
-        lastDateToApply: '2026-12-30',
-        examDate: 'March 2027',
-        salaryDetails: 'Pay Matrix S-14 (Rs. 38,600 - 1,22,800)',
-        totalVacancies: 1245,
-        jobLocation: 'Mumbai, Pune, Nagpur & Across Maharashtra',
-        state: 'Maharashtra',
-        officialNotificationPdf: 'https://mpsc.gov.in/',
-        applyOnlineLink: 'https://mpsconline.gov.in/',
-        category: 'State Government Jobs',
-        qualifications: ['Engineers', 'Diploma Holders', 'Graduates', 'State Government Jobs'],
-        ageLimit: {
-          minAge: 19,
-          maxAge: 38,
-          relaxationScSt: '5 Years (Backward Classes)',
-          relaxationObc: '3 Years (Reserved Categories)',
-          relaxationPwd: 'Up to 45 Years (As per State Rules)',
-        },
-        shortDescription:
-          'Civil, Electrical, and Mechanical Junior Engineers along with State Administrative Gazetted Officer vacancies under Govt of Maharashtra.',
-        sourcePortal: 'MPSC Official Portal',
-        isTrending: false,
-        createdAt: '2026-12-01T12:00:00.000Z',
-      },
-      {
-        id: 'job-india-post-gds-2026',
-        slug: 'india-post-gramin-dak-sevak-gds-10th-pass-2026',
-        title: 'India Post Gramin Dak Sevak (GDS) Circle Recruitment 2026',
-        departmentName: 'Department of Posts (Ministry of Communications)',
-        advtNumber: 'DOP/GDS/CYCLE-VIII/2026',
-        applicationStartDate: '2026-12-04',
-        lastDateToApply: '2027-01-05',
-        examDate: 'Merit-Based (10th Marks)',
-        salaryDetails: 'TRCA Rs. 12,000 - 29,380',
-        totalVacancies: 24500,
-        jobLocation: '23 Postal Circles Across India',
-        state: 'All India',
-        officialNotificationPdf: 'https://indiapostgdsonline.gov.in/',
-        applyOnlineLink: 'https://indiapostgdsonline.gov.in/',
-        category: 'State Government Jobs',
-        qualifications: ['10th Pass Jobs', 'State Government Jobs'],
-        ageLimit: {
-          minAge: 18,
-          maxAge: 40,
-          relaxationScSt: '5 Years',
-          relaxationObc: '3 Years',
-          relaxationPwd: '10 Years (As per Government Rules)',
-        },
-        shortDescription:
-          'Branch Postmaster (BPM) and Assistant Branch Postmaster (ABPM) openings for 10th pass candidates with local language proficiency.',
-        sourcePortal: 'India Post Portal',
-        isTrending: true,
-        createdAt: '2026-12-05T05:00:00.000Z',
-      },
-    ],
-    expiredJobs: [
-      {
-        id: 'job-expired-sbi-po-nov',
-        slug: 'sbi-probationary-officer-november-2026',
-        title: 'SBI Probationary Officer (PO) Recruitment 2026-27',
-        departmentName: 'State Bank of India (SBI)',
-        advtNumber: 'CRPD/PO/2026-27/12',
-        applicationStartDate: '2026-10-15',
-        lastDateToApply: '2026-11-28',
-        examDate: 'December 2026',
-        salaryDetails: 'Basic Pay Rs. 48,480 + Allowances',
-        totalVacancies: 600,
-        jobLocation: 'All India',
-        state: 'All India',
-        officialNotificationPdf: 'https://sbi.co.in/careers',
-        applyOnlineLink: 'https://sbi.co.in/careers',
-        category: 'Banking Jobs',
-        qualifications: ['Graduates', 'Banking Jobs'],
-        ageLimit: {
-          minAge: 21,
-          maxAge: 30,
-          relaxationScSt: '5 Years',
-          relaxationObc: '3 Years',
-          relaxationPwd: '10 Years',
-        },
-        shortDescription: 'Expired recruitment cycle archived automatically.',
-        sourcePortal: 'SBI Careers',
-        isTrending: false,
-        createdAt: '2026-10-15T08:00:00.000Z',
-      },
-    ],
+    jobs: [],
+    expiredJobs: [],
     admitCards: [
       {
         id: 'ac-1',
@@ -657,21 +355,7 @@ function createInitialSeed(): PortalDatabase {
       },
     ],
     subscribers: [],
-    syncLogs: [
-      {
-        id: 'sync-init-1',
-        runType: 'scheduled_cron',
-        sourcesChecked: 6,
-        jobsAdded: 2,
-        admitCardsAdded: 1,
-        resultsAdded: 1,
-        expiredCleaned: 1,
-        status: 'success',
-        summary:
-          'Verified 6 recruitment feeds (SSC, UPSC, RRB, IBPS, State PSCs, India Post); archived 1 expired SBI PO posting.',
-        executedAt: '2026-12-05T06:00:00.000Z',
-      },
-    ],
+    syncLogs: [],
   };
 }
 
@@ -683,6 +367,9 @@ function hydrateSeedFromPublicSnapshot(seed: PortalDatabase): PortalDatabase {
     const raw = fs.readFileSync(PUBLIC_SNAPSHOT_FILE, 'utf-8');
     const snap = JSON.parse(raw) as Record<string, unknown>;
     if (!snap || typeof snap !== 'object') return seed;
+    const snapshotJobs = Array.isArray(snap.jobs) ? (snap.jobs as JobPosting[]) : [];
+    const containsOnlyLegacyJobs =
+      snapshotJobs.length > 0 && snapshotJobs.every(isLegacySeedJob);
 
     return {
       ...seed,
@@ -697,11 +384,19 @@ function hydrateSeedFromPublicSnapshot(seed: PortalDatabase): PortalDatabase {
             ? null
             : seed.customFeedUrl,
       archivedExpiredCount:
-        typeof snap.expiredJobsCount === 'number' && Number.isFinite(snap.expiredJobsCount)
+        containsOnlyLegacyJobs
+          ? 0
+          : typeof snap.expiredJobsCount === 'number' && Number.isFinite(snap.expiredJobsCount)
           ? Math.max(0, snap.expiredJobsCount)
           : seed.archivedExpiredCount ?? 0,
-      jobs: Array.isArray(snap.jobs) ? (snap.jobs as JobPosting[]) : seed.jobs,
-      expiredJobs: [],
+      jobs: Array.isArray(snap.jobs)
+        ? snapshotJobs.filter((job) => !isLegacySeedJob(job)).map(sanitizeJobLinks)
+        : seed.jobs,
+      expiredJobs: Array.isArray(snap.expiredJobs)
+        ? (snap.expiredJobs as JobPosting[])
+            .filter((job) => !isLegacySeedJob(job))
+            .map(sanitizeJobLinks)
+        : [],
       admitCards: Array.isArray(snap.admitCards)
         ? (snap.admitCards as AdmitCardItem[])
         : seed.admitCards,
@@ -744,6 +439,28 @@ export function readDatabase(): PortalDatabase {
     }
     const raw = fs.readFileSync(DB_FILE, 'utf-8');
     cachedDb = JSON.parse(raw) as PortalDatabase;
+    const jobs = cachedDb.jobs
+      .filter((job) => !isLegacySeedJob(job))
+      .map(sanitizeJobLinks);
+    const expiredJobs = cachedDb.expiredJobs
+      .filter((job) => !isLegacySeedJob(job))
+      .map(sanitizeJobLinks);
+    const changed =
+      jobs.length !== cachedDb.jobs.length ||
+      expiredJobs.length !== cachedDb.expiredJobs.length ||
+      jobs.some((job, index) =>
+        job.applyOnlineLink !== cachedDb?.jobs[index]?.applyOnlineLink ||
+        job.officialNotificationPdf !== cachedDb?.jobs[index]?.officialNotificationPdf
+      ) ||
+      expiredJobs.some((job, index) =>
+        job.applyOnlineLink !== cachedDb?.expiredJobs[index]?.applyOnlineLink ||
+        job.officialNotificationPdf !== cachedDb?.expiredJobs[index]?.officialNotificationPdf
+      );
+    if (changed) {
+      cachedDb.jobs = jobs;
+      cachedDb.expiredJobs = expiredJobs;
+      writeDatabase(cachedDb);
+    }
     return cachedDb;
   } catch {
     cachedDb = hydrateSeedFromPublicSnapshot(createInitialSeed());

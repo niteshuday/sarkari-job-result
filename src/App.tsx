@@ -1,6 +1,11 @@
 import { Briefcase, Loader2 } from 'lucide-react';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { filterJobs, isJobExpired } from '../shared/portalLogic';
+import {
+  filterJobs,
+  validateOfficialApplicationUrl,
+  isJobExpired,
+  validateOfficialRecruitmentUrl,
+} from '../shared/portalLogic';
 import type { JobFilterInput, JobPosting, PortalPayload } from '../shared/types';
 import { AdminPanel } from './components/AdminPanel';
 import { BookmarksDrawer } from './components/BookmarksDrawer';
@@ -59,13 +64,21 @@ function parseInitialRoute(): { section: PortalSection; jobSlug: string | null }
 function buildPayloadFromJsonSnapshot(raw: Record<string, unknown>): PortalPayload {
   const rawJobs = Array.isArray(raw.jobs) ? (raw.jobs as JobPosting[]) : [];
   const now = new Date();
-  const activeJobs = rawJobs.filter((j) => !isJobExpired(j.lastDateToApply, now));
+  const activeJobs = rawJobs
+    .filter((job) => !isJobExpired(job.lastDateToApply, now))
+    .map((job) => ({
+      ...job,
+      applyOnlineLink: validateOfficialApplicationUrl(job.applyOnlineLink),
+      officialNotificationPdf: validateOfficialRecruitmentUrl(
+        job.officialNotificationPdf
+      ),
+    }));
   const expiredDiff = Math.max(0, rawJobs.length - activeJobs.length);
   const existingCron = (raw.cronStatus as PortalPayload['cronStatus'] | undefined) ?? {
     enabled: true,
-    intervalHours: 24,
+    intervalHours: 6,
     lastRunAt: typeof raw.generatedAt === 'string' ? raw.generatedAt : now.toISOString(),
-    nextRunAt: new Date(now.getTime() + 24 * 60 * 60 * 1000).toISOString(),
+    nextRunAt: new Date(now.getTime() + 6 * 60 * 60 * 1000).toISOString(),
     feedSources: [
       {
         id: 'feed-github-repo',
