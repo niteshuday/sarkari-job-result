@@ -142,6 +142,12 @@ const LIVE_PUBLIC_RSS_SOURCES: Array<{
 
 const AGGREGATOR_POST_HOST_RE = /(sarkariresult\.|freejobalert\.com)/i;
 
+function hasValidApplicationDeadline(value: string): boolean {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
+  const date = new Date(`${value}T00:00:00.000Z`);
+  return !Number.isNaN(date.getTime()) && date.toISOString().slice(0, 10) === value;
+}
+
 async function fetchDirectLinksFromAggregatorPost(
   postUrl: string
 ): Promise<ReturnType<typeof extractDirectLinksFromHtml> | null> {
@@ -149,7 +155,7 @@ async function fetchDirectLinksFromAggregatorPost(
   if (!safeUrl || !AGGREGATOR_POST_HOST_RE.test(safeUrl)) return null;
 
   const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), 5000);
+  const timer = setTimeout(() => controller.abort(), 8000);
   try {
     const res = await fetch(safeUrl, {
       method: 'GET',
@@ -164,7 +170,11 @@ async function fetchDirectLinksFromAggregatorPost(
     const html = await res.text();
     if (!html || html.length < 200) return null;
     return extractDirectLinksFromHtml(html, safeUrl);
-  } catch {
+  } catch (err) {
+    console.warn(
+      `[FeedAdapters] Aggregator post request failed for ${new URL(safeUrl).hostname}:`,
+      err instanceof Error ? err.message : err
+    );
     return null;
   } finally {
     clearTimeout(timer);
@@ -281,7 +291,7 @@ async function fetchGeminiLivePortalUpdates(now: Date): Promise<GeminiLiveUpdate
   try {
     const ai = new GoogleGenAI({ apiKey });
     const response = await ai.models.generateContent({
-      model: 'gemini-2.5-flash',
+      model: 'gemini-3.5-flash-lite',
       contents: prompt,
       config: {
         maxOutputTokens: 8192,
@@ -387,7 +397,7 @@ export async function fetchGovernmentFeedsBatch(
       const safeUrl = validatePublicFeedUrl(target.url);
       if (!safeUrl) return;
       const controller = new AbortController();
-      const timer = setTimeout(() => controller.abort(), 9000);
+      const timer = setTimeout(() => controller.abort(), 15000);
       try {
         const res = await fetch(safeUrl, {
           method: 'GET',
@@ -492,11 +502,16 @@ export async function fetchGovernmentFeedsBatch(
   liveJobs.splice(
     0,
     liveJobs.length,
-    ...liveJobs.filter(
-      (job) =>
-        isOfficialRecruitmentUrl(job.applyOnlineLink) ||
-        isOfficialRecruitmentUrl(job.officialNotificationPdf)
-    )
+    ...liveJobs.filter((job) => {
+      const hasVerifiedOpenDeadline =
+        hasValidApplicationDeadline(job.lastDateToApply) &&
+        !isJobExpired(job.lastDateToApply, now);
+      return (
+        hasVerifiedOpenDeadline &&
+        (isOfficialRecruitmentUrl(job.applyOnlineLink) ||
+          isOfficialRecruitmentUrl(job.officialNotificationPdf))
+      );
+    })
   );
   liveAdmitCards.splice(
     0,

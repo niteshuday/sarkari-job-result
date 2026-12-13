@@ -136,6 +136,37 @@ test('RSS job entries without official destinations are excluded outside sync en
   assert.equal(parsed.jobs.length, 0);
 });
 
+test('RSS enrichment keeps candidates until the linked notice can provide a deadline', () => {
+  const parsed = parseRssOrAtomPortalItems(
+    `<rss><channel><item>
+      <title>Government Recruitment 2027</title>
+      <link>https://sarkariresult.com.cm/recruitment/</link>
+      <description>Applications are invited for government vacancies.</description>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
+    </item></channel></rss>`,
+    'SarkariResult Live Feed',
+    'State Government Jobs',
+    new Date('2026-12-11T00:00:00Z'),
+    { followSourceLinksForEnrichment: true }
+  );
+
+  assert.equal(parsed.jobs.length, 1);
+  assert.equal(parsed.jobs[0].lastDateToApply, '');
+  assert.equal(
+    parsed.jobs[0].applyOnlineLink,
+    'https://sarkariresult.com.cm/recruitment/'
+  );
+});
+
+test('RSS enrichment recognizes online deadlines with ordinal month dates', () => {
+  const links = extractDirectLinksFromHtml(
+    '<p>Last Date to Apply Online: 18th December, 2026</p>',
+    'https://sarkariresult.com.cm/recruitment/'
+  );
+
+  assert.equal(links.lastDateToApply, '2026-12-18');
+});
+
 test('parseRssOrAtomFeed filters non-recruitment noise and extracts vacancy count', () => {
   assert.equal(isRecruitmentFeedItem('SSC CGL 2026 Recruitment for 4,500 posts'), true);
   assert.equal(isRecruitmentFeedItem('Nifty and Sensex close higher today'), false);

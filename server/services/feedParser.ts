@@ -200,7 +200,7 @@ function resolveSafeLink(rawHref: string, baseUrl: string): string {
 
 function parseLastDateFromText(text: string): string | null {
   const dmyMatch = text.match(
-    /(?:last\s+date(?:\s+to\s+apply|\s+for\s+apply|\s+of\s+registration)?|closing\s+date)\s*[:\-–]?\s*(\d{1,2})[\/\-](\d{1,2})[\/\-](20\d{2})/i
+    /(?:last\s+date(?:\s+(?:to\s+apply(?:\s+online)?|for\s+apply(?:\s+online)?|for\s+online\s+application|of\s+registration|for\s+registration))?|closing\s+date)\s*(?:is\s*)?[:\-–]?\s*(\d{1,2})[\/.-](\d{1,2})[\/.-](20\d{2})/i
   );
   if (dmyMatch) {
     const day = dmyMatch[1].padStart(2, '0');
@@ -218,7 +218,7 @@ function parseLastDateFromText(text: string): string | null {
     oct: '10', october: '10', nov: '11', november: '11', dec: '12', december: '12',
   };
   const namedMatch = text.match(
-    /(?:last\s+date(?:\s+to\s+apply|\s+for\s+apply)?|closing\s+date)\s*[:\-–]?\s*(\d{1,2})\s+([A-Za-z]{3,9})\s+(20\d{2})/i
+    /(?:last\s+date(?:\s+(?:to\s+apply(?:\s+online)?|for\s+apply(?:\s+online)?|for\s+online\s+application|of\s+registration|for\s+registration))?|closing\s+date)\s*(?:is\s*)?[:\-–]?\s*(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]{3,9}),?\s+(20\d{2})/i
   );
   if (namedMatch) {
     const month = monthMap[namedMatch[2].toLowerCase()];
@@ -469,10 +469,10 @@ export function parseRssOrAtomPortalItems(
     }
 
     if (
-      !directLinks.lastDateToApply ||
-      (!options.followSourceLinksForEnrichment &&
-        directLinks.applyOnlineLink === '#' &&
-        directLinks.officialNotificationPdf === '#')
+      !options.followSourceLinksForEnrichment &&
+      (!directLinks.lastDateToApply ||
+        (directLinks.applyOnlineLink === '#' &&
+          directLinks.officialNotificationPdf === '#'))
     ) {
       continue;
     }
@@ -486,7 +486,7 @@ export function parseRssOrAtomPortalItems(
       departmentName: deptLabel,
       advtNumber: `FEED/${pubDate.getUTCFullYear()}/${simpleHash8(slug)}`,
       applicationStartDate: pubDay,
-      lastDateToApply: directLinks.lastDateToApply,
+      lastDateToApply: directLinks.lastDateToApply ?? '',
       examDate: 'As per Official Notice',
       salaryDetails: 'As per Government Pay Matrix',
       totalVacancies,
