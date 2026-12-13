@@ -1,16 +1,29 @@
 {
-  "generatedAt": "2026-12-12T15:01:04.187Z",
+  "generatedAt": "2026-12-13T06:25:13.160Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
     "jobs": 0,
-    "admitCards": 6,
-    "results": 6,
-    "answerKeys": 4
+    "admitCards": 7,
+    "results": 7,
+    "answerKeys": 5
   },
   "expiredJobsCount": 0,
   "jobs": [],
   "admitCards": [
+    {
+      "id": "rss-ac-166DBA65",
+      "slug": "osssc-cre-2025-skill-test-date-2026-out-check-computer-skill-test-pattern-and-admit-card-date-fr",
+      "examName": "OSSSC CRE 2025 Skill Test Date 2026 Out – Check Computer Skill Test Pattern and Admit Card Date",
+      "organization": "FreeJobAlert Govt Jobs",
+      "category": "State Government Jobs",
+      "releaseDate": "2026-12-12",
+      "examDate": "Check Official Notice",
+      "downloadUrl": "https://www.osssc.gov.in/Public/OSSSC/Default.aspx",
+      "officialSiteUrl": "https://www.osssc.gov.in/Public/OSSSC/Default.aspx",
+      "status": "available",
+      "createdAt": "2026-12-12T12:45:26.000Z"
+    },
     {
       "id": "feed-ac-ssc-gd-pet",
       "slug": "ssc-cpo-si-paper-ii-admit-card-2026",
@@ -19,7 +32,7 @@
       "category": "Police Jobs",
       "releaseDate": "2026-12-06",
       "examDate": "29 December 2026",
-      "downloadUrl": "https://ssc.gov.in/",
+      "downloadUrl": "https://ssc.gov.in/login",
       "officialSiteUrl": "https://ssc.gov.in/",
       "status": "available",
       "createdAt": "2026-12-06T07:27:57.330Z"
@@ -92,6 +105,18 @@
   ],
   "results": [
     {
+      "id": "rss-res-71CCE062",
+      "slug": "psssb-jail-warder-result-2026-out-download-warder-and-matron-merit-list-pdf-freejobalert",
+      "examName": "PSSSB Jail Warder Result 2026 Out – Download Warder and Matron Merit List PDF",
+      "organization": "FreeJobAlert Govt Jobs",
+      "category": "State Government Jobs",
+      "resultDate": "2026-12-12",
+      "resultType": "Official Merit List / Result",
+      "downloadUrl": "https://sssb.punjab.gov.in/wp-content/uploads/2026/12/Result-cum-CML-Matron-Advt-08-of-2026.pdf",
+      "cutoffNotes": "Punjab Subordinate Services Selection Board has released the Jail Warder and Matron Result 2026. Candidates can download the separate merit ",
+      "createdAt": "2026-12-12T11:20:09.000Z"
+    },
+    {
       "id": "feed-res-ibps-rrb-po",
       "slug": "ibps-rrb-officer-scale-i-mains-result-2026",
       "examName": "IBPS RRB Officer Scale-I, II & III Mains Result 2026",
@@ -111,7 +136,7 @@
       "category": "Police Jobs",
       "resultDate": "2026-12-06",
       "resultType": "PET/PST Shortlist PDF",
-      "downloadUrl": "https://upsc.gov.in/",
+      "downloadUrl": "https://www.upsc.gov.in/examinations/active-exams",
       "cutoffNotes": "Physical Standards Test Schedule Attached",
       "createdAt": "2026-12-06T07:27:57.330Z"
     },
@@ -166,6 +191,17 @@
   ],
   "answerKeys": [
     {
+      "id": "rss-ak-4A1EDC91",
+      "slug": "uppsc-pcs-prelims-answer-key-2026-out-check-gs-paper-1-and-paper-2-answer-key-freejobalert",
+      "examName": "UPPSC PCS Prelims Answer Key 2026 Out – Check GS Paper 1 and Paper 2 Answer Key",
+      "organization": "FreeJobAlert Govt Jobs",
+      "examDate": "Recently Held",
+      "releaseDate": "2026-12-12",
+      "objectionLastDate": "Check Notice",
+      "downloadUrl": "https://uppsc.up.nic.in/CandidatePages/Status/ViewAnswerKey.aspx?ID=5",
+      "createdAt": "2026-12-12T12:32:19.000Z"
+    },
+    {
       "id": "feed-ak-ssc-steno",
       "slug": "ssc-stenographer-grade-c-d-cbt-answer-key-2026",
       "examName": "SSC Stenographer Grade C & D CBT Response Sheet & Key",
@@ -173,7 +209,7 @@
       "examDate": "01 December 2026",
       "releaseDate": "2026-12-06",
       "objectionLastDate": "2026-12-14",
-      "downloadUrl": "https://ssc.gov.in/",
+      "downloadUrl": "https://ssc.gov.in/login",
       "createdAt": "2026-12-06T07:27:57.330Z"
     },
     {
@@ -356,13 +392,27 @@
       "isFeatured": true
     }
   ],
-  "syncLogs": [],
+  "syncLogs": [
+    {
+      "id": "sync-4578cd5e",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 4,
+      "jobsAdded": 0,
+      "admitCardsAdded": 1,
+      "resultsAdded": 1,
+      "answerKeysAdded": 1,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 4 feeds: added 0 open jobs (0 total open), 1 admit cards, 1 results, 1 answer keys; archived 0 expired.",
+      "executedAt": "2026-12-13T06:25:03.974Z"
+    }
+  ],
   "customFeedUrl": "https://raw.githubusercontent.com/niteshuday/sarkari-job-result/master/public/feeds/jobs.json",
   "cronStatus": {
     "enabled": true,
-    "intervalHours": 24,
-    "lastRunAt": "2026-12-12T15:01:03.484Z",
-    "nextRunAt": "2026-12-13T15:01:04.187Z",
+    "intervalHours": 6,
+    "lastRunAt": "2026-12-13T06:25:03.974Z",
+    "nextRunAt": "2026-12-13T12:25:13.160Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
