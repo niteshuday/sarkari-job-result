@@ -199,8 +199,13 @@ function resolveSafeLink(rawHref: string, baseUrl: string): string {
 }
 
 function parseLastDateFromText(text: string): string | null {
+  const dateLabel =
+    String.raw`(?:(?:last\s+date|closing\s+date)(?:\s+(?:to\s+(?:apply|fill)(?:\s+online)?(?:\s+(?:application|form)){0,2}|for\s+(?:apply(?:\s+online)?|online\s+application|registration|fee\s+payment|submission)))?|(?:online\s+)?apply\s+last\s+date)`;
   const dmyMatch = text.match(
-    /(?:last\s+date(?:\s+(?:to\s+apply(?:\s+online)?|for\s+apply(?:\s+online)?|for\s+online\s+application|of\s+registration|for\s+registration))?|closing\s+date)\s*(?:is\s*)?[:\-–]?\s*(\d{1,2})[\/.-](\d{1,2})[\/.-](20\d{2})/i
+    new RegExp(
+      `${dateLabel}\\s*(?:is\\s*)?[:\\-–]?\\s*(\\d{1,2})[/.\\-](\\d{1,2})[/.\\-](20\\d{2})`,
+      'i'
+    )
   );
   if (dmyMatch) {
     const day = dmyMatch[1].padStart(2, '0');
@@ -218,7 +223,10 @@ function parseLastDateFromText(text: string): string | null {
     oct: '10', october: '10', nov: '11', november: '11', dec: '12', december: '12',
   };
   const namedMatch = text.match(
-    /(?:last\s+date(?:\s+(?:to\s+apply(?:\s+online)?|for\s+apply(?:\s+online)?|for\s+online\s+application|of\s+registration|for\s+registration))?|closing\s+date)\s*(?:is\s*)?[:\-–]?\s*(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]{3,9}),?\s+(20\d{2})/i
+    new RegExp(
+      `${dateLabel}\\s*(?:is\\s*)?[:\\-–]?\\s*(\\d{1,2})(?:st|nd|rd|th)?\\s+([A-Za-z]{3,9}),?\\s+(20\\d{2})`,
+      'i'
+    )
   );
   if (namedMatch) {
     const month = monthMap[namedMatch[2].toLowerCase()];
@@ -228,6 +236,43 @@ function parseLastDateFromText(text: string): string | null {
     }
   }
   return null;
+}
+
+export function extractRecruitmentSummaryFromHtml(html: string): string {
+  const paragraphs = [...html.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi)];
+  const summary: string[] = [];
+
+  for (const paragraph of paragraphs) {
+    const text = decodeXmlEntities(paragraph[1]);
+    if (
+      text.length < 60 ||
+      !isRecruitmentFeedItem('', text) ||
+      /^(the post|join our|follow us|download the .* app)/i.test(text)
+    ) {
+      continue;
+    }
+
+    summary.push(text);
+    if (summary.join(' ').length >= 450) break;
+  }
+
+  return summary.join(' ').slice(0, 450);
+}
+
+function getAnchorContext(html: string, anchorIndex: number): string {
+  const beforeAnchor = html.slice(0, anchorIndex);
+  const rowStart = beforeAnchor.toLowerCase().lastIndexOf('<tr');
+  const rowEnd = beforeAnchor.toLowerCase().lastIndexOf('</tr>');
+  if (rowStart > rowEnd) {
+    return decodeXmlEntities(beforeAnchor.slice(rowStart));
+  }
+
+  const recentBlocks = [
+    ...beforeAnchor
+      .slice(-700)
+      .matchAll(/<(?:h[1-6]|p|td|th)\b[^>]*>([\s\S]*?)<\/(?:h[1-6]|p|td|th)>/gi),
+  ].slice(-3);
+  return recentBlocks.map((block) => decodeXmlEntities(block[1])).join(' ').toLowerCase();
 }
 
 /**
@@ -255,26 +300,31 @@ export function extractDirectLinksFromHtml(
     if (href === '#' || SOCIAL_OR_NOISE_HOST_RE.test(href)) continue;
 
     const label = decodeXmlEntities(match[2]).toLowerCase();
+    const context = `${getAnchorContext(html, match.index)} ${label}`;
     const isOfficial = isOfficialPortalUrl(href);
     if (!isOfficial) continue;
     const isPdf = /\.pdf(\?|$)/i.test(href);
-
-    if (
+    const isNotification =
       isPdf ||
-      /\b(notification|advertisement|advt|official\s+notice|official\s+pdf|brochure|download\s+pdf)\b/i.test(
-        label
-      )
-    ) {
+      /\b(notification|advertisement|advt|official\s+notice|department\s+detailed\s+advertisement|brochure|download\s+pdf)\b/i.test(
+        context
+      );
+    const isApplication =
+      /\b(apply(?:\s+online|\s+now)?|application\s+(?:form|link)|registration(?:\s+link)?|candidate\s+login|submit\s+form)\b/i.test(
+        context
+      );
+
+    if (isNotification) {
       if (!officialNotificationPdf || isPdf || !isOfficialPortalUrl(officialNotificationPdf)) {
         officialNotificationPdf = href;
       }
     }
 
     if (
-      /\b(apply\s+online|apply\s+now|online\s+form|registration|candidate\s+login|submit\s+form|direct\s+apply)\b/i.test(
-        label
-      ) ||
-      (isOfficial && /\b(click\s+here|apply|official\s+website)\b/i.test(label))
+      isApplication &&
+      !isNotification &&
+      !isPdf &&
+      isOfficialApplicationUrl(href)
     ) {
       if (!applyOnlineLink || !isOfficialApplicationUrl(applyOnlineLink)) {
         applyOnlineLink = href;
@@ -300,7 +350,7 @@ export function extractDirectLinksFromHtml(
   return {
     applyOnlineLink: applyOnlineLink || safeApplyFallback || '#',
     officialNotificationPdf:
-      officialNotificationPdf || defaultOfficialUrl || applyOnlineLink || '#',
+      officialNotificationPdf || defaultOfficialUrl || '#',
     downloadUrl:
       downloadUrl ||
       officialNotificationPdf ||
@@ -332,6 +382,69 @@ export interface ParsedRssPortalItems {
   admitCards: AdmitCardItem[];
   results: ResultItem[];
   answerKeys: AnswerKeyItem[];
+}
+
+export function parseAggregatorListingPage(
+  html: string,
+  baseUrl: string,
+  authority: string,
+  defaultCategory: string,
+  now: Date = new Date(),
+  options: RssParseOptions = {}
+): ParsedRssPortalItems {
+  const safeBaseUrl = validatePublicFeedUrl(baseUrl);
+  if (!safeBaseUrl) {
+    return { jobs: [], admitCards: [], results: [], answerKeys: [] };
+  }
+
+  const baseHost = new URL(safeBaseUrl).hostname.toLowerCase().replace(/^www\./, '');
+  const seenLinks = new Set<string>();
+  const items: string[] = [];
+  const maxItems = options.maxItems ?? 12;
+  const anchorRe = /<a\b[^>]*href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi;
+  let match: RegExpExecArray | null;
+
+  while (items.length < maxItems && (match = anchorRe.exec(html)) !== null) {
+    const title = decodeXmlEntities(match[2]);
+    if (title.length < 14 || !isRecruitmentFeedItem(title)) continue;
+
+    let url: URL;
+    try {
+      url = new URL(match[1].replace(/&amp;/g, '&'), safeBaseUrl);
+    } catch {
+      continue;
+    }
+
+    if (
+      url.protocol !== 'https:' ||
+      url.hostname.toLowerCase().replace(/^www\./, '') !== baseHost ||
+      url.pathname === '/'
+    ) {
+      continue;
+    }
+
+    const safeLink = validatePublicFeedUrl(url.toString());
+    if (!safeLink || seenLinks.has(safeLink)) continue;
+    seenLinks.add(safeLink);
+    const cdataTitle = title.replace(/\]\]>/g, ']]]]><![CDATA[>');
+    const xmlLink = safeLink.replace(/&/g, '&amp;');
+    items.push(
+      `<item><title><![CDATA[${cdataTitle}]]></title><link>${xmlLink}</link>` +
+        `<description></description><pubDate>${now.toUTCString()}</pubDate></item>`
+    );
+  }
+
+  if (items.length === 0) {
+    return { jobs: [], admitCards: [], results: [], answerKeys: [] };
+  }
+
+  return parseRssOrAtomPortalItems(
+    `<rss><channel>${items.join('')}</channel></rss>`,
+    authority,
+    defaultCategory,
+    now,
+    { ...options, followSourceLinksForEnrichment: true }
+  );
 }
 
 /**

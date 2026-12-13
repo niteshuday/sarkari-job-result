@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
   extractDirectLinksFromHtml,
+  parseAggregatorListingPage,
   parseRssOrAtomPortalItems,
   isRecruitmentFeedItem,
   parseJsonJobsFeed,
@@ -179,6 +180,67 @@ test('RSS enrichment recognizes online deadlines with ordinal month dates', () =
   );
 
   assert.equal(links.lastDateToApply, '2026-12-18');
+});
+
+test('deadline extraction supports aggregator phrasing and official link labels', () => {
+  const applyAndNotice = extractDirectLinksFromHtml(
+    `<h5>Apply Online Link</h5>
+      <h5><a href="https://uppbpb.gov.in/apply/constable">Click Here</a></h5>
+      <h5>Download Official Notification</h5>
+      <h5><a href="https://uppbpb.gov.in/notices/constable.pdf">Click Here</a></h5>`,
+    'https://sarkariresult.com.cm/up-police-constable/'
+  );
+  assert.equal(applyAndNotice.applyOnlineLink, 'https://uppbpb.gov.in/apply/constable');
+  assert.equal(
+    applyAndNotice.officialNotificationPdf,
+    'https://uppbpb.gov.in/notices/constable.pdf'
+  );
+
+  const tableLinks = extractDirectLinksFromHtml(
+    `<table>
+      <tr><td>Notification</td><td><a href="https://bpsc.bihar.gov.in/notice/aedo.pdf">Click Here</a></td></tr>
+      <tr><td>Apply Link</td><td><a href="https://bpsconline.bihar.gov.in/aedo/login">Click Here</a></td></tr>
+    </table>`,
+    'https://fastjob.in/bpsc-aedo/'
+  );
+  assert.equal(tableLinks.applyOnlineLink, 'https://bpsconline.bihar.gov.in/aedo/login');
+  assert.equal(
+    tableLinks.officialNotificationPdf,
+    'https://bpsc.bihar.gov.in/notice/aedo.pdf'
+  );
+
+  assert.equal(
+    extractDirectLinksFromHtml(
+      '<p>Last Date to Fill Application Form: 21 December 2026</p>',
+      'https://fastjob.in/example/'
+    ).lastDateToApply,
+    '2026-12-21'
+  );
+  assert.equal(
+    extractDirectLinksFromHtml(
+      '<p>Online Apply Last Date: 10 January 2027</p>',
+      'https://sarkariresult.com.cm/example/'
+    ).lastDateToApply,
+    '2027-01-10'
+  );
+});
+
+test('aggregator homepage discovery only accepts same-site recruitment article links', () => {
+  const parsed = parseAggregatorListingPage(
+    `<a href="/up-police-constable/">UP Police Constable Online Form 2027 (200 Posts)</a>
+     <a href="/ssc-cgl-result/">SSC CGL Result 2026</a>
+     <a href="https://example.com/fake-job/">Government Job Recruitment 2027</a>`,
+    'https://sarkariresult.com.cm/',
+    'SarkariResult.com.cm',
+    'State Government Jobs',
+    new Date('2026-12-13T00:00:00Z'),
+    { maxItems: 10 }
+  );
+
+  assert.equal(parsed.jobs.length, 1);
+  assert.equal(parsed.jobs[0].applyOnlineLink, 'https://sarkariresult.com.cm/up-police-constable/');
+  assert.equal(parsed.results.length, 1);
+  assert.equal(parsed.results[0].downloadUrl, 'https://sarkariresult.com.cm/ssc-cgl-result/');
 });
 
 test('parseRssOrAtomFeed filters non-recruitment noise and extracts vacancy count', () => {

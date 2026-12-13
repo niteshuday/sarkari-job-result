@@ -12,6 +12,9 @@ import {
 } from '../../shared/portalLogic';
 import {
   extractDirectLinksFromHtml,
+  extractRecruitmentSummaryFromHtml,
+  extractVacancyCount,
+  parseAggregatorListingPage,
   parseJsonAdmitCardsFeed,
   parseJsonAnswerKeysFeed,
   parseJsonJobsFeed,
@@ -115,6 +118,18 @@ const LIVE_PUBLIC_RSS_SOURCES: Array<{
     filterRecruitmentOnly: false,
   },
   {
+    url: 'https://www.sarkariresult.com/feed/',
+    authority: 'SarkariResult.com Live Feed',
+    category: 'State Government Jobs',
+    filterRecruitmentOnly: true,
+  },
+  {
+    url: 'https://fastjob.in/feed/',
+    authority: 'FastJob Live Feed',
+    category: 'State Government Jobs',
+    filterRecruitmentOnly: true,
+  },
+  {
     url: 'https://www.freejobalert.com/feed/',
     authority: 'FreeJobAlert Govt Jobs',
     category: 'State Government Jobs',
@@ -140,19 +155,61 @@ const LIVE_PUBLIC_RSS_SOURCES: Array<{
   },
 ];
 
-const AGGREGATOR_POST_HOST_RE = /(sarkariresult\.|freejobalert\.com)/i;
+const LIVE_AGGREGATOR_LISTING_PAGES = [
+  {
+    url: 'https://sarkariresult.com.cm/',
+    authority: 'SarkariResult.com.cm',
+    category: 'State Government Jobs',
+  },
+  {
+    url: 'https://www.sarkariresult.com/',
+    authority: 'SarkariResult.com',
+    category: 'State Government Jobs',
+  },
+  {
+    url: 'https://fastjob.in/',
+    authority: 'FastJob',
+    category: 'State Government Jobs',
+  },
+];
 
+const AGGREGATOR_POST_HOSTS = [
+  'sarkariresult.com.cm',
+  'sarkariresult.com',
+  'freejobalert.com',
+  'fastjob.in',
+];
+
+function normalizedHostname(rawUrl: string): string {
+  return new URL(rawUrl).hostname.toLowerCase().replace(/^www\./, '');
+}
+
+function isAggregatorPostUrl(rawUrl: string): boolean {
+  try {
+    const host = normalizedHostname(rawUrl);
+    return AGGREGATOR_POST_HOSTS.some(
+      (domain) => host === domain || host.endsWith(`.${domain}`)
+    );
+  } catch {
+    return false;
+  }
+}
 function hasValidApplicationDeadline(value: string): boolean {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
   const date = new Date(`${value}T00:00:00.000Z`);
   return !Number.isNaN(date.getTime()) && date.toISOString().slice(0, 10) === value;
 }
 
+interface AggregatorPostDetails extends ReturnType<typeof extractDirectLinksFromHtml> {
+  summary: string;
+  totalVacancies: number;
+}
+
 async function fetchDirectLinksFromAggregatorPost(
   postUrl: string
-): Promise<ReturnType<typeof extractDirectLinksFromHtml> | null> {
+): Promise<AggregatorPostDetails | null> {
   const safeUrl = validatePublicFeedUrl(postUrl);
-  if (!safeUrl || !AGGREGATOR_POST_HOST_RE.test(safeUrl)) return null;
+  if (!safeUrl || !isAggregatorPostUrl(safeUrl)) return null;
 
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), 8000);
@@ -169,7 +226,12 @@ async function fetchDirectLinksFromAggregatorPost(
     if (!res.ok) return null;
     const html = await res.text();
     if (!html || html.length < 200) return null;
-    return extractDirectLinksFromHtml(html, safeUrl);
+    const summary = extractRecruitmentSummaryFromHtml(html);
+    return {
+      ...extractDirectLinksFromHtml(html, safeUrl),
+      summary,
+      totalVacancies: extractVacancyCount(summary),
+    };
   } catch (err) {
     console.warn(
       `[FeedAdapters] Aggregator post request failed for ${new URL(safeUrl).hostname}:`,
@@ -192,7 +254,7 @@ async function enrichAggregatorDirectLinks(
 
   for (const job of jobs) {
     const aggregatorPostUrl = [job.applyOnlineLink, job.officialNotificationPdf].find(
-      (url) => AGGREGATOR_POST_HOST_RE.test(url)
+      (url) => isAggregatorPostUrl(url)
     );
     if (aggregatorPostUrl) {
       tasks.push(async () => {
@@ -203,6 +265,12 @@ async function enrichAggregatorDirectLinks(
           job.officialNotificationPdf,
           extracted.officialNotificationPdf
         );
+        if (extracted.totalVacancies > 0) {
+          job.totalVacancies = extracted.totalVacancies;
+        }
+        if (extracted.summary) {
+          job.shortDescription = extracted.summary;
+        }
         if (extracted.lastDateToApply && !isJobExpired(extracted.lastDateToApply, now)) {
           job.lastDateToApply = extracted.lastDateToApply;
         }
@@ -211,7 +279,7 @@ async function enrichAggregatorDirectLinks(
   }
 
   for (const ac of admitCards) {
-    if (AGGREGATOR_POST_HOST_RE.test(ac.downloadUrl)) {
+    if (isAggregatorPostUrl(ac.downloadUrl)) {
       tasks.push(async () => {
         const extracted = await fetchDirectLinksFromAggregatorPost(ac.downloadUrl);
         if (!extracted) return;
@@ -222,7 +290,7 @@ async function enrichAggregatorDirectLinks(
   }
 
   for (const resItem of results) {
-    if (AGGREGATOR_POST_HOST_RE.test(resItem.downloadUrl)) {
+    if (isAggregatorPostUrl(resItem.downloadUrl)) {
       tasks.push(async () => {
         const extracted = await fetchDirectLinksFromAggregatorPost(resItem.downloadUrl);
         if (!extracted) return;
@@ -232,7 +300,7 @@ async function enrichAggregatorDirectLinks(
   }
 
   for (const ak of answerKeys) {
-    if (AGGREGATOR_POST_HOST_RE.test(ak.downloadUrl)) {
+    if (isAggregatorPostUrl(ak.downloadUrl)) {
       tasks.push(async () => {
         const extracted = await fetchDirectLinksFromAggregatorPost(ak.downloadUrl);
         if (!extracted) return;
@@ -382,6 +450,7 @@ export async function fetchGovernmentFeedsBatch(
     ...src,
     isCustom: false,
   }));
+  const aggregatorFeedHostsWithItems = new Set<string>();
 
   if (customOverride && customOverride !== DEFAULT_REPO_JSON_URL) {
     candidateUrls.unshift({
@@ -411,6 +480,7 @@ export async function fetchGovernmentFeedsBatch(
         });
         if (!res.ok) return;
         sourcesReachable += 1;
+        const sourceHost = normalizedHostname(safeUrl);
 
         const contentType = res.headers.get('content-type') || '';
         const text = await res.text();
@@ -458,6 +528,18 @@ export async function fetchGovernmentFeedsBatch(
           liveAdmitCards.push(...extracted.admitCards);
           liveResults.push(...extracted.results);
           liveAnswerKeys.push(...extracted.answerKeys);
+          if (
+            openJobs.length +
+              extracted.admitCards.length +
+              extracted.results.length +
+              extracted.answerKeys.length >
+            0 &&
+            LIVE_AGGREGATOR_LISTING_PAGES.some(
+              (page) => normalizedHostname(page.url) === sourceHost
+            )
+          ) {
+            aggregatorFeedHostsWithItems.add(sourceHost);
+          }
           if (target.isCustom && openJobs.length > 0) {
             externalFeedUsed = safeUrl;
           }
@@ -465,6 +547,54 @@ export async function fetchGovernmentFeedsBatch(
       } catch (err) {
         console.warn(
           `[FeedAdapters] Feed request failed for ${new URL(safeUrl).hostname}:`,
+          err instanceof Error ? err.message : err
+        );
+      } finally {
+        clearTimeout(timer);
+      }
+    })
+  );
+
+  await Promise.all(
+    LIVE_AGGREGATOR_LISTING_PAGES.filter(
+      (page) => !aggregatorFeedHostsWithItems.has(normalizedHostname(page.url))
+    ).map(async (page) => {
+      const safeUrl = validatePublicFeedUrl(page.url);
+      if (!safeUrl) return;
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 15000);
+      try {
+        const res = await fetch(safeUrl, {
+          method: 'GET',
+          headers: {
+            Accept: 'text/html,application/xhtml+xml,*/*',
+            'User-Agent':
+              'Mozilla/5.0 (compatible; BharatSarkariJobsBot/1.0; +https://niteshuday.github.io/sarkari-job-result/)',
+          },
+          signal: controller.signal,
+        });
+        if (!res.ok) return;
+        sourcesReachable += 1;
+        const html = await res.text();
+        const extracted = parseAggregatorListingPage(
+          html,
+          safeUrl,
+          page.authority,
+          page.category,
+          now,
+          {
+            maxAgeDays: 1,
+            maxItems: 10,
+            filterRecruitmentOnly: true,
+          }
+        );
+        liveJobs.push(...extracted.jobs);
+        liveAdmitCards.push(...extracted.admitCards);
+        liveResults.push(...extracted.results);
+        liveAnswerKeys.push(...extracted.answerKeys);
+      } catch (err) {
+        console.warn(
+          `[FeedAdapters] Listing page request failed for ${new URL(safeUrl).hostname}:`,
           err instanceof Error ? err.message : err
         );
       } finally {
