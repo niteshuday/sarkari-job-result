@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T06:57:51.612Z",
+  "generatedAt": "2026-12-13T07:02:45.916Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
@@ -52,7 +52,7 @@
       "lastDateToApply": "2026-12-27",
       "examDate": "As per Official Notice",
       "salaryDetails": "As per Government Pay Matrix",
-      "totalVacancies": 100,
+      "totalVacancies": 2,
       "jobLocation": "All India",
       "state": "All India",
       "officialNotificationPdf": "https://tmc.gov.in/postmaster/ViewFile.aspx?FileId=ze0Am9IIv6zuR53a8JOqsQ==",
@@ -491,6 +491,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-ab3a5a3e",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 4,
+      "jobsAdded": 0,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Verified 4 feeds: all 3 open jobs, admit cards, results & answer keys are up to date.",
+      "executedAt": "2026-12-13T07:02:35.345Z"
+    },
+    {
       "id": "sync-c49336c2",
       "runType": "scheduled_cron",
       "sourcesChecked": 4,
@@ -547,8 +560,8 @@
   "cronStatus": {
     "enabled": true,
     "intervalHours": 6,
-    "lastRunAt": "2026-12-13T06:57:41.208Z",
-    "nextRunAt": "2026-12-13T12:57:51.612Z",
+    "lastRunAt": "2026-12-13T07:02:35.345Z",
+    "nextRunAt": "2026-12-13T13:02:45.916Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
