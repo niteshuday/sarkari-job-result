@@ -1,6 +1,13 @@
 name: Sarkari Jobs JSON Sync
 
 on:
+  push:
+    branches:
+      - master
+    paths:
+      - '.github/workflows/daily-sync.yml'
+      - 'server/services/feedAdapters.ts'
+      - 'server/services/feedParser.ts'
   schedule:
     # Refresh the public feed every six hours.
     - cron: '0 */6 * * *'
