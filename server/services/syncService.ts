@@ -100,6 +100,9 @@ export async function runDailySyncService(
         existingJob.officialNotificationPdf,
         candidate.officialNotificationPdf
       );
+      if (candidate.totalVacancies > 0) {
+        existingJob.totalVacancies = candidate.totalVacancies;
+      }
     } else if (
       !knownTitleKeys.has(titleKey) &&
       !db.expiredJobs.some(
