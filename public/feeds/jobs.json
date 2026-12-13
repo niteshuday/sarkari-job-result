@@ -1,15 +1,47 @@
 {
-  "generatedAt": "2026-12-13T06:54:06.561Z",
+  "generatedAt": "2026-12-13T06:57:51.612Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 2,
+    "jobs": 3,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 5
   },
   "expiredJobsCount": 0,
   "jobs": [
+    {
+      "id": "rss-chengalpattu-dhs-recruitment-2026-apply-offline-",
+      "slug": "chengalpattu-dhs-recruitment-2026-apply-offline-for-113-deo-lab-technician-and-more-posts-freejo",
+      "title": "Chengalpattu DHS Recruitment 2026 – Apply Offline for 113 DEO, Lab Technician and More Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/8E6D9CB4",
+      "applicationStartDate": "2026-12-13",
+      "lastDateToApply": "2026-12-19",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 113,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s39778d5d219c5080b9a6a17bef029331c/uploads/2026/12/17971390065355.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Diploma Holders"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "District Health Society, Chengalpattu (Chengalpattu DHS) has released the notification for 113 vacancies across various posts. The recruitment drive includes DEO, Lab Technician, Pharmacist, Staff Nurse, and other positions. Eligible candidates can submit their offline applications from 10 December 2026 to 19 December 2026. Further details are available at chengalpattu.nic.in.",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-13T06:00:59.000Z"
+    },
     {
       "id": "rss-tmc-hbch-varanasi-recruitment-2026-apply-online-",
       "slug": "tmc-hbch-varanasi-recruitment-2026-apply-online-for-2-senior-resident-fellowship-and-more-posts-",
@@ -52,7 +84,7 @@
       "lastDateToApply": "2026-12-28",
       "examDate": "As per Official Notice",
       "salaryDetails": "As per Government Pay Matrix",
-      "totalVacancies": 100,
+      "totalVacancies": 8,
       "jobLocation": "All India",
       "state": "All India",
       "officialNotificationPdf": "https://cdn.s3waas.gov.in/s3eb163727917cbba1eea208541a643e74/uploads/2026/12/17970725381683.pdf",
@@ -459,6 +491,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-c49336c2",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 4,
+      "jobsAdded": 1,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 4 feeds: added 1 open jobs (3 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
+      "executedAt": "2026-12-13T06:57:41.208Z"
+    },
+    {
       "id": "sync-ed7b9c4e",
       "runType": "scheduled_cron",
       "sourcesChecked": 4,
@@ -502,8 +547,8 @@
   "cronStatus": {
     "enabled": true,
     "intervalHours": 6,
-    "lastRunAt": "2026-12-13T06:53:56.224Z",
-    "nextRunAt": "2026-12-13T12:54:06.561Z",
+    "lastRunAt": "2026-12-13T06:57:41.208Z",
+    "nextRunAt": "2026-12-13T12:57:51.612Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
