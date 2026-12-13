@@ -4,7 +4,7 @@ import path from 'path';
 import { generateSitemapXml, isJobExpired } from '../../shared/portalLogic';
 import { cleanupExpiredJobsInDb, readDatabase, writeDatabase } from '../store';
 import { fetchGovernmentFeedsBatch, OFFICIAL_FEED_SOURCES } from './feedAdapters';
-import { pickMoreSpecificUrl } from './feedParser';
+import { extractVacancyCount, pickMoreSpecificUrl } from './feedParser';
 import type { SyncLogEntry } from '../../shared/types';
 
 function normalizeJobTitleKey(title: string): string {
@@ -75,6 +75,12 @@ export async function runDailySyncService(
   const expiredCleaned = cleanupExpiredJobsInDb(now);
   const db = readDatabase();
   const feedUrlToUse = customFeedUrl !== undefined ? customFeedUrl : db.customFeedUrl;
+
+  for (const job of db.jobs) {
+    if (job.totalVacancies === 100 && /Live RSS/i.test(job.sourcePortal)) {
+      job.totalVacancies = extractVacancyCount(`${job.title} ${job.shortDescription}`);
+    }
+  }
 
   const batch = await fetchGovernmentFeedsBatch(now, feedUrlToUse);
   const knownTitleKeys = new Set(

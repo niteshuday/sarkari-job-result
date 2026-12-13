@@ -99,7 +99,7 @@ export function isRecruitmentFeedItem(title: string, description = ''): boolean 
   return RECRUITMENT_KEYWORDS_RE.test(combined);
 }
 
-function extractVacancyCount(text: string): number {
+export function extractVacancyCount(text: string): number {
   const match = text.match(/\b(\d{1,3}(?:,\d{3})+|\d{1,6})\s+(?:posts?|vacancies|openings?|seats?)\b/i);
   if (!match?.[1]) return 0;
   const num = Number.parseInt(match[1].replace(/,/g, ''), 10);
