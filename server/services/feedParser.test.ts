@@ -82,6 +82,20 @@ test('parseJsonJobsFeed skips jobs without a verified application deadline', () 
   assert.equal(jobs.length, 0);
 });
 
+test('parseJsonJobsFeed does not invent an unknown vacancy count', () => {
+  const [job] = parseJsonJobsFeed({
+    jobs: [
+      {
+        title: 'Recruitment notice with unspecified vacancies',
+        lastDateToApply: '2027-01-25',
+        applyOnlineLink: 'https://ssc.gov.in/notice/apply',
+      },
+    ],
+  });
+
+  assert.equal(job.totalVacancies, 0);
+});
+
 test('job links from external aggregators are discarded', () => {
   const parsed = parseJsonJobsFeed({
     jobs: [
@@ -201,6 +215,32 @@ test('parseRssOrAtomFeed filters non-recruitment noise and extracts vacancy coun
   assert.equal(parsed[0].totalVacancies, 4500);
   assert.equal(parsed[0].category, 'Railway Jobs');
   assert.equal(parsed[0].title, 'RRB NTPC 2026 Notification Out for 4,500 Posts');
+});
+
+test('RSS vacancy counts support single-digit values and keep unknown counts unspecified', () => {
+  const feed = `<rss><channel>
+    <item>
+      <title>Recruitment 2026 for Anganwadi workers</title>
+      <link>https://upsc.gov.in/recruitment/notice-2026</link>
+      <description>Recruitment for 8 vacancies. Last date to apply: 30/12/2026.</description>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Recruitment notice for medical staff</title>
+      <link>https://upsc.gov.in/recruitment/notice-medical</link>
+      <description>Last date to apply: 30/12/2026.</description>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 GMT</pubDate>
+    </item>
+  </channel></rss>`;
+  const parsed = parseRssOrAtomFeed(
+    feed,
+    'UPSC',
+    'UPSC Jobs',
+    new Date('2026-12-11T00:00:00Z')
+  );
+
+  assert.equal(parsed[0].totalVacancies, 8);
+  assert.equal(parsed[1].totalVacancies, 0);
 });
 
 test('RSS answer-key notices are retained and expose their direct official download link', () => {

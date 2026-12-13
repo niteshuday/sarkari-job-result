@@ -94,7 +94,11 @@ export function JobDetailModal({
   const applyOnlineUrl = validateOfficialApplicationUrl(job.applyOnlineLink);
   const notificationUrl = validateOfficialRecruitmentUrl(job.officialNotificationPdf);
   const shareUrl = `${window.location.origin}/jobs/${job.slug}`;
-  const shareText = `${job.title} (${job.totalVacancies.toLocaleString('en-IN')} Vacancies) — Last Date: ${job.lastDateToApply}`;
+  const vacancySummary =
+    job.totalVacancies > 0
+      ? `${job.totalVacancies.toLocaleString('en-IN')} Vacancies`
+      : 'Vacancies not specified';
+  const shareText = `${job.title} (${vacancySummary}) — Last Date: ${job.lastDateToApply}`;
 
   const encodedUrl = encodeURIComponent(shareUrl);
   const encodedText = encodeURIComponent(`${shareText} `);
@@ -174,7 +178,9 @@ export function JobDetailModal({
               Total Vacancies
             </span>
             <p className="mt-1 font-mono-tabular text-lg font-bold text-slate-900 dark:text-white">
-              {job.totalVacancies.toLocaleString('en-IN')} Posts
+              {job.totalVacancies > 0
+                ? `${job.totalVacancies.toLocaleString('en-IN')} Posts`
+                : 'Not specified'}
             </p>
           </div>
           <div className="rounded-xl border border-slate-200 dark:border-slate-800 p-3.5">

@@ -26,7 +26,10 @@ export function LiveTicker({
     ...jobs.slice(0, 4).map((job) => ({
       key: `job-${job.id}`,
       prefix: 'Job',
-      label: `${job.title} (${job.totalVacancies.toLocaleString('en-IN')} Posts)`,
+      label:
+        job.totalVacancies > 0
+          ? `${job.title} (${job.totalVacancies.toLocaleString('en-IN')} Posts)`
+          : job.title,
       onClick: () => onSelectJob(job),
     })),
     ...admitCards.slice(0, 2).map((ac) => ({

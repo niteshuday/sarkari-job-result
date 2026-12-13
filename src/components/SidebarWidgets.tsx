@@ -136,8 +136,10 @@ export function SidebarWidgets({
                   {job.title}
                 </p>
                 <p className="mt-1 text-[11px] text-slate-500 dark:text-slate-400 font-mono-tabular">
-                  {job.totalVacancies.toLocaleString('en-IN')} Vacancies · Last Date{' '}
-                  {job.lastDateToApply}
+                  {job.totalVacancies > 0
+                    ? `${job.totalVacancies.toLocaleString('en-IN')} Vacancies`
+                    : 'Vacancies not specified'}{' '}
+                  · Last Date {job.lastDateToApply}
                 </p>
               </button>
             </li>

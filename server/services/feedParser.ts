@@ -100,10 +100,10 @@ export function isRecruitmentFeedItem(title: string, description = ''): boolean 
 }
 
 function extractVacancyCount(text: string): number {
-  const match = text.match(/\b(\d{1,3}(?:,\d{3})+|\d{2,6})\s+(?:posts?|vacancies|openings?|seats?)\b/i);
-  if (!match?.[1]) return 100;
+  const match = text.match(/\b(\d{1,3}(?:,\d{3})+|\d{1,6})\s+(?:posts?|vacancies|openings?|seats?)\b/i);
+  if (!match?.[1]) return 0;
   const num = Number.parseInt(match[1].replace(/,/g, ''), 10);
-  return Number.isFinite(num) && num >= 1 && num <= 500_000 ? num : 100;
+  return Number.isFinite(num) && num >= 1 && num <= 500_000 ? num : 0;
 }
 
 function inferCategoryAndQualifications(
@@ -679,6 +679,11 @@ export function parseJsonJobsFeed(
         ? raw.advtNumber.trim()
         : `JSON/${now.getUTCFullYear()}`;
     const slug = raw.slug?.trim() || slugifyJobTitle(title, advtNumber);
+    const rawVacancyCount = Number(raw.totalVacancies);
+    const totalVacancies =
+      Number.isFinite(rawVacancyCount) && rawVacancyCount > 0
+        ? Math.floor(rawVacancyCount)
+        : 0;
 
     parsed.push({
       id: raw.id?.trim() || `json-${slug.slice(0, 40)}`,
@@ -693,7 +698,7 @@ export function parseJsonJobsFeed(
       lastDateToApply,
       examDate: raw.examDate?.trim() || 'To Be Notified',
       salaryDetails: raw.salaryDetails?.trim() || 'As per Government Pay Matrix',
-      totalVacancies: Math.max(1, Number(raw.totalVacancies) || 1),
+      totalVacancies,
       jobLocation: raw.jobLocation?.trim() || 'All India',
       state: raw.state?.trim() || 'All India',
       officialNotificationPdf: isOfficialPortalUrl(raw.officialNotificationPdf || '')

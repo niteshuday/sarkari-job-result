@@ -93,7 +93,9 @@ export function JobCard({
             Total Vacancies
           </span>
           <span className="mt-0.5 block font-mono-tabular text-sm font-semibold text-slate-900 dark:text-white">
-            {job.totalVacancies.toLocaleString('en-IN')}
+            {job.totalVacancies > 0
+              ? job.totalVacancies.toLocaleString('en-IN')
+              : 'Not specified'}
           </span>
         </div>
 
