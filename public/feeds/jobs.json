@@ -1,15 +1,112 @@
 {
-  "generatedAt": "2026-12-13T07:25:47.280Z",
+  "generatedAt": "2026-12-14T03:40:13.435Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 8,
+    "jobs": 11,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 5
   },
   "expiredJobsCount": 0,
   "jobs": [
+    {
+      "id": "rss-mandi-samiti-sakti-assistant-grade-03-recruitmen",
+      "slug": "mandi-samiti-sakti-assistant-grade-03-recruitment-2026-apply-offline-freejobalert",
+      "title": "Mandi Samiti Sakti Assistant Grade-03 Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/F1A5D0CB",
+      "applicationStartDate": "2026-12-13",
+      "lastDateToApply": "2027-01-15",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 5,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "#",
+      "applyOnlineLink": "https://www.agriportal.cg.nic.in/samb",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Diploma Holders",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Krishi Upaj Mandi Samiti Sakti, District Sakti (Chhattisgarh) has invited applications for 5 posts of Assistant Grade-03 under Advt No. Mandi/Estt./2026-27. Applications are to be sent offline and must reach the organisation by 15 January 2027. The official notification does not specify the application fee. Advt No. Mandi/Estt./2026-27 gives the full conditions for the post, including anything not covered in the tables on this page. Read it befor",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-13T07:50:34.000Z"
+    },
+    {
+      "id": "rss-drsc-karimnagar-district-road-safety-coordinator",
+      "slug": "drsc-karimnagar-district-road-safety-coordinator-recruitment-2026-apply-offline-freejobalert",
+      "title": "DRSC Karimnagar District Road Safety Coordinator Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/189880E8",
+      "applicationStartDate": "2026-12-13",
+      "lastDateToApply": "2026-12-20",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s372b32a1f754ba1c09b3695e0cb6cde7f/uploads/2026/12/17970886178083.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The District Road Safety Coordinator post in Karimnagar district is a one-year contract engagement for B.E./B.Tech holders in Civil or Mechanical Engineering. Applications go to the Office of the District Transport Officer, Timmapur, Karimnagar, in person or by Registered Post or Speed Post. The last date printed for submission is 20 December 2026. Submit the filled application with enclosures at the District Transport Officer's office in Timmapu",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-13T08:30:39.000Z"
+    },
+    {
+      "id": "rss-biada-recruitment-2026-apply-online-for-14-gener",
+      "slug": "biada-recruitment-2026-apply-online-for-14-general-manager-deputy-general-manager-posts-freejoba",
+      "title": "BIADA Recruitment 2026 – Apply Online for 14 General Manager, Deputy General Manager Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/BD7EA892",
+      "applicationStartDate": "2026-12-13",
+      "lastDateToApply": "2027-01-13",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 14,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://biada1.bihar.gov.in/pdf/5710.pdf",
+      "applyOnlineLink": "https://biada1.bihar.gov.in/Recruitment.aspx",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Bihar Industrial Area Development Authority (BIADA), Patna, has invited applications for 14 posts in 10 roles. The posts include General Manager (GM) - HR & Admin, General Manager (GM) - Industrial Development, General Manager (GM) - Technical, General Manager (GM) - Finance & Accounts and 6 more. The online application is open from 14 December 2026 to 13 January 2027. The official notification gives the full conditions for each post, including a",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-13T14:50:36.000Z"
+    },
     {
       "id": "rss-rbi-officers-grade-a-notification-2026-apply-onl",
       "slug": "rbi-officers-grade-a-notification-2026-apply-online-fastjob",
@@ -669,6 +766,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-7abb2c28",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 3,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 3 open jobs (11 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
+      "executedAt": "2026-12-14T03:40:06.290Z"
+    },
+    {
       "id": "sync-d71fd934",
       "runType": "scheduled_cron",
       "sourcesChecked": 5,
@@ -751,8 +861,8 @@
   "cronStatus": {
     "enabled": true,
     "intervalHours": 6,
-    "lastRunAt": "2026-12-13T07:25:27.305Z",
-    "nextRunAt": "2026-12-13T13:25:47.280Z",
+    "lastRunAt": "2026-12-14T03:40:06.290Z",
+    "nextRunAt": "2026-12-14T09:40:13.435Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
