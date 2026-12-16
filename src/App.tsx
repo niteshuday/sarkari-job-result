@@ -6,6 +6,7 @@ import {
   isJobExpired,
   validateOfficialRecruitmentUrl,
 } from '../shared/portalLogic';
+import { INDIAN_STATES_AND_UTS } from '../shared/indiaRegions';
 import type { JobFilterInput, JobPosting, PortalPayload } from '../shared/types';
 import { AdminPanel } from './components/AdminPanel';
 import { BookmarksDrawer } from './components/BookmarksDrawer';
@@ -76,9 +77,9 @@ function buildPayloadFromJsonSnapshot(raw: Record<string, unknown>): PortalPaylo
   const expiredDiff = Math.max(0, rawJobs.length - activeJobs.length);
   const existingCron = (raw.cronStatus as PortalPayload['cronStatus'] | undefined) ?? {
     enabled: true,
-    intervalHours: 6,
+    intervalHours: 1,
     lastRunAt: typeof raw.generatedAt === 'string' ? raw.generatedAt : now.toISOString(),
-    nextRunAt: new Date(now.getTime() + 6 * 60 * 60 * 1000).toISOString(),
+    nextRunAt: new Date(now.getTime() + 60 * 60 * 1000).toISOString(),
     feedSources: [
       {
         id: 'feed-github-repo',
@@ -352,7 +353,13 @@ export default function App() {
 
   const states = useMemo(() => {
     if (!portal) return [];
-    return Array.from(new Set(portal.jobs.map((j) => j.state))).sort();
+    const feedStates = portal.jobs
+      .map((job) => job.state.trim())
+      .filter((state) => state && !/^all india$/i.test(state));
+    const otherStates = Array.from(
+      new Set([...INDIAN_STATES_AND_UTS, ...feedStates])
+    ).sort((a, b) => a.localeCompare(b));
+    return ['India', ...otherStates];
   }, [portal]);
 
   const filteredJobs = useMemo(() => {

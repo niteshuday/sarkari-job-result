@@ -10,8 +10,8 @@ on:
       - 'server/services/feedParser.ts'
       - 'server/services/syncService.ts'
   schedule:
-    # Refresh the public feed every six hours.
-    - cron: '0 */6 * * *'
+    # Rotate through three states or union territories each hour.
+    - cron: '0 * * * *'
   workflow_dispatch:
 
 permissions:

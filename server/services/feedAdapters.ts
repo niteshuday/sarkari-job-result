@@ -11,6 +11,10 @@ import {
   isOfficialRecruitmentUrl,
 } from '../../shared/portalLogic';
 import {
+  INDIAN_STATES_AND_UTS,
+  type IndianRegion,
+} from '../../shared/indiaRegions';
+import {
   extractDirectLinksFromHtml,
   extractRecruitmentSummaryFromHtml,
   extractVacancyCount,
@@ -324,7 +328,10 @@ interface GeminiLiveUpdates {
   used: boolean;
 }
 
-async function fetchGeminiLivePortalUpdates(now: Date): Promise<GeminiLiveUpdates> {
+async function fetchGeminiLivePortalUpdates(
+  now: Date,
+  searchRegions?: readonly IndianRegion[] | null
+): Promise<GeminiLiveUpdates> {
   const empty: GeminiLiveUpdates = {
     jobs: [],
     admitCards: [],
@@ -338,18 +345,30 @@ async function fetchGeminiLivePortalUpdates(now: Date): Promise<GeminiLiveUpdate
   }
 
   const today = now.toISOString().slice(0, 10);
+  const selectedRegions = searchRegions?.length ? searchRegions : null;
+  const regionsInScope = selectedRegions ?? INDIAN_STATES_AND_UTS;
   const prompt = [
-    `Today's date is ${today}. Use Google Search to find verified, currently relevant Indian Government recruitment updates across SSC, UPSC, Railway, Banking, Defence, Police, Teaching, State PSC, India Post, PSU and ISRO.`,
-    `Return up to 12 currently OPEN jobs (lastDateToApply on or after ${today}), 4 recent admit cards, 4 declared results, and 4 answer keys. Prefer the newest notices. Do not invent dates, vacancy counts, or URLs; omit facts that cannot be verified.`,
+    `Today's date is ${today}. Use Google Search to check official recruitment portals for ${
+      selectedRegions ? selectedRegions.join(', ') : 'every Indian state and union territory'
+    }: ${regionsInScope.join(', ')}.`,
+    'Search State Public Service Commissions, state recruitment boards, education boards, police, teacher recruitment, and other state government department portals, as well as relevant central government authorities.',
+    `Return up to 36 currently OPEN jobs (lastDateToApply on or after ${today}), 8 recent admit cards, 8 declared results, and 18 recent answer keys or response sheets. ${
+      selectedRegions
+        ? `Focus on ${selectedRegions.join(', ')}, including All India notices when relevant.`
+        : 'Include results across as many states and union territories as verified sources allow.'
+    } Do not invent entries to fill a quota.`,
     '',
     'CRITICAL URL RULES:',
-    '- Every job applyOnlineLink must be the official application/login URL or the exact recruitment notice page, not an aggregator homepage.',
+    '- Use only verified official government/recruiting-authority sources (for example, official .gov.in or .nic.in domains); never use news or job-aggregator pages as source URLs.',
+    '- Every job applyOnlineLink must be the official application/login URL or exact recruitment notice page.',
     '- officialNotificationPdf must be the official PDF URL when available, otherwise the exact official notice page.',
-    '- Every admit-card, result, and answer-key downloadUrl must be the direct official download, notice, or portal URL.',
+    '- Every admit-card, result, and answer-key downloadUrl must be the official notice, download, or candidate portal URL.',
+    '- Include provisional/final answer keys and response sheets only when an official notice confirms they are released.',
+    '- For each job, set state to the matching state/union territory name from the list above, or "All India" for national recruitment; set jobLocation to the advertised location.',
     '',
     'Return ONLY a valid JSON object (no markdown fences, no explanation) with this exact structure:',
     '{',
-    '  "jobs": [{ "title", "departmentName", "advtNumber", "applicationStartDate": "YYYY-MM-DD", "lastDateToApply": "YYYY-MM-DD", "totalVacancies": 0, "officialNotificationPdf": "https://...", "applyOnlineLink": "https://...", "category", "shortDescription" }],',
+    '  "jobs": [{ "title", "departmentName", "advtNumber", "applicationStartDate": "YYYY-MM-DD", "lastDateToApply": "YYYY-MM-DD", "totalVacancies": 0, "jobLocation", "state", "officialNotificationPdf": "https://...", "applyOnlineLink": "https://...", "category", "shortDescription" }],',
     'Use totalVacancies: 0 when an official source does not specify the count.',
     '  "admitCards": [{ "examName", "organization", "releaseDate": "YYYY-MM-DD", "downloadUrl": "https://...", "officialSiteUrl": "https://..." }],',
     '  "results": [{ "examName", "organization", "resultDate": "YYYY-MM-DD", "downloadUrl": "https://..." }],',
@@ -363,7 +382,7 @@ async function fetchGeminiLivePortalUpdates(now: Date): Promise<GeminiLiveUpdate
       model: 'gemini-3.5-flash-lite',
       contents: prompt,
       config: {
-        maxOutputTokens: 8192,
+        maxOutputTokens: 16384,
         tools: [{ googleSearch: {} }],
       },
     });
@@ -388,7 +407,13 @@ async function fetchGeminiLivePortalUpdates(now: Date): Promise<GeminiLiveUpdate
 
     const parsed = JSON.parse(jsonText) as JsonFeedPayload | Partial<JobPosting>[];
     const jobs = parseJsonJobsFeed(parsed, 'Gemini Search Govt Feed', now).filter(
-      (job) => !isJobExpired(job.lastDateToApply, now)
+      (job) =>
+        !isJobExpired(job.lastDateToApply, now) &&
+        (!selectedRegions ||
+          selectedRegions.some(
+            (region) => job.state.toLowerCase() === region.toLowerCase()
+          ) ||
+          job.state.toLowerCase() === 'all india')
     );
     const admitCards =
       !Array.isArray(parsed) && Array.isArray(parsed.admitCards)
@@ -428,7 +453,8 @@ async function fetchGeminiLivePortalUpdates(now: Date): Promise<GeminiLiveUpdate
  */
 export async function fetchGovernmentFeedsBatch(
   now: Date = new Date(),
-  customFeedUrl?: string | null
+  customFeedUrl?: string | null,
+  searchRegions?: readonly IndianRegion[] | null
 ): Promise<ParsedFeedBatch> {
   let sourcesReachable = 0;
   const liveJobs: JobPosting[] = [];
@@ -660,7 +686,7 @@ export async function fetchGovernmentFeedsBatch(
     ...liveAnswerKeys.filter((item) => isOfficialRecruitmentUrl(item.downloadUrl))
   );
 
-  const geminiUpdates = await fetchGeminiLivePortalUpdates(now);
+  const geminiUpdates = await fetchGeminiLivePortalUpdates(now, searchRegions);
   if (geminiUpdates.used) {
     liveJobs.push(...geminiUpdates.jobs);
     liveAdmitCards.push(...geminiUpdates.admitCards);

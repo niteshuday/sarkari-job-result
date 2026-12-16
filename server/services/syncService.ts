@@ -5,6 +5,7 @@ import { generateSitemapXml, isJobExpired } from '../../shared/portalLogic';
 import { cleanupExpiredJobsInDb, readDatabase, writeDatabase } from '../store';
 import { fetchGovernmentFeedsBatch, OFFICIAL_FEED_SOURCES } from './feedAdapters';
 import { extractVacancyCount, pickMoreSpecificUrl } from './feedParser';
+import type { IndianRegion } from '../../shared/indiaRegions';
 import type { SyncLogEntry } from '../../shared/types';
 
 function normalizeJobTitleKey(title: string): string {
@@ -42,9 +43,9 @@ export function exportPublicJsonFeedSnapshot(): void {
       customFeedUrl: db.customFeedUrl,
       cronStatus: {
         enabled: true,
-        intervalHours: 6,
+        intervalHours: 1,
         lastRunAt: db.syncLogs[0]?.executedAt ?? now.toISOString(),
-        nextRunAt: new Date(now.getTime() + 6 * 60 * 60 * 1000).toISOString(),
+        nextRunAt: new Date(now.getTime() + 60 * 60 * 1000).toISOString(),
         feedSources: OFFICIAL_FEED_SOURCES,
       },
     };
@@ -69,7 +70,8 @@ export function exportPublicJsonFeedSnapshot(): void {
 
 export async function runDailySyncService(
   runType: 'scheduled_cron' | 'manual_admin' = 'manual_admin',
-  customFeedUrl?: string | null
+  customFeedUrl?: string | null,
+  searchRegions?: readonly IndianRegion[] | null
 ): Promise<SyncLogEntry> {
   const now = new Date();
   const expiredCleaned = cleanupExpiredJobsInDb(now);
@@ -82,7 +84,7 @@ export async function runDailySyncService(
     }
   }
 
-  const batch = await fetchGovernmentFeedsBatch(now, feedUrlToUse);
+  const batch = await fetchGovernmentFeedsBatch(now, feedUrlToUse, searchRegions);
   const knownTitleKeys = new Set(
     [...db.jobs, ...db.expiredJobs].map((j) => normalizeJobTitleKey(j.title))
   );

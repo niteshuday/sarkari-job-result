@@ -121,7 +121,9 @@ export function filterJobs(jobs: JobPosting[], filters: JobFilterInput): JobPost
     if (state && state !== 'all') {
       const jobState = job.state.toLowerCase();
       const jobLoc = job.jobLocation.toLowerCase();
-      if (jobState !== state && !jobLoc.includes(state)) {
+      const matchesIndia =
+        state === 'india' && (jobState.includes('india') || jobLoc.includes('india'));
+      if (!matchesIndia && jobState !== state && !jobLoc.includes(state)) {
         return false;
       }
     }

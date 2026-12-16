@@ -1,7 +1,10 @@
 import { runDailySyncService } from '../services/syncService';
+import { getHourlySearchRegions } from '../../shared/indiaRegions';
 
 async function main() {
-  const result = await runDailySyncService('scheduled_cron');
+  const searchRegions = getHourlySearchRegions();
+  console.log(`[FeedSnapshot] Searching ${searchRegions.join(', ')}.`);
+  const result = await runDailySyncService('scheduled_cron', undefined, searchRegions);
   console.log('[FeedSnapshot]', result.summary);
 }
 

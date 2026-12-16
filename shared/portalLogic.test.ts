@@ -125,6 +125,19 @@ test('filterJobs filters by query, preset category, and sorts by vacancies', () 
   assert.equal(sortedByVacancies[0].id, 'j2');
 });
 
+test('filterJobs includes nationwide postings when India is selected', () => {
+  const indiaJobs = filterJobs(sampleJobs, {
+    query: '',
+    department: 'All',
+    state: 'India',
+    qualification: 'All',
+    quickFilter: 'All',
+    sortBy: 'latest',
+  });
+
+  assert.deepEqual(indiaJobs.map((job) => job.id), ['j1', 'j2']);
+});
+
 test('validateSafeHttpUrl rejects dangerous schemes', () => {
   assert.equal(validateSafeHttpUrl('javascript:alert(1)'), '#');
   assert.equal(validateSafeHttpUrl('data:text/html,<script>'), '#');
