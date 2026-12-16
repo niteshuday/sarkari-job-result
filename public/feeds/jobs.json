@@ -1,15 +1,239 @@
 {
-  "generatedAt": "2026-12-16T02:09:57.276Z",
+  "generatedAt": "2026-12-16T13:20:13.991Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 28,
+    "jobs": 35,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 5
   },
   "expiredJobsCount": 0,
   "jobs": [
+    {
+      "id": "rss-begusarai-collectorate-creche-worker-recruitment",
+      "slug": "begusarai-collectorate-creche-worker-recruitment-2026-apply-online-freejobalert",
+      "title": "Begusarai Collectorate Creche Worker Recruitment 2026 – Apply Online",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/58A88BDB",
+      "applicationStartDate": "2026-12-16",
+      "lastDateToApply": "2027-01-05",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s3f4be00279ee2e0a53eafdaa94a151e2c/uploads/2026/12/17974216309699.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Quick answer: Collectorate, Begusarai (Palna Ghar) (Begusarai Collectorate) has announced 1 vacancy for Creche Worker. Apply online by 5 January 2027. Qualification: Any Graduate, maximum age 40 years. Job location: Bihar. The notification PDF, application link, fee, salary and selection process are given below. Collectorate, Begusarai (Palna Ghar) (Begusarai Collectorate), Bihar, has invited applications for the post of Creche Worker under Advt ",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-16T12:50:57.000Z"
+    },
+    {
+      "id": "rss-tahsil-office-pen-revenue-servant-recruitment-20",
+      "slug": "tahsil-office-pen-revenue-servant-recruitment-2026-apply-offline-for-10-posts-freejobalert",
+      "title": "Tahsil Office Pen Revenue Servant Recruitment 2026 – Apply Offline for 10 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/A81DE235",
+      "applicationStartDate": "2026-12-16",
+      "lastDateToApply": "2026-12-31",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 10,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s344c4c17332cace2124a1a836d9fc4b6f/uploads/2026/12/17974215702519.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Tahsil Office Pen in District Raigad, Maharashtra, is filling 10 posts of Revenue Servant (Kotwal) (Mahsul Sevak (Kotwal)) in Pen taluka through the Revenue Servant (Kotwal) Selection Committee headed by the Tahsildar, Pen. Applications in the prescribed format, with the required documents, must reach Tahsil Office Pen in person between 16 December 2026 and 31 December 2026 , during office hours, excluding public holidays. Eligible candidates who",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-16T12:51:21.000Z"
+    },
+    {
+      "id": "rss-kea-recruitment-2026-apply-online-for-38-sericul",
+      "slug": "kea-recruitment-2026-apply-online-for-38-sericulture-inspector-marketing-overseer-posts-freejoba",
+      "title": "KEA Recruitment 2026 – Apply Online for 38 Sericulture Inspector, Marketing Overseer Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/C8D7A0C1",
+      "applicationStartDate": "2026-12-16",
+      "lastDateToApply": "2026-12-21",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 38,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://www.cetonline.karnataka.gov.in/keawebentry456/seragkk2026/Notification_KKenglish.pdf",
+      "applyOnlineLink": "https://cetonline.karnataka.gov.in/kea/",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Karnataka Examinations Authority, Bengaluru (KEA) has invited applications for 38 posts in 2 roles under Advt No. ED/KEA/31/NE.VI/2026(KK). The posts include Sericulture Inspector, Marketing Overseer. Applications are accepted online until 21 December 2026. Advt No. ED/KEA/31/NE.VI/2026(KK) gives the full conditions for each post, including anything not covered in the tables on this page. Read it before applying. The download link is in the Impor",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-16T12:52:34.000Z"
+    },
+    {
+      "id": "rss-kea-industrial-expansion-officer-recruitment-202",
+      "slug": "kea-industrial-expansion-officer-recruitment-2026-apply-online-for-35-posts-freejobalert",
+      "title": "KEA Industrial Expansion Officer Recruitment 2026 – Apply Online for 35 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/ED92A3A7",
+      "applicationStartDate": "2026-12-16",
+      "lastDateToApply": "2026-12-21",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 35,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cetonline.karnataka.gov.in/keawebentry456/indrpc2026/RPCINDDATEEXT16122026kannada.pdf",
+      "applyOnlineLink": "https://cetonline.karnataka.gov.in/kea/",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Update: The Karnataka Examinations Authority has extended the last date for online applications and fee payment for the Industrial Expansion Officer posts to 21 December 2026 (notice dated 16 December 2026). All other terms of the 17 November 2026 notification are unchanged. Karnataka Examinations Authority, Bengaluru (KEA) has invited applications for 35 posts of Industrial Expansion Officer under Advt No. ಇಡಿ/ಕೆಇಎ/30/ನೇ.ವಿ/2026 (RPC). The onlin",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-16T12:53:53.000Z"
+    },
+    {
+      "id": "rss-taluka-selection-committee-paranda-mahsul-sevak-",
+      "slug": "taluka-selection-committee-paranda-mahsul-sevak-recruitment-2026-apply-offline-freejobalert",
+      "title": "Taluka Selection Committee, Paranda Mahsul Sevak Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/579CDA51",
+      "applicationStartDate": "2026-12-16",
+      "lastDateToApply": "2026-12-31",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 3,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s3642e92efb79421734881b53e1e1b18b6/uploads/2026/12/17974205879148.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The Taluka Selection Committee, Paranda (Taluka Nivad Samiti, Paranda), Taluka Paranda, District Dharashiv, is filling 3 posts of Mahsul Sevak (Kotwal) (Revenue Servant; महसूल सेवक (कोतवाल)), reserved one each for SC, OBC and SEBC. Applications in the prescribed form, with enclosures, must be submitted in person at Tahsil Office, Paranda from 16 December 2026 to 31 December 2026 during office hours. Only residents of Paranda taluka can apply. The",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-16T13:00:27.000Z"
+    },
+    {
+      "id": "rss-apsrtc-medical-officer-recruitment-2026-apply-of",
+      "slug": "apsrtc-medical-officer-recruitment-2026-apply-offline-for-7-posts-freejobalert",
+      "title": "APSRTC Medical Officer Recruitment 2026 – Apply Offline for 7 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/4E737D66",
+      "applicationStartDate": "2026-12-16",
+      "lastDateToApply": "2026-12-29",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 7,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://apsrtc.ap.gov.in/Tenders/Medical_Officers_Contract_basis.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Quick answer: Andhra Pradesh Public Transport Department (Andhra Pradesh State Road Transport Corporation) (APSRTC) has announced 7 vacancies for Medical Officer (General). Send the application form offline so that it reaches by 29 December 2026. Qualification: MBBS, maximum age 34 years. Job location: Andhra Pradesh. The notification PDF, application form, fee, salary and selection process are given below. Seven posts of Medical Officer (General",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-16T13:02:04.000Z"
+    },
+    {
+      "id": "rss-taluka-selection-committee-tuljapur-revenue-serv",
+      "slug": "taluka-selection-committee-tuljapur-revenue-servant-recruitment-2026-apply-offline-freejobalert",
+      "title": "Taluka Selection Committee, Tuljapur Revenue Servant Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/3E7BEFB8",
+      "applicationStartDate": "2026-12-16",
+      "lastDateToApply": "2026-12-31",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 5,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s3642e92efb79421734881b53e1e1b18b6/uploads/2026/12/17974207701209.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Taluka Selection Committee, Tuljapur, Maharashtra, has invited applications for 5 posts of Revenue Servant (Kotwal) under Advt No. 2026/आस्थापना/महसुल सेवक भरती /कावि- सिआर-01. Applications are to be sent offline and must reach the organisation by 31 December 2026. Advt No. 2026/आस्थापना/महसुल सेवक भरती /कावि- सिआर-01 gives the full conditions for the post, including anything not covered in the tables on this page. Read it before applying. The do",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-16T13:10:25.000Z"
+    },
     {
       "id": "rss-gmc-akola-faculty-recruitment-2026-walkin-for-23",
       "slug": "gmc-akola-faculty-recruitment-2026-walkin-for-23-professor-associate-assistant-professor-posts-f",
@@ -1320,6 +1544,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-9a4edd15",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 7,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 7 open jobs (35 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
+      "executedAt": "2026-12-16T13:20:09.435Z"
+    },
+    {
       "id": "sync-e7f632e3",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -1440,9 +1677,9 @@
   "customFeedUrl": "https://raw.githubusercontent.com/niteshuday/sarkari-job-result/master/public/feeds/jobs.json",
   "cronStatus": {
     "enabled": true,
-    "intervalHours": 6,
-    "lastRunAt": "2026-12-16T02:09:52.500Z",
-    "nextRunAt": "2026-12-16T08:09:57.276Z",
+    "intervalHours": 1,
+    "lastRunAt": "2026-12-16T13:20:09.435Z",
+    "nextRunAt": "2026-12-16T14:20:13.991Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
