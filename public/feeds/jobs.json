@@ -1,15 +1,239 @@
 {
-  "generatedAt": "2026-12-16T13:28:40.047Z",
+  "generatedAt": "2026-12-16T22:04:13.829Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 35,
+    "jobs": 42,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 5
   },
   "expiredJobsCount": 0,
   "jobs": [
+    {
+      "id": "rss-tahsil-office-mahagaon-revenue-servant-recruitme",
+      "slug": "tahsil-office-mahagaon-revenue-servant-recruitment-2026-apply-offline-freejobalert",
+      "title": "Tahsil Office Mahagaon Revenue Servant Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/4486EA36",
+      "applicationStartDate": "2026-12-16",
+      "lastDateToApply": "2026-12-31",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 5,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s39ad6aaed513b73148b7d49f70afcfb32/uploads/2026/12/17974309266704.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Government of Maharashtra, Tahsil Office, Mahagaon (Tahsil Office Mahagaon) has invited applications for 5 posts of Revenue Servant (Kotwal) under Advt No. म.स./ग्रा.म.अधि./आस्था/कावि/७५८/२०२६. Applications are to be sent offline and must reach the organisation by 31 December 2026. Advt No. म.स./ग्रा.म.अधि./आस्था/कावि/७५८/२०२६ gives the full conditions for the post, including anything not covered in the tables on this page. Read it before applyin",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-16T16:00:41.000Z"
+    },
+    {
+      "id": "rss-tahsil-office-ner-revenue-servant-recruitment-20",
+      "slug": "tahsil-office-ner-revenue-servant-recruitment-2026-apply-offline-freejobalert",
+      "title": "Tahsil Office Ner Revenue Servant Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/658999DB",
+      "applicationStartDate": "2026-12-16",
+      "lastDateToApply": "2026-12-31",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 6,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s39ad6aaed513b73148b7d49f70afcfb32/uploads/2026/12/17974309251896.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Quick answer: Tahsil Office, Ner (Tahsil Office Ner) has announced 6 vacancies for Revenue Servant (Kotwal). Send the application form offline so that it reaches by 31 December 2026. Qualification: 4th, maximum age 40 years. Job location: Maharashtra. The notification PDF, application form, fee, salary and selection process are given below. Tahsil Office, Ner (Tahsil Office Ner), Maharashtra, has invited applications for 6 posts of Revenue Servan",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-16T16:01:07.000Z"
+    },
+    {
+      "id": "rss-tahsil-office-kalamb-recruitment-2026-apply-offl",
+      "slug": "tahsil-office-kalamb-recruitment-2026-apply-offline-for-7-revenue-servant-posts-freejobalert",
+      "title": "Tahsil Office, Kalamb Recruitment 2026 – Apply Offline for 7 Revenue Servant Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/B31EA3A8",
+      "applicationStartDate": "2026-12-16",
+      "lastDateToApply": "2026-12-31",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 7,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s39ad6aaed513b73148b7d49f70afcfb32/uploads/2026/12/17974309306614.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Tahsil Office, Kalamb (Government of Maharashtra), District Yavatmal has invited applications for 7 posts in 7 roles under Advt No. M.S./Gra.M.Adhi.Astha/KaVi/ /2026. The posts include Revenue Servant (Kotwal) - Mategaon Saja, Revenue Servant (Kotwal) - Pimpalgaon Ru. Saja, Revenue Servant (Kotwal) - Kamathwada Saja, Revenue Servant (Kotwal) - Jodmoha Saja and 3 more. Applications are to be sent offline and must reach the organisation by 31 Decem",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-16T16:10:27.000Z"
+    },
+    {
+      "id": "rss-tahsil-office-wani-revenue-servant-recruitment-2",
+      "slug": "tahsil-office-wani-revenue-servant-recruitment-2026-apply-offline-for-9-posts-freejobalert",
+      "title": "Tahsil Office Wani Revenue Servant Recruitment 2026 – Apply Offline for 9 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/08C6C3DD",
+      "applicationStartDate": "2026-12-16",
+      "lastDateToApply": "2026-12-31",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 9,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s39ad6aaed513b73148b7d49f70afcfb32/uploads/2026/12/17974309208581.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Quick answer: Tahsil Office, Wani (Government of Maharashtra) (Tahsil Office Wani) has announced 9 vacancies for Revenue Servant (Kotwal). Send the application form offline so that it reaches by 31 December 2026. Qualification: 4th, 10th pass, maximum age 41 years. Job location: Maharashtra. The notification PDF, application form, fee, salary and selection process are given below. Tahsil Office, Wani (Government of Maharashtra) (Tahsil Office Wan",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-16T16:20:37.000Z"
+    },
+    {
+      "id": "rss-dlsa-udham-singh-nagar-receptionist-cum-data-ent",
+      "slug": "dlsa-udham-singh-nagar-receptionist-cum-data-entry-operator-recruitment-2026-apply-offline-freej",
+      "title": "DLSA Udham Singh Nagar Receptionist cum Data Entry Operator Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/92ECA0AA",
+      "applicationStartDate": "2026-12-16",
+      "lastDateToApply": "2026-12-17",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdnbbsr.s3waas.gov.in/s3ec038a1d694707eb0fefe65871369074/uploads/2026/12/2026121616.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "District Legal Services Authority, Udham Singh Nagar (DLSA Udham Singh Nagar), Rudrapur, Uttarakhand, has invited applications for the post of Receptionist-cum-Data Entry Operator under Advt No. 647/A-/जि0वि0से0प्रा0, 2026. Applications are to be sent offline and must reach the organisation by 17 December 2026. The official notification does not specify the application fee. Advt No. 647/A-/जि0वि0से0प्रा0, 2026 gives the full conditions for the po",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-16T16:30:48.000Z"
+    },
+    {
+      "id": "rss-hbch-punjab-technician-electrical-recruitment-20",
+      "slug": "hbch-punjab-technician-electrical-recruitment-2026-walkin-freejobalert",
+      "title": "HBCH Punjab Technician Electrical Recruitment 2026 – Walkin",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/25AD32CE",
+      "applicationStartDate": "2026-12-16",
+      "lastDateToApply": "2026-12-31",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://tmc.gov.in/postmaster/ViewFile.aspx?FileId=vSKBthMuZ4DJvSrPj7JUDA==",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The walk-in interview for one Technician Electrical post is on 28 December 2026, with reporting between 09.30 am and 11.00 am at H.R.D Dept, Homi Bhabha Cancer Hospital & Research Centre, New Chandigarh, Medicity, Mohali, Punjab- 140901. The post pays Rs. 24,260/- monthly remuneration. The posts are filled through M/s. Innovsource Services Pvt. Ltd. (Advt. No. OS/MUL/51/2026), a private outsourcing agency supplying manpower to the hospital on con",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-16T17:00:35.000Z"
+    },
+    {
+      "id": "rss-uttarakhand-lokayukta-recruitment-2026-apply-off",
+      "slug": "uttarakhand-lokayukta-recruitment-2026-apply-offline-for-5-chairperson-judicial-member-and-more-",
+      "title": "Uttarakhand Lokayukta Recruitment 2026 – Apply Offline for 5 Chairperson, Judicial Member and More Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/7B29F8E6",
+      "applicationStartDate": "2026-12-16",
+      "lastDateToApply": "2027-01-29",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 5,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://uk.gov.in/department92/announcement/announcementEng-16-12-2026-18-14-56.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The Uttarakhand Lokayukta Establishment (Uttarakhand Lokayukta Sanstha) is filling 5 posts – 1 Chairperson, 2 Judicial Members and 2 Members other than Judicial Member – under Section 3 of the Uttarakhand Lokayukta Act, 2014. Applications in the prescribed format must reach the Convener, Search Committee, Lokayukta Bhawan, Yamuna Colony, Dehradun, only by Registered Post or Speed Post, by 5:00 PM on 29 January 2027 . This is a re-advertisement; t",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-16T19:20:22.000Z"
+    },
     {
       "id": "rss-begusarai-collectorate-creche-worker-recruitment",
       "slug": "begusarai-collectorate-creche-worker-recruitment-2026-apply-online-freejobalert",
@@ -1544,6 +1768,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-ccde242b",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 7,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 7 open jobs (42 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
+      "executedAt": "2026-12-16T22:04:09.215Z"
+    },
+    {
       "id": "sync-1173fbc8",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -1691,8 +1928,8 @@
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-16T13:28:36.237Z",
-    "nextRunAt": "2026-12-16T14:28:40.047Z",
+    "lastRunAt": "2026-12-16T22:04:09.215Z",
+    "nextRunAt": "2026-12-16T23:04:13.829Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
