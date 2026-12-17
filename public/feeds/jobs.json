@@ -1,15 +1,303 @@
 {
-  "generatedAt": "2026-12-17T17:05:27.908Z",
+  "generatedAt": "2026-12-17T21:49:45.383Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 52,
+    "jobs": 61,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 5
   },
   "expiredJobsCount": 2,
   "jobs": [
+    {
+      "id": "rss-tahsildar-office-mulchera-kotwal-recruitment-202",
+      "slug": "tahsildar-office-mulchera-kotwal-recruitment-2026-apply-offline-freejobalert",
+      "title": "Tahsildar Office Mulchera Kotwal Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/8A289520",
+      "applicationStartDate": "2026-12-17",
+      "lastDateToApply": "2026-12-31",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 5,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s35e388103a391daabe3de1d76a6739ccd/uploads/2026/12/17975073992514.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Office of the Tahsildar, Mulchera (Tahsildar Office Mulchera), Maharashtra, has invited applications for 5 posts in 5 roles under Advt No. कार्या/सहा.म.अ./आस्था/कावि-/604/2026, 605/2026, 606/2026, 607/2026, 608/2026. The posts include Kotwal (Saja No. 10 - Lagamchek), Kotwal (Saja No. 06 - Sundarnagar), Kotwal (Saja No. 03 - Mulchera, Mouza Devda), Kotwal (Saja No. 02 - Koparalli Mal, Mouza Vijaynagar) and 1 more. Applications are to be sent offl",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-17T21:00:35.000Z"
+    },
+    {
+      "id": "rss-women-and-child-development-department-bemetara-",
+      "slug": "women-and-child-development-department-bemetara-recruitment-2026-apply-offline-for-2-case-worker",
+      "title": "Women and Child Development Department Bemetara Recruitment 2026 – Apply Offline for 2 Case Worker, Counselor Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/B008FB07",
+      "applicationStartDate": "2026-12-17",
+      "lastDateToApply": "2027-01-07",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 2,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s36a10bbd480e4c5573d8f3af73ae0454b/uploads/2026/12/17975076221833.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Office of the District Programme Officer, Women and Child Development Department, District Bemetara (Chhattisgarh) (Women and Child Development Department Bemetara) has invited applications for 2 posts in 2 roles. The posts include Counselor, Case Worker. Applications are to be sent offline and must reach the organisation by 7 January 2027. The official notification does not specify the application fee. The official notification gives the full co",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-17T21:01:04.000Z"
+    },
+    {
+      "id": "rss-women-and-child-development-department-bemetara-",
+      "slug": "women-and-child-development-department-bemetara-outreach-worker-recruitment-2026-apply-offline-f",
+      "title": "Women and Child Development Department, Bemetara Outreach Worker Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/0F1A7632",
+      "applicationStartDate": "2026-12-17",
+      "lastDateToApply": "2027-01-07",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s36a10bbd480e4c5573d8f3af73ae0454b/uploads/2026/12/17975079319414.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Office of the District Programme Officer, Women and Child Development Department, District Bemetara (Chhattisgarh) (Women and Child Development Department, Bemetara) has invited applications for the post of Outreach Worker. Applications are to be sent offline and must reach the organisation by 7 January 2027. The official notification does not specify the application fee. The official notification gives the full conditions for the post, including",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-17T21:02:05.000Z"
+    },
+    {
+      "id": "rss-cwc-recruitment-2026-apply-offline-for-3-chairpe",
+      "slug": "cwc-recruitment-2026-apply-offline-for-3-chairperson-member-posts-freejobalert",
+      "title": "CWC Recruitment 2026 – Apply Offline for 3 Chairperson, Member Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/0C7DFBB7",
+      "applicationStartDate": "2026-12-17",
+      "lastDateToApply": "2027-01-19",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 3,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://dsdcpimms.tn.gov.in/upload/2026/12/17/1797509910-SWXZP.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Quick answer: Selection Committee (Constituted under Rule 2A of Tamil Nadu Juvenile Justice Rules, 2017 (as amended in 2024)) (CWC) has announced 3 vacancies for Chairperson / Member. Send the application form offline so that it reaches by 19 January 2027. Qualification: Any Post Graduate, maximum age 65 years. The notification PDF, application form, fee, salary and selection process are given below. Three honorary posts are open in the Child Wel",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-17T21:02:30.000Z"
+    },
+    {
+      "id": "rss-district-health-society-salem-recruitment-2026-a",
+      "slug": "district-health-society-salem-recruitment-2026-apply-offline-for-11-siddha-doctor-yoga-and-natur",
+      "title": "District Health Society Salem Recruitment 2026 – Apply Offline for 11 Siddha Doctor, Yoga and Naturopathy Doctor and More Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/E17C8130",
+      "applicationStartDate": "2026-12-17",
+      "lastDateToApply": "2026-12-26",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 11,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s3c81e728d9d4c2f636f067f89cc14862c/uploads/2026/12/17975090581025.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Diploma Holders"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The District Health Society, Salem (Public Health and Preventive Medicine Department) is filling 11 posts in six designations on consolidated pay and a temporary contract basis: Siddha Doctor (1), Yoga and Naturopathy Doctor (3), Senior Treatment Supervisor (1), Nursing Therapist / Therapeutic Assistant (AYUSH) (2), Health Visitor (2) and Multipurpose Hospital Worker (2). Applications can be handed in or sent by Speed Post to the Executive Secret",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-17T21:11:04.000Z"
+    },
+    {
+      "id": "rss-tahsildar-office-gadchiroli-revenue-servant-recr",
+      "slug": "tahsildar-office-gadchiroli-revenue-servant-recruitment-2026-apply-offline-freejobalert",
+      "title": "Tahsildar Office, Gadchiroli Revenue Servant Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/D49D0B13",
+      "applicationStartDate": "2026-12-17",
+      "lastDateToApply": "2026-12-31",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 4,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s35e388103a391daabe3de1d76a6739ccd/uploads/2026/12/17975101597963.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Quick answer: Office of the Tahsildar, Gadchiroli, Government of Maharashtra (Tahsildar Office, Gadchiroli) has announced 4 vacancies for Revenue Servant (Kotwal). Send the application form offline so that it reaches by 31 December 2026. Qualification: 4th, maximum age 40 years. Job location: Maharashtra. The notification PDF, application form, fee, salary and selection process are given below. Office of the Tahsildar, Gadchiroli, Government of M",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-17T21:11:13.000Z"
+    },
+    {
+      "id": "rss-tahsil-office-babhulgaon-revenue-servant-recruit",
+      "slug": "tahsil-office-babhulgaon-revenue-servant-recruitment-2026-apply-offline-freejobalert",
+      "title": "Tahsil Office Babhulgaon Revenue Servant Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/16F9E785",
+      "applicationStartDate": "2026-12-17",
+      "lastDateToApply": "2026-12-31",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 4,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s39ad6aaed513b73148b7d49f70afcfb32/uploads/2026/12/17975112692475.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Quick answer: Tahsil Office, Babhulgaon (Government of Maharashtra) (Tahsil Office Babhulgaon) has announced 4 vacancies for Revenue Servant (Kotwal). Send the application form offline so that it reaches by 31 December 2026. Qualification: 4th, maximum age 40 years. Job location: Maharashtra. The notification PDF, application form, fee, salary and selection process are given below. Tahsil Office, Babhulgaon (Government of Maharashtra) (Tahsil Off",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-17T21:11:47.000Z"
+    },
+    {
+      "id": "rss-amc-recruitment-2026-walkin-for-5-deo-laboratory",
+      "slug": "amc-recruitment-2026-walkin-for-5-deo-laboratory-technician-and-more-posts-freejobalert",
+      "title": "AMC Recruitment 2026 – Walkin for 5 DEO, Laboratory Technician and More Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/1BBB1365",
+      "applicationStartDate": "2026-12-17",
+      "lastDateToApply": "2026-12-28",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 5,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://amch-dibrugarh.assam.gov.in/sites/default/files/public_utility/Image_042.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The Office of the Principal, Assam Medical College, Dibrugarh (Government of Assam) will hold a walk-in interview on 29 December 2026 , with reporting between 10.30 AM and 11:00 AM at the Dr. John Berry White Auditorium, Office of the Principal, Assam Medical College & Hospital, Dibrugarh (PIN 786 002). There are 5 posts: one Research Scientist-II (Scientist-C), one Research Scientist-I (Scientist-B), two Laboratory Technicians and one Data Entry",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-17T21:12:06.000Z"
+    },
+    {
+      "id": "rss-pt-mmmh-junior-resident-doctors-recruitment-2026",
+      "slug": "pt-mmmh-junior-resident-doctors-recruitment-2026-walk-in-for-2-posts-freejobalert",
+      "title": "Pt. MMMH Junior Resident Doctors Recruitment 2026 – Walk-in for 2 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/67187FD6",
+      "applicationStartDate": "2026-12-17",
+      "lastDateToApply": "2027-01-07",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 2,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wptmh_26.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Quick answer: Pt. Madan Mohan Malaviya Hospital, Govt. of NCT of Delhi (Pt. MMMH) has announced 2 vacancies for Junior Resident Doctors. Selection is by walk-in interview on 22 December 2026. Qualification: MBBS, maximum age 30 years. Job location: Delhi. The notification PDF, application form, fee, salary and selection process are given below. Pt. Madan Mohan Malaviya Hospital, Govt. of NCT of Delhi (Pt. MMMH), New Delhi, has invited application",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-17T21:12:43.000Z"
+    },
     {
       "id": "rss-adrde-junior-research-fellow-recruitment-2026-ap",
       "slug": "adrde-junior-research-fellow-recruitment-2026-apply-online-freejobalert",
@@ -2081,6 +2369,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-928457e8",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 9,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 9 open jobs (61 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
+      "executedAt": "2026-12-17T21:49:38.847Z"
+    },
+    {
       "id": "sync-30e56df3",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -2280,8 +2581,8 @@
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-17T17:05:22.482Z",
-    "nextRunAt": "2026-12-17T18:05:27.908Z",
+    "lastRunAt": "2026-12-17T21:49:38.847Z",
+    "nextRunAt": "2026-12-17T22:49:45.383Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
