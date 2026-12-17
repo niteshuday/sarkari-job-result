@@ -1,15 +1,144 @@
 {
-  "generatedAt": "2026-12-17T10:47:26.225Z",
+  "generatedAt": "2026-12-17T17:05:27.908Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 48,
+    "jobs": 52,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 5
   },
   "expiredJobsCount": 2,
   "jobs": [
+    {
+      "id": "rss-adrde-junior-research-fellow-recruitment-2026-ap",
+      "slug": "adrde-junior-research-fellow-recruitment-2026-apply-online-freejobalert",
+      "title": "ADRDE Junior Research Fellow Recruitment 2026 – Apply Online",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/24E62216",
+      "applicationStartDate": "2026-12-17",
+      "lastDateToApply": "2027-01-07",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtADRDE16122026.pdf",
+      "applyOnlineLink": "#",
+      "category": "Defence Jobs",
+      "qualifications": [
+        "Defence Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Quick answer: Aerial Delivery Research & Development Establishment (ADRDE) has announced 1 vacancy for Junior Research Fellow. Apply online by 13 January 2027. Qualification: B.Tech/B.E, M.E/M.Tech, maximum age 28 years. Job location: Uttar Pradesh. The notification PDF, application link, fee, salary and selection process are given below. The Aerial Delivery Research & Development Establishment (ADRDE), Agra, a Defence Research and Development Or",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-17T12:00:39.000Z"
+    },
+    {
+      "id": "rss-ncb-senior-public-prosecutor-recruitment-2026-ap",
+      "slug": "ncb-senior-public-prosecutor-recruitment-2026-apply-offline-for-10-posts-freejobalert",
+      "title": "NCB Senior Public Prosecutor Recruitment 2026 – Apply Offline for 10 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/AFCBB391",
+      "applicationStartDate": "2026-12-17",
+      "lastDateToApply": "2027-02-06",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 10,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://vacancy.dopt.gov.in/Uploads/NCBbP6L5.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Quick answer: Narcotics Control Bureau, Ministry of Home Affairs (NCB) has announced 10 vacancies for Senior Public Prosecutor. Send the application form offline so that it reaches by 6 February 2027. Qualification: Any Graduate, maximum age 56 years. Job location: Delhi. The notification PDF, application form, fee, salary and selection process are given below. Narcotics Control Bureau, Ministry of Home Affairs (NCB), New Delhi, Delhi, has invite",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-17T12:01:11.000Z"
+    },
+    {
+      "id": "rss-indian-navy-10-2-b-tech-cadet-entry-recruitment-",
+      "slug": "indian-navy-10-2-b-tech-cadet-entry-recruitment-2026-27-apply-online-for-60-posts-freejobalert",
+      "title": "Indian Navy 10+2 B.Tech Cadet Entry Recruitment 2026-27 - Apply Online for 60 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/4D0E36D1",
+      "applicationStartDate": "2026-12-17",
+      "lastDateToApply": "2027-01-11",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 60,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://www.joinindiannavy.gov.in/files/10+2_B.Tech_Jul_27_Notification.pdf",
+      "applyOnlineLink": "#",
+      "category": "Defence Jobs",
+      "qualifications": [
+        "Defence Jobs",
+        "12th Pass Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Quick answer: Indian Navy has announced 60 vacancies for 10+2 B.Tech Cadet Entry. Apply online by 11 January 2027. Qualification: 12th pass, B.Tech/B.E. Job location: New Delhi, Delhi. The notification PDF, application link, fee, salary and selection process are given below. Check the eligibility and the steps to apply before you apply. The Indian Navy has released the Indian Navy 10+2 B.Tech Cadet Entry Recruitment 2026-27 notification for 60 va",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-17T12:03:24.000Z"
+    },
+    {
+      "id": "rss-debel-junior-research-fellow-recruitment-2026-ap",
+      "slug": "debel-junior-research-fellow-recruitment-2026-apply-online-freejobalert",
+      "title": "DEBEL Junior Research Fellow Recruitment 2026 – Apply Online",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/8125B0BE",
+      "applicationStartDate": "2026-12-17",
+      "lastDateToApply": "2027-01-07",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtDEBEL17122026.pdf",
+      "applyOnlineLink": "#",
+      "category": "Defence Jobs",
+      "qualifications": [
+        "Defence Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Quick answer: Defence Bioengineering and Electromedical Laboratory (DEBEL), Defence Research & Development Organization (DRDO), Ministry of Defence has announced 1 vacancy for Junior Research Fellow. Apply online by 7 January 2027. Qualification: B.Tech/B.E, M.E/M.Tech, M.Sc, maximum age 28 years. Job location: Karnataka. The notification PDF, application link, fee, salary and selection process are given below. Defence Bioengineering and Electrom",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-17T12:10:36.000Z"
+    },
     {
       "id": "rss-dme-ap-registrar-recruitment-2026-apply-offline-",
       "slug": "dme-ap-registrar-recruitment-2026-apply-offline-freejobalert",
@@ -1952,6 +2081,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-30e56df3",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 4,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 4 open jobs (52 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
+      "executedAt": "2026-12-17T17:05:22.482Z"
+    },
+    {
       "id": "sync-5adc779f",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -2138,8 +2280,8 @@
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-17T10:47:21.418Z",
-    "nextRunAt": "2026-12-17T11:47:26.225Z",
+    "lastRunAt": "2026-12-17T17:05:22.482Z",
+    "nextRunAt": "2026-12-17T18:05:27.908Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
