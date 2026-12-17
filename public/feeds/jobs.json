@@ -1,15 +1,111 @@
 {
-  "generatedAt": "2026-12-16T22:04:13.829Z",
+  "generatedAt": "2026-12-17T03:02:04.978Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 42,
+    "jobs": 43,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 5
   },
-  "expiredJobsCount": 0,
+  "expiredJobsCount": 2,
   "jobs": [
+    {
+      "id": "rss-taluka-selection-committee-lohara-revenue-sevak-",
+      "slug": "taluka-selection-committee-lohara-revenue-sevak-recruitment-2026-apply-offline-freejobalert",
+      "title": "Taluka Selection Committee, Lohara Revenue Sevak Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/7D3AB7AF",
+      "applicationStartDate": "2026-12-16",
+      "lastDateToApply": "2026-12-31",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 4,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s3642e92efb79421734881b53e1e1b18b6/uploads/2026/12/17974203371677.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Quick answer: Taluka Selection Committee, Lohara, District Dharashiv has announced 4 vacancies for Revenue Sevak (Kotwal). Send the application form offline so that it reaches by 31 December 2026. Qualification: 4th, maximum age 41 years. Job location: Maharashtra. The notification PDF, application form, fee, salary and selection process are given below. Taluka Selection Committee, Lohara, District Dharashiv, Maharashtra, has invited applications",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-16T23:30:30.000Z"
+    },
+    {
+      "id": "rss-taluka-selection-committee-umarga-mahsul-sevak-r",
+      "slug": "taluka-selection-committee-umarga-mahsul-sevak-recruitment-2026-apply-offline-freejobalert",
+      "title": "Taluka Selection Committee, Umarga Mahsul Sevak Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/C9D02A95",
+      "applicationStartDate": "2026-12-16",
+      "lastDateToApply": "2026-12-31",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 4,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s3642e92efb79421734881b53e1e1b18b6/uploads/2026/12/17974149369217.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Taluka Selection Committee, Umarga, Maharashtra, has invited applications for 4 posts of Mahsul Sevak (Kotwal) under Advt No. 2026/Aastha/M.Se.Bharti/CR-02. Applications are to be sent offline and must reach the organisation by 31 December 2026. Advt No. 2026/Aastha/M.Se.Bharti/CR-02 gives the full conditions for the post, including anything not covered in the tables on this page. Read it before applying. The download link is in the Important Lin",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-16T23:30:44.000Z"
+    },
+    {
+      "id": "rss-taluka-selection-committee-washi-revenue-sevak-r",
+      "slug": "taluka-selection-committee-washi-revenue-sevak-recruitment-2026-apply-offline-freejobalert",
+      "title": "Taluka Selection Committee, Washi Revenue Sevak Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/C62B1B20",
+      "applicationStartDate": "2026-12-16",
+      "lastDateToApply": "2026-12-31",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 2,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s3642e92efb79421734881b53e1e1b18b6/uploads/2026/12/17974204215439.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Quick answer: Taluka Selection Committee, Washi has announced 2 vacancies for Revenue Sevak (Kotwal). Send the application form offline so that it reaches by 31 December 2026. Qualification: 4th, maximum age 41 years. Job location: Maharashtra. The notification PDF, application form, fee, salary and selection process are given below. Taluka Selection Committee, Washi, Maharashtra, has invited applications for 2 posts of Revenue Sevak (Kotwal) und",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-16T23:50:38.000Z"
+    },
     {
       "id": "rss-tahsil-office-mahagaon-revenue-servant-recruitme",
       "slug": "tahsil-office-mahagaon-revenue-servant-recruitment-2026-apply-offline-freejobalert",
@@ -1146,78 +1242,6 @@
       "createdAt": "2026-12-08T18:43:00.000Z"
     },
     {
-      "id": "rss-delhi-state-health-mission-recruitment-2026-appl",
-      "slug": "delhi-state-health-mission-recruitment-2026-apply-online-fastjob",
-      "title": "Delhi State Health Mission Recruitment 2026 Apply Online",
-      "departmentName": "FastJob Live Feed",
-      "advtNumber": "FEED/2026/A7DB1AC2",
-      "applicationStartDate": "2026-12-09",
-      "lastDateToApply": "2026-12-16",
-      "examDate": "As per Official Notice",
-      "salaryDetails": "As per Government Pay Matrix",
-      "totalVacancies": 2026,
-      "jobLocation": "All India",
-      "state": "All India",
-      "officialNotificationPdf": "https://dshm.delhi.gov.in/PDF/052026_PMABHIM.pdf",
-      "applyOnlineLink": "https://dshm.delhi.gov.in/mis/(S(texyzl0kwumx2v51molyjcm2))/VaccinationSite/RegistrationForm.aspx",
-      "category": "State Government Jobs",
-      "qualifications": [
-        "State Government Jobs",
-        "10th Pass Jobs",
-        "12th Pass Jobs",
-        "Diploma Holders",
-        "Engineers",
-        "Graduates"
-      ],
-      "ageLimit": {
-        "minAge": 18,
-        "maxAge": 30,
-        "relaxationScSt": "5 Years",
-        "relaxationObc": "3 Years",
-        "relaxationPwd": "10 Years (As per Government Rules)"
-      },
-      "shortDescription": "Delhi State Health Mission Recruitment 2026: The Delhi State Health Mission has released the application form for the Medical Officer/Pharmacist/Multipurpose Health Worker (MPHW) posts. The official website for the Delhi State Health Mission Recruitment 2026 Apply Online is https://dshm.delhi.gov.in/ . This blog post provides comprehensive information on the Delhi State Health Mission Recruitment 2026 Notification, including educational qualifica",
-      "sourcePortal": "FastJob Live Feed Live RSS",
-      "isTrending": false,
-      "createdAt": "2026-12-09T18:31:04.000Z"
-    },
-    {
-      "id": "rss-2026-40-000-fastjob",
-      "slug": "2026-40-000-fastjob",
-      "title": "यूपी में कौन-कौन सी वैकेंसी निकली है 2026 (40,000+ वैकेंसी)",
-      "departmentName": "FastJob Live Feed",
-      "advtNumber": "FEED/2026/26E43123",
-      "applicationStartDate": "2026-12-10",
-      "lastDateToApply": "2026-12-16",
-      "examDate": "As per Official Notice",
-      "salaryDetails": "As per Government Pay Matrix",
-      "totalVacancies": 17735,
-      "jobLocation": "All India",
-      "state": "All India",
-      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s349182f81e6a13cf5eaa496d51fea6406/uploads/2026/12/17966416284278.pdf",
-      "applyOnlineLink": "#",
-      "category": "Police Jobs",
-      "qualifications": [
-        "Police Jobs",
-        "10th Pass Jobs",
-        "12th Pass Jobs",
-        "Diploma Holders",
-        "Engineers",
-        "Graduates"
-      ],
-      "ageLimit": {
-        "minAge": 18,
-        "maxAge": 30,
-        "relaxationScSt": "5 Years",
-        "relaxationObc": "3 Years",
-        "relaxationPwd": "10 Years (As per Government Rules)"
-      },
-      "shortDescription": "यूपी में कौन-कौन सी वैकेंसी निकली है 2026 ( November 2026 Me Kon Kon Si Vacancy Nikli Hai ): उत्तर प्रदेश के युवाओं में सालों से सरकारी नौकरी का बहुत तगड़ा क्रेज रहा है। उत्तर प्रदेश में प्रत्येक वर्ष लाखों युवा सरकारी नौकरी की तैयारी के लिए अपने घरों से निकलकर दूसरे शहरों में जाकर पढ़ाई करते हैं। तो यदि आप उन आकांक्षी युवाओं में से एक हैं तो आपको यह जानकारी अवश्य होनी चाहिए कि यूपी में कौन-कौन सी वैकेंसी निकली है, जिससे आप अपना एप्लीकेशन फॉर्म स",
-      "sourcePortal": "FastJob Live Feed Live RSS",
-      "isTrending": false,
-      "createdAt": "2026-12-10T14:07:19.000Z"
-    },
-    {
       "id": "rss-cgssb-forest-guard-recruitment-2026-apply-online",
       "slug": "cgssb-forest-guard-recruitment-2026-apply-online-fastjob",
       "title": "CGSSB Forest Guard Recruitment 2026 Apply Online",
@@ -1768,6 +1792,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-fd70944e",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 3,
+      "jobsAdded": 3,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 2,
+      "status": "success",
+      "summary": "Synced 3 feeds: added 3 open jobs (43 total open), 0 admit cards, 0 results, 0 answer keys; archived 2 expired.",
+      "executedAt": "2026-12-17T03:02:00.436Z"
+    },
+    {
       "id": "sync-ccde242b",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -1928,8 +1965,8 @@
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-16T22:04:09.215Z",
-    "nextRunAt": "2026-12-16T23:04:13.829Z",
+    "lastRunAt": "2026-12-17T03:02:00.436Z",
+    "nextRunAt": "2026-12-17T04:02:04.978Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
