@@ -1,15 +1,175 @@
 {
-  "generatedAt": "2026-12-17T03:02:04.978Z",
+  "generatedAt": "2026-12-17T10:47:26.225Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 43,
+    "jobs": 48,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 5
   },
   "expiredJobsCount": 2,
   "jobs": [
+    {
+      "id": "rss-dme-ap-registrar-recruitment-2026-apply-offline-",
+      "slug": "dme-ap-registrar-recruitment-2026-apply-offline-freejobalert",
+      "title": "DME AP Registrar Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/7FD98E60",
+      "applicationStartDate": "2026-12-17",
+      "lastDateToApply": "2026-12-29",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://dme.ap.nic.in/WS/Nursing/2026/APNMC_Registrar_Notification_171226.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Quick answer: Office of the Director of Medical Education, Andhra Pradesh, Vijayawada (DME AP) has announced 1 vacancy for Registrar. Send the application form offline so that it reaches by 29 December 2026. Qualification: M.Sc, maximum age 50 years. Job location: Andhra Pradesh. The notification PDF, application form, fee, salary and selection process are given below. The Office of the Director of Medical Education, Andhra Pradesh, Vijayawada ha",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-17T09:40:52.000Z"
+    },
+    {
+      "id": "rss-mwrra-recruitment-2026-apply-offline-for-12-sten",
+      "slug": "mwrra-recruitment-2026-apply-offline-for-12-stenographer-lower-clerk-typist-and-more-posts-freej",
+      "title": "MWRRA Recruitment 2026 – Apply Offline for 12 Stenographer Lower, Clerk-Typist and More Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/E5BD6E57",
+      "applicationStartDate": "2026-12-17",
+      "lastDateToApply": "2026-12-24",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 12,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://mwrra.maharashtra.gov.in/wp-content/uploads/2026/12/doc06605820261216173942.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Diploma Holders"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Update: MWRRA has extended the last date for the Director, Deputy Director (Enforcement, Entitlement and Regulation), Deputy Director (Groundwater) and Assistant Director posts to 24 December 2026 (5:00 PM); the other posts are unchanged (18 December 2026). MWRRA may also relax the qualification, age limit and experience rules for these posts if suitable candidates are not found. Maharashtra Water Resources Regulatory Authority (MWRRA), Mumbai, h",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-17T09:47:25.000Z"
+    },
+    {
+      "id": "rss-malkangiri-municipality-recruitment-2026-apply-o",
+      "slug": "malkangiri-municipality-recruitment-2026-apply-offline-for-11-swachhasathi-plant-manager-posts-f",
+      "title": "Malkangiri Municipality Recruitment 2026 – Apply Offline for 11 Swachhasathi, Plant Manager Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/C35691F7",
+      "applicationStartDate": "2026-12-17",
+      "lastDateToApply": "2026-12-22",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 11,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://malkangiri.odisha.gov.in/sites/default/files/2026-12/Engagement%20of%20SS%20&%20PM.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Office of the Malkangiri Municipality, Malkangiri, Odisha, has invited applications for 11 posts in 2 roles under Advt No. 6434. The posts include Swachhasathi, Plant Manager. Applications are to be sent offline and must reach the organisation by 22 December 2026. The official notification does not specify the application fee. Advt No. 6434 gives the full conditions for each post, including anything not covered in the tables on this page. Read it",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-17T10:02:26.000Z"
+    },
+    {
+      "id": "rss-up-police-si-asi-clerk-recruitment-2027-notifica",
+      "slug": "up-police-si-asi-clerk-recruitment-2027-notification-out-apply-online-for-151-posts-freejobalert",
+      "title": "UP Police SI & ASI Clerk Recruitment 2027 Notification Out - Apply Online for 151 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/B411A7B9",
+      "applicationStartDate": "2026-12-17",
+      "lastDateToApply": "2027-01-17",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 151,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://uppbpb.gov.in/FilesUploaded/Notice/vig_17122026468041f3-100b-42af-b723-4af0beba2241.pdf",
+      "applyOnlineLink": "#",
+      "category": "Police Jobs",
+      "qualifications": [
+        "Police Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB), Lucknow, has invited applications for 151 posts in 3 roles under Advt No. पीआरपीबी-बी(लि0सं0)-01/2026. The posts include Police Sub Inspector (Confidential), Police Assistant Sub Inspector (Clerk), Police Assistant Sub Inspector (Accounts). The online application is open from 18 December 2026 to 17 January 2027. Advt No. पीआरपीबी-बी(लि0सं0)-01/2026 gives the full conditions for each p",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-17T10:10:05.000Z"
+    },
+    {
+      "id": "rss-rari-senior-research-fellow-ayurveda-recruitment",
+      "slug": "rari-senior-research-fellow-ayurveda-recruitment-2026-walk-in-freejobalert",
+      "title": "RARI Senior Research Fellow (Ayurveda) Recruitment 2026 – Walk-in",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/D49D8856",
+      "applicationStartDate": "2026-12-17",
+      "lastDateToApply": "2027-01-05",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://ccras.nic.in/wp-content/uploads/2026/12/17122026-SRF-Advt.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Quick answer: Regional Ayurveda Research Institute, Itanagar, Arunachal Pradesh (RARI) has announced 1 vacancy for Senior Research Fellow (Ayurveda). Selection is by walk-in interview on 26 December 2026. Qualification: BAMS, maximum age 35 years. Job location: Arunachal Pradesh. The notification PDF, application form, fee, salary and selection process are given below. Regional Ayurveda Research Institute (RARI), Itanagar, Arunachal Pradesh – a p",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-17T10:11:33.000Z"
+    },
     {
       "id": "rss-taluka-selection-committee-lohara-revenue-sevak-",
       "slug": "taluka-selection-committee-lohara-revenue-sevak-recruitment-2026-apply-offline-freejobalert",
@@ -1792,6 +1952,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-5adc779f",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 5,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 5 open jobs (48 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
+      "executedAt": "2026-12-17T10:47:21.418Z"
+    },
+    {
       "id": "sync-fd70944e",
       "runType": "scheduled_cron",
       "sourcesChecked": 3,
@@ -1965,8 +2138,8 @@
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-17T03:02:00.436Z",
-    "nextRunAt": "2026-12-17T04:02:04.978Z",
+    "lastRunAt": "2026-12-17T10:47:21.418Z",
+    "nextRunAt": "2026-12-17T11:47:26.225Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
