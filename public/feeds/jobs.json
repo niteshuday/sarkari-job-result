@@ -1,15 +1,338 @@
 {
-  "generatedAt": "2026-12-18T07:47:28.643Z",
+  "generatedAt": "2026-12-18T14:42:33.995Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 64,
+    "jobs": 74,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 5
   },
   "expiredJobsCount": 3,
   "jobs": [
+    {
+      "id": "rss-bpsc-agriculture-assistant-director-recruitment-",
+      "slug": "bpsc-agriculture-assistant-director-recruitment-2027-apply-online-fastjob",
+      "title": "BPSC Agriculture Assistant Director Recruitment 2027 Apply Online",
+      "departmentName": "FastJob Live Feed",
+      "advtNumber": "FEED/2026/E86610FD",
+      "applicationStartDate": "2026-12-18",
+      "lastDateToApply": "2027-01-11",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 2027,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Agriculture-Advt-No.-17-to-21-2026_BPSC-20261126-mj9cbs.pdf",
+      "applyOnlineLink": "https://bpsconline.bihar.gov.in/candidate/login",
+      "category": "Engineers",
+      "qualifications": [
+        "Engineers",
+        "10th Pass Jobs",
+        "12th Pass Jobs",
+        "Diploma Holders",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "BPSC Agriculture Assistant Director Recruitment 2027: The Bihar Public Service Commission (BPSC) has released the application form for the सहायक निदेशक (कृषि अभियंत्रण)/सहायक निदेशक (सांख्यिकी)/सहायक नियंत्रक (माप एवं तौल)/ सहायक निदेशक (रसायन)/सहायक निदेशक (पौधा संरक्षण) posts. The official website for the BPSC Agriculture Assistant Director Recruitment 2027 Apply Online is https://bpsc.bihar.gov.in/ . This blog post provides comprehensive infor",
+      "sourcePortal": "FastJob Live Feed Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-18T10:50:04.000Z"
+    },
+    {
+      "id": "rss-csr-ti-project-assistant-recruitment-2026-walkin",
+      "slug": "csr-ti-project-assistant-recruitment-2026-walkin-freejobalert",
+      "title": "CSR&TI Project Assistant Recruitment 2026 – Walkin",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/1D103075",
+      "applicationStartDate": "2026-12-18",
+      "lastDateToApply": "2026-12-30",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://csb.gov.in/sites/default/files/2026-12/CSRTI%20Pampore%2018%2012%202026.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Quick answer: Central Sericultural Research & Training Institute, Central Silk Board (CSR&TI) has announced 1 vacancy for Project Assistant. Selection is by walk-in interview on 28 December 2026. Qualification: B.Sc, maximum age 30 years. Job location: Jammu and Kashmir. The notification PDF, application form, fee, salary and selection process are given below. Central Sericultural Research & Training Institute, Central Silk Board (CSR&TI), Pampor",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-18T13:22:14.000Z"
+    },
+    {
+      "id": "rss-rofpcl-chief-executive-officer-recruitment-2026-",
+      "slug": "rofpcl-chief-executive-officer-recruitment-2026-apply-offline-freejobalert",
+      "title": "ROFPCL Chief Executive Officer Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/F1F48C40",
+      "applicationStartDate": "2026-12-18",
+      "lastDateToApply": "2026-12-20",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 1,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://sambalpur.odisha.gov.in/sites/default/files/2026-12/RENGALI%20FPO%20CEO%20advertisement.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Rengali Ormas Farmers Producer Company Limited (ROFPCL), Sambalpur, Odisha, invites applications for 1 post of Chief Executive Officer (CEO) on contractual engagement at Rs. 20,000 a month (consolidated). Applicants need 1+ year of experience working for farmers at grassroot level and must be aged a maximum of 40 years. Applications go by Registered Post to the Block Development Officer, Rengali Block, and must be received by 20 December 2026 up ",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-18T13:30:53.000Z"
+    },
+    {
+      "id": "rss-anh-recruitment-2026-walk-in-for-3-senior-reside",
+      "slug": "anh-recruitment-2026-walk-in-for-3-senior-resident-posts-freejobalert",
+      "title": "ANH Recruitment 2026 – Walk-in for 3 Senior Resident Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/A0DB7264",
+      "applicationStartDate": "2026-12-18",
+      "lastDateToApply": "2027-02-05",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 3,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wanh_56.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Quick answer: Ambedkar Nagar Hospital (ANH) has announced 3 vacancies for Senior Resident. Selection is by walk-in interview on 28 December 2026. Qualification: Any Post Graduate, Diploma, MBBS, maximum age 45 years. Job location: Delhi. The notification PDF, application form, fee, salary and selection process are given below. Ambedkar Nagar Hospital (ANH), New Delhi, Delhi, has invited applications for 3 posts in 3 roles under Advt No. 26/SR/ANH",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-18T13:40:26.000Z"
+    },
+    {
+      "id": "rss-mssc-security-supervisory-officer-recruitment-20",
+      "slug": "mssc-security-supervisory-officer-recruitment-2026-apply-offline-freejobalert",
+      "title": "MSSC Security Supervisory Officer Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/17A97BC8",
+      "applicationStartDate": "2026-12-18",
+      "lastDateToApply": "2026-12-26",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://maharashtra.gov.in/Site/Upload/PDF/Advertisement-Security-Supervisory-Officer-18-12-2026.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Maharashtra State Security Corporation (MSSC), Mumbai, has invited applications for the post of Security Supervisory Officer (SSO). Applications are to be sent offline and must reach the organisation by 26 December 2026. The official notification does not specify the application fee. The official notification gives the full conditions for the post, including anything not covered in the tables on this page. Read it before applying. The download li",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-18T13:40:57.000Z"
+    },
+    {
+      "id": "rss-a-n-rd-directorate-mission-manager-recruitment-2",
+      "slug": "a-n-rd-directorate-mission-manager-recruitment-2026-apply-offline-freejobalert",
+      "title": "A&N RD Directorate Mission Manager Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/3E7FD0C7",
+      "applicationStartDate": "2026-12-18",
+      "lastDateToApply": "2026-12-30",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 1,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-903-Vacancy%20Notice%20under%20DDUGKY%20Scheme.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The Directorate of RD, PRIs & ULBs (Rural Development, Panchayati Raj Institutions and Urban Local Bodies Directorate), Andaman & Nicobar Administration, has 1 post of Mission Manager (PIAs Coordination & Development, Alumni, Migration Support, Placement, Retention Tracking and Career Progression Tracking) to fill on a contractual basis under the DDU-GKY Scheme, at State level in the Directorate. Applications in the prescribed proforma go by post",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-18T13:41:27.000Z"
+    },
+    {
+      "id": "rss-collector-office-chhatrapati-sambhajinagar-reven",
+      "slug": "collector-office-chhatrapati-sambhajinagar-revenue-servant-recruitment-2026-apply-online-for-282",
+      "title": "Collector Office Chhatrapati Sambhajinagar Revenue Servant Recruitment 2026 – Apply Online for 282 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/C4AC868D",
+      "applicationStartDate": "2026-12-18",
+      "lastDateToApply": "2027-01-03",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 282,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s318d8042386b79e2c279fd162df0205c8/uploads/2026/12/17975975186811.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Collector Office, Chhatrapati Sambhajinagar (Collector Office Chhatrapati Sambhajinagar), Maharashtra, has invited applications for 282 posts of Revenue Servant (Kotwal) under Advt No. 2026/मशाका-1/आस्था-1/कावि-433. The online application is open from 19 December 2026 to 3 January 2027. Advt No. 2026/मशाका-1/आस्था-1/कावि-433 gives the full conditions for the post, including anything not covered in the tables on this page. Read it before applying.",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-18T14:01:29.000Z"
+    },
+    {
+      "id": "rss-dlsa-kolkata-para-legal-volunteer-recruitment-20",
+      "slug": "dlsa-kolkata-para-legal-volunteer-recruitment-2026-apply-offline-for-12-posts-freejobalert",
+      "title": "DLSA Kolkata Para Legal Volunteer Recruitment 2026 – Apply Offline for 12 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/EB07F8CE",
+      "applicationStartDate": "2026-12-18",
+      "lastDateToApply": "2027-01-25",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 12,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdnbbsr.s3waas.gov.in/s3ec05f92586a25bb3145facd64ab20fd5/uploads/2026/12/2026121882.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Quick answer: District Legal Services Authority, Kolkata (DLSA Kolkata) has announced 12 vacancies for Para Legal Volunteer (Adhikar Mitra). Send the application form offline so that it reaches by 25 January 2027. Qualification: 10th pass. Job location: West Bengal. The notification PDF, application form, fee, salary and selection process are given below. District Legal Services Authority (DLSA), Kolkata, constituted under the Legal Services Auth",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-18T14:10:33.000Z"
+    },
+    {
+      "id": "rss-dhew-district-mission-coordinator-recruitment-20",
+      "slug": "dhew-district-mission-coordinator-recruitment-2026-apply-offline-freejobalert",
+      "title": "DHEW District Mission Coordinator Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/CD101D55",
+      "applicationStartDate": "2026-12-18",
+      "lastDateToApply": "2026-12-24",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s3c203d8a151612acf12457e4d67635a95/uploads/2026/12/17975808118900.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "District Hub for Empowerment of Women (DHEW), Social Welfare Department, Nagapattinam District, Tamil Nadu, has invited applications for the post of District Mission Coordinator. Applications are to be sent offline and must reach the organisation by 24 December 2026. The official notification does not specify the application fee. The official notification gives the full conditions for the post, including anything not covered in the tables on this",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-18T14:11:09.000Z"
+    },
+    {
+      "id": "rss-scram-recruitment-2026-apply-offline-for-3-junio",
+      "slug": "scram-recruitment-2026-apply-offline-for-3-junior-engineer-project-assistant-and-more-posts-free",
+      "title": "SCRAM Recruitment 2026 – Apply Offline for 3 Junior Engineer, Project Assistant and More Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/EF2BB7D6",
+      "applicationStartDate": "2026-12-18",
+      "lastDateToApply": "2027-01-06",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 3,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://dckhawzawl.mizoram.gov.in/uploads/attachments/2026/12/8a79e647ed9093871c0cde3fdd64d2a0/pages-101-focus-2-advertisement-2.pdf",
+      "applyOnlineLink": "#",
+      "category": "Engineers",
+      "qualifications": [
+        "Engineers",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Quick answer: Society for Climate Resilient Agriculture in Mizoram (SCRAM) has announced 3 vacancies for Junior Engineer, Project Assistant and other posts. Send the application form offline so that it reaches by 6 January 2027. Qualification: B.Tech/B.E, Diploma. Job location: Mizoram. The notification PDF, application form, fee, salary and selection process are given below. Three contract posts under the FOCUS 2.0 project are open at the Distri",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-18T14:11:31.000Z"
+    },
     {
       "id": "rss-icmr-nirwoh-recruitment-2026-apply-online-for-ju",
       "slug": "icmr-nirwoh-recruitment-2026-apply-online-for-junior-consultant-consultant-senior-consultant-inf",
@@ -2466,6 +2789,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-8c8f7001",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 10,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 10 open jobs (74 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
+      "executedAt": "2026-12-18T14:42:27.972Z"
+    },
+    {
       "id": "sync-b8f408a5",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -2704,8 +3040,8 @@
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-18T07:47:24.025Z",
-    "nextRunAt": "2026-12-18T08:47:28.643Z",
+    "lastRunAt": "2026-12-18T14:42:27.972Z",
+    "nextRunAt": "2026-12-18T15:42:33.995Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
