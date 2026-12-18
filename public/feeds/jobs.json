@@ -1,15 +1,271 @@
 {
-  "generatedAt": "2026-12-18T14:42:33.995Z",
+  "generatedAt": "2026-12-18T19:30:27.578Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 74,
+    "jobs": 82,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 5
   },
   "expiredJobsCount": 3,
   "jobs": [
+    {
+      "id": "rss-sub-divisional-magistrate-office-erandol-police-",
+      "slug": "sub-divisional-magistrate-office-erandol-police-patil-recruitment-2026-apply-online-for-41-posts",
+      "title": "Sub-Divisional Magistrate Office, Erandol Police Patil Recruitment 2026 – Apply Online for 41 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/3A254242",
+      "applicationStartDate": "2026-12-18",
+      "lastDateToApply": "2027-01-04",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 41,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s3013d407166ec4fa56eb1e1f8cbe183b9/uploads/2026/12/17976022367722.pdf",
+      "applyOnlineLink": "#",
+      "category": "Police Jobs",
+      "qualifications": [
+        "Police Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Office of the Sub-Divisional Magistrate, Erandol Division, Erandol, Dist. Jalgaon (Sub-Divisional Magistrate Office, Erandol), Maharashtra, has invited applications for 41 posts of Police Patil under Advt No. 01/2026. The online application is open from 21 December 2026 to 4 January 2027. Advt No. 01/2026 gives the full conditions for the post, including anything not covered in the tables on this page. Read it before applying. The download link i",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-18T15:21:06.000Z"
+    },
+    {
+      "id": "rss-district-child-protection-unit-panchkula-support",
+      "slug": "district-child-protection-unit-panchkula-support-person-recruitment-2026-apply-offline-for-8-pos",
+      "title": "District Child Protection Unit Panchkula Support Person Recruitment 2026 – Apply Offline for 8 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/C859DBB4",
+      "applicationStartDate": "2026-12-18",
+      "lastDateToApply": "2027-01-15",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 8,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s39b8619251a19057cff70779273e95aa6/uploads/2026/12/17975934152776.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Quick answer: Mission Vatsalya, District Child Protection Unit, Panchkula, Women and Child Development Department, Haryana (District Child Protection Unit Panchkula) has announced 8 vacancies for Support Person. Send the application form offline so that it reaches by 15 January 2027. Qualification: Any Graduate, maximum age 42 years. The notification PDF, application form, fee, salary and selection process are given below. Mission Vatsalya, Distr",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-18T15:30:26.000Z"
+    },
+    {
+      "id": "rss-college-of-art-delhi-recruitment-2026-walkin-for",
+      "slug": "college-of-art-delhi-recruitment-2026-walkin-for-13-peon-carpenter-and-more-posts-freejobalert",
+      "title": "College of Art Delhi Recruitment 2026 – Walkin for 13 Peon, Carpenter and More Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/43C7B27F",
+      "applicationStartDate": "2026-12-18",
+      "lastDateToApply": "2026-12-29",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 13,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://colart.delhi.gov.in/sites/default/files/Colart/circulars-orders/part_time_2.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Diploma Holders"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Quick answer: College of Art (College of Art Delhi) has announced 13 vacancies for Peon, Carpenter and other posts. Selection is by walk-in interview on 4 January 2027. Qualification: 10th pass, Any Post Graduate, M.Phil/Ph.D, maximum age 65 years. Job location: Delhi. The notification PDF, application form, fee, salary and selection process are given below. College of Art (College of Art Delhi), New Delhi, Delhi, has invited applications for 13 ",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-18T15:40:48.000Z"
+    },
+    {
+      "id": "rss-dlsa-para-legal-volunteers-recruitment-2026-appl",
+      "slug": "dlsa-para-legal-volunteers-recruitment-2026-apply-offline-for-50-posts-freejobalert",
+      "title": "DLSA Para Legal Volunteers Recruitment 2026 – Apply Offline for 50 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/B91CD9FD",
+      "applicationStartDate": "2026-12-18",
+      "lastDateToApply": "2027-01-20",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 50,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdnbbsr.s3waas.gov.in/s3ec03706608cfdbcc1886bb7eea5513f9/uploads/2026/12/2026121862.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "District Legal Services Authority, Narnaul (DLSA), Haryana, has invited applications for 50 posts of Para Legal Volunteers under Advt No. 1155/2026/DLSA. Applications are to be sent offline and must reach the organisation by 20 January 2027. The official notification does not specify the application fee. Advt No. 1155/2026/DLSA gives the full conditions for the post, including anything not covered in the tables on this page. Read it before applyi",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-18T15:41:26.000Z"
+    },
+    {
+      "id": "rss-zp-chandrapur-data-entry-operator-recruitment-20",
+      "slug": "zp-chandrapur-data-entry-operator-recruitment-2026-apply-offline-freejobalert",
+      "title": "ZP Chandrapur Data Entry Operator Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/8FC5173C",
+      "applicationStartDate": "2026-12-18",
+      "lastDateToApply": "2026-12-31",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 5,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdnbbsr.s3waas.gov.in/s307a9d3fed4c5ea6b17e80258dee231fa/uploads/2026/12/202612181912176225.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Quick answer: Education Department (Primary), Zilla Parishad, Chandrapur (ZP Chandrapur) has announced 5 vacancies for Data Entry Operator. Send the application form offline so that it reaches by 31 December 2026. Qualification: 12th pass, maximum age 43 years. Job location: Maharashtra. The notification PDF, application form, fee, salary and selection process are given below. Education Department (Primary), Zilla Parishad, Chandrapur (ZP Chandra",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-18T15:50:33.000Z"
+    },
+    {
+      "id": "rss-malda-medical-college-recruitment-2026-apply-off",
+      "slug": "malda-medical-college-recruitment-2026-apply-offline-for-6-data-entry-officer-laboratory-technic",
+      "title": "Malda Medical College Recruitment 2026 – Apply Offline for 6 Data Entry Officer, Laboratory Technician and More Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/FE466FFC",
+      "applicationStartDate": "2026-12-18",
+      "lastDateToApply": "2027-01-07",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 6,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s349ae49a23f67c759bf4fc791ba842aa2/uploads/2026/12/17975958521385.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Office of the Principal, Malda Medical College, Malda (Government of West Bengal) has invited applications for 6 posts in 4 roles under Advt No. P/MLD-MC/4551/1(12). The posts include Project Research Scientist-I (Non Medical), Laboratory Technician, Research Assistant, Data Entry Officer. Applications are to be sent offline and must reach the organisation by 7 January 2027. The official notification does not specify the application fee. Advt No.",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-18T16:00:43.000Z"
+    },
+    {
+      "id": "rss-hbch-rc-muzaffarpur-recruitment-2026-walkin-for-",
+      "slug": "hbch-rc-muzaffarpur-recruitment-2026-walkin-for-3-junior-research-fellow-technician-posts-freejo",
+      "title": "HBCH&RC Muzaffarpur Recruitment 2026 – Walkin for 3 Junior Research Fellow, Technician Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/E8488C30",
+      "applicationStartDate": "2026-12-18",
+      "lastDateToApply": "2027-01-07",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 3,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://tmc.gov.in/postmaster/ViewFile.aspx?FileId=+ccK0gI/I9R8l+rIE9/0OA==",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "M/s. SBC Exports Ltd., an outsourcing agency, has invited candidates for a walk-in interview on 5 January 2027 (between 9:00 am and 10:00 am) for 1 Junior Research Fellow (Wet Lab) post at Rs. 32,000/- and 2 Technician (Molecular Lab) posts at Rs. 20,644/-, to be deployed at Homi Bhabha Cancer Hospital and Research Centre, Muzaffarpur (HBCH&RC). The appointment is initially for six months and extendable, if required. Outstation candidates for the",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-18T17:10:41.000Z"
+    },
+    {
+      "id": "rss-nsc-delhi-recruitment-2026-walk-in-for-5-trainee",
+      "slug": "nsc-delhi-recruitment-2026-walk-in-for-5-trainee-craft-posts-freejobalert",
+      "title": "NSC Delhi Recruitment 2026 – Walk-in for 5 Trainee Craft Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/BA1C2870",
+      "applicationStartDate": "2026-12-18",
+      "lastDateToApply": "2027-01-04",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://nscd.gov.in/wp-content/uploads/2026/12/Advt.-No.-15-2026-Eng.of-Trainee-craft-Fitter-Carpenter.pdf",
+      "applyOnlineLink": "https://nscd.gov.in/career/",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "National Science Centre, Delhi (a unit of the National Council of Science Museums) will hold a walk-in Aptitude & Trade Test on 29 December 2026. Candidates report between 9:30 AM and 10:45 AM, and the test is scheduled from 11:00 AM onwards. The venue is the Auditorium/Conference Hall of National Science Centre, Pragati Maidan, Near Gate No. 4, Bhairon Road, New Delhi-110001. Advertisement No. 15/2026 invites fresh ITI certificate holders for 5 ",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-18T18:00:38.000Z"
+    },
     {
       "id": "rss-bpsc-agriculture-assistant-director-recruitment-",
       "slug": "bpsc-agriculture-assistant-director-recruitment-2027-apply-online-fastjob",
@@ -2789,6 +3045,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-51c42217",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 8,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 8 open jobs (82 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
+      "executedAt": "2026-12-18T19:30:21.491Z"
+    },
+    {
       "id": "sync-8c8f7001",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -3040,8 +3309,8 @@
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-18T14:42:27.972Z",
-    "nextRunAt": "2026-12-18T15:42:33.995Z",
+    "lastRunAt": "2026-12-18T19:30:21.491Z",
+    "nextRunAt": "2026-12-18T20:30:27.578Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
