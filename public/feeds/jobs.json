@@ -1,15 +1,144 @@
 {
-  "generatedAt": "2026-12-18T01:14:13.542Z",
+  "generatedAt": "2026-12-18T07:47:28.643Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 60,
+    "jobs": 64,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 5
   },
   "expiredJobsCount": 3,
   "jobs": [
+    {
+      "id": "rss-icmr-nirwoh-recruitment-2026-apply-online-for-ju",
+      "slug": "icmr-nirwoh-recruitment-2026-apply-online-for-junior-consultant-consultant-senior-consultant-inf",
+      "title": "ICMR-NIRWoH Recruitment 2026 – Apply Online for Junior Consultant / Consultant / Senior Consultant - Information Technology Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/39D86F28",
+      "applicationStartDate": "2026-12-18",
+      "lastDateToApply": "2027-01-07",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1797572486_revisedadvsrconsit1.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The official notification does not specify the application fee. The application form asks for the post applied for, name in block letters, parents' names, correspondence and permanent address, phone and email, date of birth and age on the closing date, category, marital status, sex, educational qualifications, work experience, national-level examinations passed, fellowships/awards/memberships, and the period required to join if selected. It ends ",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-18T06:40:26.000Z"
+    },
+    {
+      "id": "rss-kmb-registering-authority-recruitment-2026-apply",
+      "slug": "kmb-registering-authority-recruitment-2026-apply-online-freejobalert",
+      "title": "KMB Registering Authority Recruitment 2026 – Apply Online",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/04F5B3F2",
+      "applicationStartDate": "2026-12-18",
+      "lastDateToApply": "2026-12-25",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cmd.kerala.gov.in/wp-content/uploads/2026/12/KERALA-MARITIME-BOARD-notification.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Diploma Holders",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Quick answer: Kerala Maritime Board (KMB) has announced 1 vacancy for Registering Authority. Apply online by 27 December 2026. Qualification: Any Graduate, maximum age 62 years. Job location: Kerala. The notification PDF, application link, fee, salary and selection process are given below. Kerala Maritime Board (KMB), a statutory board of the Government of Kerala, is filling one post of Registering Authority on contract at a consolidated pay of R",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-18T06:50:25.000Z"
+    },
+    {
+      "id": "rss-iica-research-associate-rbi-research-chair-recru",
+      "slug": "iica-research-associate-rbi-research-chair-recruitment-2026-apply-online-freejobalert",
+      "title": "IICA Research Associate (RBI Research Chair) Recruitment 2026 – Apply Online",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/A6FF5493",
+      "applicationStartDate": "2026-12-18",
+      "lastDateToApply": "2027-01-07",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://iica.nic.in/Images/Vacancy-2026/Vacancy-Circular-18.12.2026.pdf",
+      "applyOnlineLink": "#",
+      "category": "Banking Jobs",
+      "qualifications": [
+        "Banking Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Quick answer: Indian Institute of Corporate Affairs (IICA) has announced 1 vacancy for Research Associate. Apply online by 7 January 2027. Qualification: Any Graduate, Any Post Graduate. Job location: Haryana. The notification PDF, application link, fee, salary and selection process are given below. The Indian Institute of Corporate Affairs (IICA), Manesar, under the Ministry of Corporate Affairs, needs one Research Associate for its RBI Research",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-18T07:00:34.000Z"
+    },
+    {
+      "id": "rss-actrec-specialist-senior-resident-recruitment-20",
+      "slug": "actrec-specialist-senior-resident-recruitment-2026-walkin-freejobalert",
+      "title": "ACTREC Specialist Senior Resident Recruitment 2026 – Walkin",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/A705912A",
+      "applicationStartDate": "2026-12-18",
+      "lastDateToApply": "2026-12-22",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://actrec.gov.in/sites/default/files/2026-12/Final%20%20Advt%20-%20Specialist%20Senior%20Resident%20%20in%20BMT%20-%2024.12.26.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Quick answer: Tata Memorial Centre, Advanced Centre for Treatment, Research and Education in Cancer (ACTREC) has announced 1 vacancy for Specialist Senior Resident (BMT). Selection is by walk-in interview on 24 December 2026. Qualification: DM, DNB, MS/MD, maximum age 40 years. Job location: Maharashtra. The notification PDF, application form, fee, salary and selection process are given below. The walk-in interview for Specialist Senior Resident ",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-18T07:10:25.000Z"
+    },
     {
       "id": "rss-tahsildar-office-mulchera-kotwal-recruitment-202",
       "slug": "tahsildar-office-mulchera-kotwal-recruitment-2026-apply-offline-freejobalert",
@@ -2337,6 +2466,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-b8f408a5",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 4,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 4 open jobs (64 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
+      "executedAt": "2026-12-18T07:47:24.025Z"
+    },
+    {
       "id": "sync-4f4fd29c",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -2562,8 +2704,8 @@
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-18T01:14:07.497Z",
-    "nextRunAt": "2026-12-18T02:14:13.542Z",
+    "lastRunAt": "2026-12-18T07:47:24.025Z",
+    "nextRunAt": "2026-12-18T08:47:28.643Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
