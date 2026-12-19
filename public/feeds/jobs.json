@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-18T23:22:15.645Z",
+  "generatedAt": "2026-12-19T03:59:17.811Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 82,
+    "jobs": 80,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 5
   },
-  "expiredJobsCount": 3,
+  "expiredJobsCount": 5,
   "jobs": [
     {
       "id": "rss-sub-divisional-magistrate-office-erandol-police-",
@@ -2265,39 +2265,6 @@
       "createdAt": "2026-12-14T16:30:20.000Z"
     },
     {
-      "id": "rss-chennai-port-authority-recruitment-2026-walkin-f",
-      "slug": "chennai-port-authority-recruitment-2026-walkin-for-6-cardiologist-specialist-md-and-more-posts-f",
-      "title": "Chennai Port Authority Recruitment 2026 – Walkin for 6 Cardiologist, Specialist MD and More Posts",
-      "departmentName": "FreeJobAlert Govt Jobs",
-      "advtNumber": "FEED/2026/1B91D4EB",
-      "applicationStartDate": "2026-12-14",
-      "lastDateToApply": "2026-12-18",
-      "examDate": "As per Official Notice",
-      "salaryDetails": "As per Government Pay Matrix",
-      "totalVacancies": 6,
-      "jobLocation": "All India",
-      "state": "All India",
-      "officialNotificationPdf": "https://www.chennaiport.gov.in/api/static/default/career/Medical%20notification.pdf",
-      "applyOnlineLink": "#",
-      "category": "State Government Jobs",
-      "qualifications": [
-        "State Government Jobs",
-        "Diploma Holders",
-        "Engineers"
-      ],
-      "ageLimit": {
-        "minAge": 18,
-        "maxAge": 30,
-        "relaxationScSt": "5 Years",
-        "relaxationObc": "3 Years",
-        "relaxationPwd": "10 Years (As per Government Rules)"
-      },
-      "shortDescription": "Chennai Port Authority will hold a walk-in interview on 22 December 2026, with registration at 10.00 AM followed by the interview, at the Office of the Chief Medical Officer, Chennai Port Authority Hospital, Spring Heaven Road, Chennai – 600 001. The notice No. P3/13191/2026/H, dated 14 December 2026, covers 6 positions in the Chennai Port Authority Hospital: Cardiologist, Nephrologist and Rheumotologist (one each, on call basis for three years, ",
-      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
-      "isTrending": false,
-      "createdAt": "2026-12-14T16:40:32.000Z"
-    },
-    {
       "id": "rss-gssc-light-vehicle-driver-recruitment-2026-apply",
       "slug": "gssc-light-vehicle-driver-recruitment-2026-apply-online-for-52-posts-freejobalert",
       "title": "GSSC Light Vehicle Driver Recruitment 2026 – Apply Online for 52 Posts",
@@ -2328,38 +2295,6 @@
       "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
       "isTrending": false,
       "createdAt": "2026-12-14T19:10:38.000Z"
-    },
-    {
-      "id": "rss-zp-chandrapur-recruitment-2026-apply-offline-for",
-      "slug": "zp-chandrapur-recruitment-2026-apply-offline-for-2-gynecologist-mobile-gynecologist-posts-freejo",
-      "title": "ZP Chandrapur Recruitment 2026 – Apply Offline for 2 Gynecologist, Mobile Gynecologist Posts",
-      "departmentName": "FreeJobAlert Govt Jobs",
-      "advtNumber": "FEED/2026/910A0981",
-      "applicationStartDate": "2026-12-14",
-      "lastDateToApply": "2026-12-18",
-      "examDate": "As per Official Notice",
-      "salaryDetails": "As per Government Pay Matrix",
-      "totalVacancies": 2,
-      "jobLocation": "All India",
-      "state": "All India",
-      "officialNotificationPdf": "https://cdnbbsr.s3waas.gov.in/s307a9d3fed4c5ea6b17e80258dee231fa/uploads/2026/12/20261214154237298.pdf",
-      "applyOnlineLink": "#",
-      "category": "State Government Jobs",
-      "qualifications": [
-        "State Government Jobs",
-        "Engineers"
-      ],
-      "ageLimit": {
-        "minAge": 18,
-        "maxAge": 30,
-        "relaxationScSt": "5 Years",
-        "relaxationObc": "3 Years",
-        "relaxationPwd": "10 Years (As per Government Rules)"
-      },
-      "shortDescription": "Quick answer: Zilla Parishad, Chandrapur & District Mineral Foundation (DMF) (ZP Chandrapur) has announced 2 vacancies for Gynecologist and Mobile Gynecologist. Send the application form offline so that it reaches by 18 December 2026. Qualification: Diploma, DNB, MBBS, MS/MD, maximum age 38 years. Job location: Maharashtra. The notification PDF, application form, fee, salary and selection process are given below. Zilla Parishad, Chandrapur & Dist",
-      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
-      "isTrending": false,
-      "createdAt": "2026-12-14T20:50:38.000Z"
     },
     {
       "id": "rss-mandi-samiti-sakti-assistant-grade-03-recruitmen",
@@ -3045,6 +2980,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-6c758cac",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 0,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 2,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 0 open jobs (80 total open), 0 admit cards, 0 results, 0 answer keys; archived 2 expired.",
+      "executedAt": "2026-12-19T03:59:11.407Z"
+    },
+    {
       "id": "sync-b1f95704",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -3322,8 +3270,8 @@
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-18T23:22:10.741Z",
-    "nextRunAt": "2026-12-19T00:22:15.645Z",
+    "lastRunAt": "2026-12-19T03:59:11.407Z",
+    "nextRunAt": "2026-12-19T04:59:17.811Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
