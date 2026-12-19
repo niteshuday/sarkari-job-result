@@ -1,15 +1,111 @@
 {
-  "generatedAt": "2026-12-19T15:25:21.724Z",
+  "generatedAt": "2026-12-19T19:32:12.957Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 95,
+    "jobs": 98,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 5
   },
   "expiredJobsCount": 5,
   "jobs": [
+    {
+      "id": "rss-gmc-multi-purpose-assistant-recruitment-2026-app",
+      "slug": "gmc-multi-purpose-assistant-recruitment-2026-apply-online-for-12-posts-freejobalert",
+      "title": "GMC Multi Purpose Assistant Recruitment 2026 – Apply Online for 12 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/B4B1C151",
+      "applicationStartDate": "2026-12-19",
+      "lastDateToApply": "2027-01-11",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 12,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://gmc.assam.gov.in/sites/default/files/public_utility/Advertizement%20for%20MPA.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Quick answer: Guwahati Municipal Corporation (GMC) has announced 12 vacancies for Multi Purpose Assistant. Apply online by 11 January 2027. Qualification: Any Graduate, maximum age 37 years. Job location: Assam. The notification PDF, application link, fee, salary and selection process are given below. Graduates with Statistics as a subject, along with PGCDA or an equivalent qualification, can apply for 12 Multi Purpose Assistant posts under the M",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-19T19:10:21.000Z"
+    },
+    {
+      "id": "rss-gmc-office-assistant-recruitment-2026-apply-onli",
+      "slug": "gmc-office-assistant-recruitment-2026-apply-online-for-15-posts-freejobalert",
+      "title": "GMC Office Assistant Recruitment 2026 – Apply Online for 15 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/13A5C3AA",
+      "applicationStartDate": "2026-12-19",
+      "lastDateToApply": "2027-01-11",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 15,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://gmc.assam.gov.in/sites/default/files/public_utility/Adv%20for%20OA%20GMC.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Guwahati Municipal Corporation (GMC), Assam, has invited applications for 15 posts of Office Assistant under Advt No. GPR/59/2025/841. The online application is open from 21 December 2026 to 11 January 2027. The official notification does not specify the application fee. Advt No. GPR/59/2025/841 gives the full conditions for the post, including anything not covered in the tables on this page. Read it before applying. The download link is in the I",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-19T19:10:28.000Z"
+    },
+    {
+      "id": "rss-up-saharanpur-ecce-educator-online-form-2026-sar",
+      "slug": "up-saharanpur-ecce-educator-online-form-2026-sarkariresult-com",
+      "title": "UP Saharanpur ECCE Educator Online Form 2026",
+      "departmentName": "SarkariResult.com Live Feed",
+      "advtNumber": "FEED/2026/413E3770",
+      "applicationStartDate": "2026-12-18",
+      "lastDateToApply": "2026-12-26",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "#",
+      "applyOnlineLink": "https://sewayojan.up.nic.in/IEP/Login.aspx",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "UP Rojgar Sangam (Sewayojan) Portal has released a new Outsourcing Recruitment 2026 for UP Saharanpur ECCE Education & Educator in the उत्तर प्रदेश बेसिक शिक्षा विभाग. Candidates who are interested in this outsourcing vacancy and are registered on the UP Rojgar Sangam Portal can apply online from 18/12/2026 to 26/12/2026. Read the official notification for eligibility, vacancy details, age limit, monthly remuneration, selection process, and other",
+      "sourcePortal": "SarkariResult.com Live Feed Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-18T14:58:39.000Z"
+    },
     {
       "id": "rss-zila-parishad-munger-head-clerk-recruitment-2026",
       "slug": "zila-parishad-munger-head-clerk-recruitment-2026-apply-offline-freejobalert",
@@ -3461,6 +3557,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-a4292475",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 3,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 3 open jobs (98 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
+      "executedAt": "2026-12-19T19:32:07.420Z"
+    },
+    {
       "id": "sync-ecbac960",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -3777,8 +3886,8 @@
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-19T15:25:15.840Z",
-    "nextRunAt": "2026-12-19T16:25:21.724Z",
+    "lastRunAt": "2026-12-19T19:32:07.420Z",
+    "nextRunAt": "2026-12-19T20:32:12.957Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
