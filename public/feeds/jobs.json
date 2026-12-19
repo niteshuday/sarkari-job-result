@@ -1,15 +1,240 @@
 {
-  "generatedAt": "2026-12-19T03:59:17.811Z",
+  "generatedAt": "2026-12-19T09:57:43.079Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 80,
+    "jobs": 87,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 5
   },
   "expiredJobsCount": 5,
   "jobs": [
+    {
+      "id": "rss-jalgaon-district-police-patil-recruitment-2026-a",
+      "slug": "jalgaon-district-police-patil-recruitment-2026-apply-online-for-24-posts-freejobalert",
+      "title": "Jalgaon District Police Patil Recruitment 2026 – Apply Online for 24 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/951A9A28",
+      "applicationStartDate": "2026-12-19",
+      "lastDateToApply": "2027-01-04",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 24,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s3013d407166ec4fa56eb1e1f8cbe183b9/uploads/2026/12/17976010954984.pdf",
+      "applyOnlineLink": "#",
+      "category": "Police Jobs",
+      "qualifications": [
+        "Police Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The Office of the Sub-Divisional Magistrate, Jalgaon Division Jalgaon, District Jalgaon (उपविभागीय दंडाधिकारी जळगांव भाग जळगांव यांचे कार्यालय) is filling 24 Police Patil (पोलीस पाटील) posts in 24 villages of the Jalgaon sub-division - 9 in Jalgaon taluka and 15 in Jamner taluka - under Advertisement No. 01/2026. Local and permanent residents of the village who have passed 10th (SSC) and are aged 25 to 45 can apply only online at jalgaonpp.recrui",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-19T07:36:34.000Z"
+    },
+    {
+      "id": "rss-district-magistrate-kutch-recruitment-2026-apply",
+      "slug": "district-magistrate-kutch-recruitment-2026-apply-offline-for-12-additional-public-prosecutor-pos",
+      "title": "District Magistrate Kutch Recruitment 2026 – Apply Offline for 12 Additional Public Prosecutor Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/A0A45C30",
+      "applicationStartDate": "2026-12-19",
+      "lastDateToApply": "2027-01-04",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 12,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s32dace78f80bc92e6d7493423d729448e/uploads/2026/12/17976637041579.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Diploma Holders"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Quick answer: Office of the District Magistrate, Bhuj-Kutch (District Magistrate Kutch) has announced 12 vacancies for Additional Public Prosecutor. Send the application form offline so that it reaches by 4 January 2027. Qualification: Any Graduate, maximum age 60 years. Job location: Gujarat. The notification PDF, application form, fee, salary and selection process are given below. Office of the District Magistrate, Bhuj-Kutch (District Magistra",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-19T07:40:37.000Z"
+    },
+    {
+      "id": "rss-district-magistrate-office-kutch-district-public",
+      "slug": "district-magistrate-office-kutch-district-public-prosecutor-recruitment-2026-apply-offline-freej",
+      "title": "District Magistrate Office, Kutch District Public Prosecutor Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/77DDDF68",
+      "applicationStartDate": "2026-12-19",
+      "lastDateToApply": "2027-01-04",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s32dace78f80bc92e6d7493423d729448e/uploads/2026/12/17976627956810.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Office of the District Magistrate, Bhuj-Kutch (District Magistrate Office, Kutch), Gujarat, has invited applications for the post of District Public Prosecutor under Advt No. MKM-2/DPP/12/2026. Applications are to be sent offline and must reach the organisation by 4 January 2027. The official notification does not specify the application fee. Advt No. MKM-2/DPP/12/2026 gives the full conditions for the post, including anything not covered in the ",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-19T07:41:09.000Z"
+    },
+    {
+      "id": "rss-sainik-school-chhingchhip-recruitment-2026-apply",
+      "slug": "sainik-school-chhingchhip-recruitment-2026-apply-offline-for-6-lab-assistant-tgt-and-more-posts-",
+      "title": "Sainik School Chhingchhip Recruitment 2026 – Apply Offline for 6 Lab Assistant, TGT and More Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/E9A9850B",
+      "applicationStartDate": "2026-12-19",
+      "lastDateToApply": "2027-01-03",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 6,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://sschhingchhip.mizoram.gov.in/uploads/attachments/2026/12/7e2855f4241a54ef61ff1542f91a3d33/new-dec-advt-1.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Quick answer: Sainik School Chhingchhip, Mizoram has announced 6 vacancies for Lab Assistant, TGT and other posts. Send the application form offline so that it reaches by 8 January 2027. Qualification: 10th pass, 12th pass, B.Ed, Intermediate, maximum age 50 years. Job location: Mizoram. The notification PDF, application form, fee, salary and selection process are given below. Sainik School Chhingchhip has 6 Regular and Contractual posts of TGT S",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-19T07:50:28.000Z"
+    },
+    {
+      "id": "rss-chikkaballapur-district-court-recruitment-2026-a",
+      "slug": "chikkaballapur-district-court-recruitment-2026-apply-online-for-45-peon-typist-and-more-posts-fr",
+      "title": "Chikkaballapur District Court Recruitment 2026 – Apply Online for 45 Peon, Typist and More Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/541062AF",
+      "applicationStartDate": "2026-12-19",
+      "lastDateToApply": "2027-01-19",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 45,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdnbbsr.s3waas.gov.in/s3ec01e4a93f0332b2519177ed55741ea4/uploads/2026/12/2026121914.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Diploma Holders"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Online applications for 45 posts in the courts of the Chikkaballapur District and Sessions Court unit – Stenographer Grade III (6), Typist (9), Typist-Copyist (3), Process Server (11) and Peon (16) – are open from 19 December 2026 until 11.59 PM on 19 January 2027 through the court website chikkaballapur.dcourts.gov.in, with the fee payable until 22 January 2027. The recruitment is notified by the Office of the Principal District and Sessions Jud",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-19T07:50:40.000Z"
+    },
+    {
+      "id": "rss-dlsa-aligarh-peshkar-recruitment-2026-apply-offl",
+      "slug": "dlsa-aligarh-peshkar-recruitment-2026-apply-offline-freejobalert",
+      "title": "DLSA Aligarh Peshkar Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/8DC0E9F6",
+      "applicationStartDate": "2026-12-19",
+      "lastDateToApply": "2027-01-05",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdnbbsr.s3waas.gov.in/s3ec055401acfe633e6817b508b84d2368/uploads/2026/12/2026121966.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Quick answer: District Legal Services Authority, Aligarh (DLSA Aligarh) has announced 1 vacancy for Peshkar. Send the application form offline so that it reaches by 5 January 2027. The maximum age is 65 years. Job location: Uttar Pradesh. The notification PDF, application form, fee, salary and selection process are given below. The District Legal Services Authority, Aligarh (Jila Vidhik Seva Pradhikaran, Aligarh) is filling one Peshkar post at th",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-19T08:40:26.000Z"
+    },
+    {
+      "id": "rss-collector-office-valsad-recruitment-2026-apply-o",
+      "slug": "collector-office-valsad-recruitment-2026-apply-offline-for-7-additional-public-prosecutor-posts-",
+      "title": "Collector Office Valsad Recruitment 2026 – Apply Offline for 7 Additional Public Prosecutor Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/F4579C94",
+      "applicationStartDate": "2026-12-19",
+      "lastDateToApply": "2026-12-29",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 7,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s30cb929eae7a499e50248a3a78f7acfc7/uploads/2026/12/17976575887858.pdf",
+      "applyOnlineLink": "https://valsad.nic.in/notice_category/recruitment/",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Diploma Holders",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Quick answer: Office of the Collector and District Magistrate, Valsad (Collector Office Valsad) has announced 7 vacancies for Additional Public Prosecutor. Send the application form offline so that it reaches by 29 December 2026. Qualification: Any Graduate, maximum age 60 years. Job location: Gujarat. The notification PDF, application form, fee, salary and selection process are given below. Office of the Collector and District Magistrate, Valsad",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-19T08:50:42.000Z"
+    },
     {
       "id": "rss-sub-divisional-magistrate-office-erandol-police-",
       "slug": "sub-divisional-magistrate-office-erandol-police-patil-recruitment-2026-apply-online-for-41-posts",
@@ -2980,6 +3205,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-23531def",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 7,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 7 open jobs (87 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
+      "executedAt": "2026-12-19T09:57:35.607Z"
+    },
+    {
       "id": "sync-6c758cac",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -3270,8 +3508,8 @@
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-19T03:59:11.407Z",
-    "nextRunAt": "2026-12-19T04:59:17.811Z",
+    "lastRunAt": "2026-12-19T09:57:35.607Z",
+    "nextRunAt": "2026-12-19T10:57:43.079Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
