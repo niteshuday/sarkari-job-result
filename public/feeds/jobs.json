@@ -1,15 +1,271 @@
 {
-  "generatedAt": "2026-12-19T09:57:43.079Z",
+  "generatedAt": "2026-12-19T15:25:21.724Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 87,
+    "jobs": 95,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 5
   },
   "expiredJobsCount": 5,
   "jobs": [
+    {
+      "id": "rss-zila-parishad-munger-head-clerk-recruitment-2026",
+      "slug": "zila-parishad-munger-head-clerk-recruitment-2026-apply-offline-freejobalert",
+      "title": "Zila Parishad Munger Head Clerk Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/66D8E173",
+      "applicationStartDate": "2026-12-19",
+      "lastDateToApply": "2026-12-31",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s3e0c641195b27425bb056ac56f8953d24/uploads/2026/12/17976675861411.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Quick answer: Zila Parishad Office, Munger (Zila Parishad Munger) has announced 1 vacancy for Head Clerk (Pradhan Lipik). Send the application form offline so that it reaches by 31 December 2026. The maximum age is 65 years. Job location: Bihar. The notification PDF, application form, fee, salary and selection process are given below. Zila Parishad Office, Munger (Zila Parishad Munger), Bihar, has invited applications for the post of Head Clerk (",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-19T13:40:37.000Z"
+    },
+    {
+      "id": "rss-dlsa-hyderabad-receptionist-cum-data-entry-opera",
+      "slug": "dlsa-hyderabad-receptionist-cum-data-entry-operator-recruitment-2026-apply-offline-freejobalert",
+      "title": "DLSA Hyderabad Receptionist cum Data Entry Operator Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/6DA05E94",
+      "applicationStartDate": "2026-12-19",
+      "lastDateToApply": "2026-12-24",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdnbbsr.s3waas.gov.in/s3ec05acf922154627f6788918f03c42b1/uploads/2026/12/2026121912.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "One post of Receptionist-cum-Data Entry Operator is open on a contractual basis in the Office of the Legal Aid Defence Counsel System (LADCS), District Legal Services Authority (Sessions Division), Hyderabad, at Rs. 15,000/- per month. Applications go by Speed Post or in an envelope personally to the office of the Secretary, District Legal Services Authority (Sessions Division), Hyderabad, and must be received on or before 24 December 2026 by 05:",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-19T13:40:48.000Z"
+    },
+    {
+      "id": "rss-dlsa-para-legal-volunteer-recruitment-2026-apply",
+      "slug": "dlsa-para-legal-volunteer-recruitment-2026-apply-offline-freejobalert",
+      "title": "DLSA Para Legal Volunteer Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/C002C442",
+      "applicationStartDate": "2026-12-19",
+      "lastDateToApply": "2027-01-02",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdnbbsr.s3waas.gov.in/s3ec05d87ca511e2a8593c8039ef732f5b/uploads/2026/12/2026121945.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The District Legal Services Authority, Moradabad (कार्यालय जिला विधिक सेवा प्राधिकरण, मुरादाबाद) is inviting applications for Para Legal Volunteers (पराविधिक स्वयंसेवक) to work at the district headquarters and at tehsil level in Moradabad. Applications on the prescribed form go to the Office of the District Legal Services Authority, Moradabad, by hand or by registered post, by 05:00 PM on 02 January 2027. Literate local persons aged 18 or more fr",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-19T14:10:25.000Z"
+    },
+    {
+      "id": "rss-kv-konni-recruitment-2026-walkin-for-2-tgt-prt-m",
+      "slug": "kv-konni-recruitment-2026-walkin-for-2-tgt-prt-music-posts-freejobalert",
+      "title": "KV Konni Recruitment 2026 – Walkin for 2 TGT, PRT Music Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/18BB2BFD",
+      "applicationStartDate": "2026-12-19",
+      "lastDateToApply": "2027-01-02",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 2,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdnbbsr.s3waas.gov.in/s3kv0300ba0bbeab533be6a0cbf0a670ae/uploads/2026/12/2026121961.pdf",
+      "applyOnlineLink": "https://samvida-sathi.kvs.gov.in/login",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Quick answer: PM SHRI Kendriya Vidyalaya Konni (KV Konni) has announced 2 vacancies for TGT (Work Experience) and PRT Music. Selection is by walk-in interview on 21 December 2026. Qualification: B.Ed, B.Tech/B.E. Job location: Kerala. The notification PDF, application form, fee, salary and selection process are given below. Part-time contractual teaching posts of TGT (Work Experience), at 26,250/- a month, and PRT Music, at 21,250/- a month, are ",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-19T14:20:21.000Z"
+    },
+    {
+      "id": "rss-kv-gachibowli-special-educator-recruitment-2026-",
+      "slug": "kv-gachibowli-special-educator-recruitment-2026-walkin-freejobalert",
+      "title": "KV Gachibowli Special Educator Recruitment 2026 – Walkin",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/B952487B",
+      "applicationStartDate": "2026-12-19",
+      "lastDateToApply": "2027-01-08",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdnbbsr.s3waas.gov.in/s3kv01760c4ac1ecb85661def42bd370b7/uploads/2026/12/2026121932.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "PM SHRI Kendriya Vidyalaya Gachibowli (KV Gachibowli), Hyderabad, Telangana, has invited applications for the post of Special Educator. Selection is through a walk-in interview on 23 December 2026. The venue is given in the official notification (see the link below). The official notification does not specify the application fee. The official notification gives the full conditions for the post, including anything not covered in the tables on this",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-19T15:00:34.000Z"
+    },
+    {
+      "id": "rss-thrissur-district-court-recruitment-2026-apply-o",
+      "slug": "thrissur-district-court-recruitment-2026-apply-offline-for-4-office-attendant-ld-typist-and-more",
+      "title": "Thrissur District Court Recruitment 2026 – Apply Offline for 4 Office Attendant, LD Typist and More Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/5628AA6C",
+      "applicationStartDate": "2026-12-19",
+      "lastDateToApply": "2026-12-29",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 4,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdnbbsr.s3waas.gov.in/s3ec01ccd2e3eaa5c991ac880991328c8f/uploads/2026/12/2026121979.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Quick answer: District Court, Thrissur (Thrissur District Court) has announced 4 vacancies for Office Attendant, LD Typist and other posts. Send the application form offline so that it reaches by 29 December 2026. Qualification: 8th pass, maximum age 62 years. Job location: Kerala. The notification PDF, application form, fee, salary and selection process are given below. Only persons who have retired from courts from similar or higher posts, and ",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-19T15:00:42.000Z"
+    },
+    {
+      "id": "rss-kssm-accounting-assistant-recruitment-2026-apply",
+      "slug": "kssm-accounting-assistant-recruitment-2026-apply-offline-freejobalert",
+      "title": "KSSM Accounting Assistant Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/77BEEA11",
+      "applicationStartDate": "2026-12-19",
+      "lastDateToApply": "2026-12-28",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://socialsecuritymission.gov.in/wp-content/uploads/2026/12/KSSM_WECARE_Accounting_Assistant_Notification.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Quick answer: Kerala Social Security Mission (KSSM) has announced 1 vacancy for Accounting Assistant ( We care Project). Send the application form offline so that it reaches by 28 December 2026. Qualification: Any Post Graduate, maximum age 40 years. Job location: Kerala. The notification PDF, application form, fee, salary and selection process are given below. Kerala Social Security Mission (KSSM), Thiruvananthapuram, has invited applications fo",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-19T15:10:43.000Z"
+    },
+    {
+      "id": "rss-bhagalpur-collectorate-recruitment-2026-apply-of",
+      "slug": "bhagalpur-collectorate-recruitment-2026-apply-offline-for-10-case-worker-security-guard-and-more",
+      "title": "Bhagalpur Collectorate Recruitment 2026 – Apply Offline for 10 Case Worker, Security Guard and More Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/0F75C021",
+      "applicationStartDate": "2026-12-19",
+      "lastDateToApply": "2027-01-08",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 10,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s3c52f1bd66cc19d05628bd8bf27af3ad6/uploads/2026/12/17976797968453.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Diploma Holders"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Quick answer: Collectorate, Bhagalpur - One Stop Centre (OSC), Bhagalpur (Bhagalpur Collectorate) has announced 10 vacancies for Case Worker and 1 other post. Send the application form offline so that it reaches by 8 January 2027. Qualification: Any Graduate, Diploma, Professional Degree, maximum age 42 years. Job location: Bihar. The notification PDF, application form, fee, salary and selection process are given below. Collectorate, Bhagalpur - ",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-19T15:11:01.000Z"
+    },
     {
       "id": "rss-jalgaon-district-police-patil-recruitment-2026-a",
       "slug": "jalgaon-district-police-patil-recruitment-2026-apply-online-for-24-posts-freejobalert",
@@ -3205,6 +3461,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-ecbac960",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 8,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 8 open jobs (95 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
+      "executedAt": "2026-12-19T15:25:15.840Z"
+    },
+    {
       "id": "sync-23531def",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -3508,8 +3777,8 @@
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-19T09:57:35.607Z",
-    "nextRunAt": "2026-12-19T10:57:43.079Z",
+    "lastRunAt": "2026-12-19T15:25:15.840Z",
+    "nextRunAt": "2026-12-19T16:25:21.724Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
