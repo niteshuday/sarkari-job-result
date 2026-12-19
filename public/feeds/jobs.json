@@ -1,15 +1,47 @@
 {
-  "generatedAt": "2026-12-19T19:32:12.957Z",
+  "generatedAt": "2026-12-19T22:48:15.929Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 98,
+    "jobs": 99,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 5
   },
   "expiredJobsCount": 5,
   "jobs": [
+    {
+      "id": "rss-lhmc-recruitment-2026-apply-offline-for-183-seni",
+      "slug": "lhmc-recruitment-2026-apply-offline-for-183-senior-resident-posts-freejobalert",
+      "title": "LHMC Recruitment 2026 – Apply Offline for 183 Senior Resident Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/24105CA1",
+      "applicationStartDate": "2026-12-19",
+      "lastDateToApply": "2027-01-05",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 183,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://lhmc-hosp.gov.in/WriteReadData/l892s/519182966868181081226.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Quick answer: Lady Hardinge Medical College & Smt. S K Hospital, New Delhi (LHMC) has announced 183 vacancies for Senior Resident. Send the application form offline so that it reaches by 5 January 2027. Qualification: BDS, DNB, MBBS, MS/MD, maximum age 50 years. Job location: Delhi. The notification PDF, application form, fee, salary and selection process are given below. Lady Hardinge Medical College & Smt. S K Hospital, New Delhi (LHMC) has inv",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-19T20:30:32.000Z"
+    },
     {
       "id": "rss-gmc-multi-purpose-assistant-recruitment-2026-app",
       "slug": "gmc-multi-purpose-assistant-recruitment-2026-apply-online-for-12-posts-freejobalert",
@@ -3557,6 +3589,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-c6b1c492",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 1,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 1 open jobs (99 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
+      "executedAt": "2026-12-19T22:48:09.293Z"
+    },
+    {
       "id": "sync-a4292475",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -3867,27 +3912,14 @@
       "status": "success",
       "summary": "Synced 4 feeds: added 2 open jobs (2 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
       "executedAt": "2026-12-13T06:47:04.435Z"
-    },
-    {
-      "id": "sync-4578cd5e",
-      "runType": "scheduled_cron",
-      "sourcesChecked": 4,
-      "jobsAdded": 0,
-      "admitCardsAdded": 1,
-      "resultsAdded": 1,
-      "answerKeysAdded": 1,
-      "expiredCleaned": 0,
-      "status": "success",
-      "summary": "Synced 4 feeds: added 0 open jobs (0 total open), 1 admit cards, 1 results, 1 answer keys; archived 0 expired.",
-      "executedAt": "2026-12-13T06:25:03.974Z"
     }
   ],
   "customFeedUrl": "https://raw.githubusercontent.com/niteshuday/sarkari-job-result/master/public/feeds/jobs.json",
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-19T19:32:07.420Z",
-    "nextRunAt": "2026-12-19T20:32:12.957Z",
+    "lastRunAt": "2026-12-19T22:48:09.293Z",
+    "nextRunAt": "2026-12-19T23:48:15.929Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
