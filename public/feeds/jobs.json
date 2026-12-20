@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-19T22:48:15.929Z",
+  "generatedAt": "2026-12-20T01:42:25.447Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 99,
+    "jobs": 98,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 5
   },
-  "expiredJobsCount": 5,
+  "expiredJobsCount": 6,
   "jobs": [
     {
       "id": "rss-lhmc-recruitment-2026-apply-offline-for-183-seni",
@@ -3109,38 +3109,6 @@
       "createdAt": "2026-12-11T20:07:47.000Z"
     },
     {
-      "id": "rss-chengalpattu-dhs-recruitment-2026-apply-offline-",
-      "slug": "chengalpattu-dhs-recruitment-2026-apply-offline-for-113-deo-lab-technician-and-more-posts-freejo",
-      "title": "Chengalpattu DHS Recruitment 2026 – Apply Offline for 113 DEO, Lab Technician and More Posts",
-      "departmentName": "FreeJobAlert Govt Jobs",
-      "advtNumber": "FEED/2026/8E6D9CB4",
-      "applicationStartDate": "2026-12-13",
-      "lastDateToApply": "2026-12-19",
-      "examDate": "As per Official Notice",
-      "salaryDetails": "As per Government Pay Matrix",
-      "totalVacancies": 113,
-      "jobLocation": "All India",
-      "state": "All India",
-      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s39778d5d219c5080b9a6a17bef029331c/uploads/2026/12/17971390065355.pdf",
-      "applyOnlineLink": "#",
-      "category": "State Government Jobs",
-      "qualifications": [
-        "State Government Jobs",
-        "Diploma Holders"
-      ],
-      "ageLimit": {
-        "minAge": 18,
-        "maxAge": 30,
-        "relaxationScSt": "5 Years",
-        "relaxationObc": "3 Years",
-        "relaxationPwd": "10 Years (As per Government Rules)"
-      },
-      "shortDescription": "District Health Society, Chengalpattu (Chengalpattu DHS) has released the notification for 113 vacancies across various posts. The recruitment drive includes DEO, Lab Technician, Pharmacist, Staff Nurse, and other positions. Eligible candidates can submit their offline applications from 10 December 2026 to 19 December 2026. Further details are available at chengalpattu.nic.in.",
-      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
-      "isTrending": false,
-      "createdAt": "2026-12-13T06:00:59.000Z"
-    },
-    {
       "id": "rss-tmc-hbch-varanasi-recruitment-2026-apply-online-",
       "slug": "tmc-hbch-varanasi-recruitment-2026-apply-online-for-2-senior-resident-fellowship-and-more-posts-",
       "title": "TMC HBCH Varanasi Recruitment 2026 – Apply Online for 2 Senior Resident, Fellowship and More Posts",
@@ -3589,6 +3557,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-8f0f5519",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 0,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 1,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 0 open jobs (98 total open), 0 admit cards, 0 results, 0 answer keys; archived 1 expired.",
+      "executedAt": "2026-12-20T01:42:20.852Z"
+    },
+    {
       "id": "sync-c6b1c492",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -3899,27 +3880,14 @@
       "status": "success",
       "summary": "Verified 4 feeds: all 2 open jobs, admit cards, results & answer keys are up to date.",
       "executedAt": "2026-12-13T06:53:56.224Z"
-    },
-    {
-      "id": "sync-86741902",
-      "runType": "scheduled_cron",
-      "sourcesChecked": 4,
-      "jobsAdded": 2,
-      "admitCardsAdded": 0,
-      "resultsAdded": 0,
-      "answerKeysAdded": 0,
-      "expiredCleaned": 0,
-      "status": "success",
-      "summary": "Synced 4 feeds: added 2 open jobs (2 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
-      "executedAt": "2026-12-13T06:47:04.435Z"
     }
   ],
   "customFeedUrl": "https://raw.githubusercontent.com/niteshuday/sarkari-job-result/master/public/feeds/jobs.json",
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-19T22:48:09.293Z",
-    "nextRunAt": "2026-12-19T23:48:15.929Z",
+    "lastRunAt": "2026-12-20T01:42:20.852Z",
+    "nextRunAt": "2026-12-20T02:42:25.447Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
