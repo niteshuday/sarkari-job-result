@@ -1,15 +1,47 @@
 {
-  "generatedAt": "2026-12-20T14:05:49.519Z",
+  "generatedAt": "2026-12-20T19:04:58.296Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 101,
+    "jobs": 102,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 5
   },
   "expiredJobsCount": 6,
   "jobs": [
+    {
+      "id": "rss-sub-divisional-magistrate-office-pachora-police-",
+      "slug": "sub-divisional-magistrate-office-pachora-police-patil-recruitment-2026-apply-online-for-35-posts",
+      "title": "Sub-Divisional Magistrate Office, Pachora Police Patil Recruitment 2026 – Apply Online for 35 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/D56018E2",
+      "applicationStartDate": "2026-12-20",
+      "lastDateToApply": "2027-01-04",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 35,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s3013d407166ec4fa56eb1e1f8cbe183b9/uploads/2026/12/17977796727513.pdf",
+      "applyOnlineLink": "#",
+      "category": "Police Jobs",
+      "qualifications": [
+        "Police Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Office of the Sub-Divisional Magistrate, Pachora Division, Pachora, District Jalgaon (Sub-Divisional Magistrate Office, Pachora), Maharashtra, has invited applications for 35 posts of Police Patil under Advt No. 02/2026. The online application is open from 21 December 2026 to 4 January 2027. Advt No. 02/2026 gives the full conditions for the post, including anything not covered in the tables on this page. Read it before applying. The download lin",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-20T16:10:42.000Z"
+    },
     {
       "id": "rss-nhm-uttarakhand-recruitment-2026-walkin-for-5-ca",
       "slug": "nhm-uttarakhand-recruitment-2026-walkin-for-5-cardiologist-radiologist-and-more-posts-freejobale",
@@ -3653,6 +3685,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-2ab0179b",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 1,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 1 open jobs (102 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
+      "executedAt": "2026-12-20T19:04:52.276Z"
+    },
+    {
       "id": "sync-2aab96f2",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -3963,27 +4008,14 @@
       "status": "success",
       "summary": "Synced 5 feeds: added 5 open jobs (8 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
       "executedAt": "2026-12-13T07:25:27.305Z"
-    },
-    {
-      "id": "sync-ab3a5a3e",
-      "runType": "scheduled_cron",
-      "sourcesChecked": 4,
-      "jobsAdded": 0,
-      "admitCardsAdded": 0,
-      "resultsAdded": 0,
-      "answerKeysAdded": 0,
-      "expiredCleaned": 0,
-      "status": "success",
-      "summary": "Verified 4 feeds: all 3 open jobs, admit cards, results & answer keys are up to date.",
-      "executedAt": "2026-12-13T07:02:35.345Z"
     }
   ],
   "customFeedUrl": "https://raw.githubusercontent.com/niteshuday/sarkari-job-result/master/public/feeds/jobs.json",
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-20T14:05:44.454Z",
-    "nextRunAt": "2026-12-20T15:05:49.519Z",
+    "lastRunAt": "2026-12-20T19:04:52.276Z",
+    "nextRunAt": "2026-12-20T20:04:58.296Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
