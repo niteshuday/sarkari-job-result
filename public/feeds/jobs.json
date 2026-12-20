@@ -1,15 +1,79 @@
 {
-  "generatedAt": "2026-12-20T07:39:04.803Z",
+  "generatedAt": "2026-12-20T14:05:49.519Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 99,
+    "jobs": 101,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 5
   },
   "expiredJobsCount": 6,
   "jobs": [
+    {
+      "id": "rss-nhm-uttarakhand-recruitment-2026-walkin-for-5-ca",
+      "slug": "nhm-uttarakhand-recruitment-2026-walkin-for-5-cardiologist-radiologist-and-more-posts-freejobale",
+      "title": "NHM Uttarakhand Recruitment 2026 – Walkin for 5 Cardiologist, Radiologist and More Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/B57CFAFA",
+      "applicationStartDate": "2026-12-20",
+      "lastDateToApply": "2027-01-06",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 5,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdnbbsr.s3waas.gov.in/s37993e11204b215b27694b6f139e34ce8/uploads/2026/12/202612201050840548.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Diploma Holders"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The interview for Super Specialists and Specialist Doctors under the National Health Mission, Department of Health, Uttarakhand is on 28 December 2026 (Monday) at 10:00 AM . The notice does not print the venue. The venue and the application procedure are to be checked on www.nhm.uk.gov.in or by phone at 9412080596. The posts are Cardiologist, Nephrologist, Urologist, Radiologist and Obs & Gynae. They are purely contractual under NHM, Uttarakhand.",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-20T08:51:15.000Z"
+    },
+    {
+      "id": "rss-sdo-ambajogai-revenue-servant-recruitment-2026-a",
+      "slug": "sdo-ambajogai-revenue-servant-recruitment-2026-apply-online-for-9-posts-freejobalert",
+      "title": "SDO Ambajogai Revenue Servant Recruitment 2026 – Apply Online for 9 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/1BAD45C1",
+      "applicationStartDate": "2026-12-20",
+      "lastDateToApply": "2026-12-31",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 9,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s353c3bce66e43be4f209556518c2fcb54/uploads/2026/12/17977565586105.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Sub-Divisional Officer Office, Ambajogai (SDO Ambajogai), Maharashtra, has invited applications for 9 posts of Revenue Servant (Kotwal) under Advt No. 02/2026. The online application is open from 21 December 2026 to 31 December 2026. Advt No. 02/2026 gives the full conditions for the post, including anything not covered in the tables on this page. Read it before applying. The download link is in the Important Links table below. Save this job and ",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-20T09:30:40.000Z"
+    },
     {
       "id": "rss-ncpcr-recruitment-2026-apply-offline-for-6-young",
       "slug": "ncpcr-recruitment-2026-apply-offline-for-6-young-professional-junior-consultant-and-more-posts-f",
@@ -3589,6 +3653,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-2aab96f2",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 2,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 2 open jobs (101 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
+      "executedAt": "2026-12-20T14:05:44.454Z"
+    },
+    {
       "id": "sync-04554898",
       "runType": "scheduled_cron",
       "sourcesChecked": 5,
@@ -3899,27 +3976,14 @@
       "status": "success",
       "summary": "Verified 4 feeds: all 3 open jobs, admit cards, results & answer keys are up to date.",
       "executedAt": "2026-12-13T07:02:35.345Z"
-    },
-    {
-      "id": "sync-c49336c2",
-      "runType": "scheduled_cron",
-      "sourcesChecked": 4,
-      "jobsAdded": 1,
-      "admitCardsAdded": 0,
-      "resultsAdded": 0,
-      "answerKeysAdded": 0,
-      "expiredCleaned": 0,
-      "status": "success",
-      "summary": "Synced 4 feeds: added 1 open jobs (3 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
-      "executedAt": "2026-12-13T06:57:41.208Z"
     }
   ],
   "customFeedUrl": "https://raw.githubusercontent.com/niteshuday/sarkari-job-result/master/public/feeds/jobs.json",
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-20T07:38:41.445Z",
-    "nextRunAt": "2026-12-20T08:39:04.803Z",
+    "lastRunAt": "2026-12-20T14:05:44.454Z",
+    "nextRunAt": "2026-12-20T15:05:49.519Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
