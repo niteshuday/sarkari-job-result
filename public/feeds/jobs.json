@@ -1,15 +1,271 @@
 {
-  "generatedAt": "2026-12-21T12:37:52.162Z",
+  "generatedAt": "2026-12-21T21:28:01.587Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 104,
+    "jobs": 112,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 5
   },
   "expiredJobsCount": 8,
   "jobs": [
+    {
+      "id": "rss-district-commissioner-office-south-salmara-manka",
+      "slug": "district-commissioner-office-south-salmara-mankachar-recruitment-2026-apply-offline-for-19-assis",
+      "title": "District Commissioner Office, South Salmara Mankachar Recruitment 2026 – Apply Offline for 19 Assistant cum DEO-DCPU and More Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/A811805A",
+      "applicationStartDate": "2026-12-21",
+      "lastDateToApply": "2027-01-11",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 19,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://southsalmaramankachar.assam.gov.in/sites/default/files/public_utility/Adobe%20Scan%2021%20Dec%202026%20(1)_compressed.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Diploma Holders"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Office of the District Commissioner, South Salmara Mankachar District, Hatsingimari (District Commissioner Office, South Salmara Mankachar), Assam, has invited applications for 19 posts in 13 roles under Advt No. SCPS(R) 44/2026-27/28. The posts include Counsellor, Social Worker, Accountant, Data Analyst and 9 more. Applications are to be sent offline and must reach the organisation by 11 January 2027. The official notification does not specify t",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-21T16:00:50.000Z"
+    },
+    {
+      "id": "rss-asbb-computer-programmer-recruitment-2026-apply-",
+      "slug": "asbb-computer-programmer-recruitment-2026-apply-offline-freejobalert",
+      "title": "ASBB Computer Programmer Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/E6500F37",
+      "applicationStartDate": "2026-12-21",
+      "lastDateToApply": "2027-01-01",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://www.asbb.gov.in/pdf/whats_new/171226/Short%20Notice%20Inviting%20Applications-%20Computer%20Programmer_17_12_2026.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The official notification does not specify the application fee. Candidates should check the official notification for the full eligibility details of the post. Save this job and get a last-date reminder plus admit card & result alerts by email - free. ASBB has announced one (1) Computer Programmer post for contractual engagement. Dhisha is a junior government jobs content researcher with more than 8 months of experience researching recruitment no",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-21T16:10:22.000Z"
+    },
+    {
+      "id": "rss-kanniyakumari-district-child-protection-unit-cas",
+      "slug": "kanniyakumari-district-child-protection-unit-case-worker-recruitment-2026-apply-offline-freejoba",
+      "title": "Kanniyakumari District Child Protection Unit Case Worker Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/17066D82",
+      "applicationStartDate": "2026-12-21",
+      "lastDateToApply": "2026-12-24",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s38fe0093bb30d6f8c31474bd0764e6ac0/uploads/2026/12/17978542302950.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The District Child Protection Unit, Kanniyakumari District (Department of Children Welfare and Special Services) is filling 1 Case Worker post at the district children's help centre on a purely temporary contract basis, at a monthly consolidated pay of Rs. 18000/-. Eligible persons from Kanniyakumari district must send the application with a passport size photograph by post so that it reaches Nagercoil by 5.30 PM on 5 January 2027. The official n",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-21T16:20:25.000Z"
+    },
+    {
+      "id": "rss-bmc-recruitment-2026-apply-offline-for-5-medical",
+      "slug": "bmc-recruitment-2026-apply-offline-for-5-medical-officer-specialist-medical-consultant-posts-fre",
+      "title": "BMC Recruitment 2026 – Apply Offline for 5 Medical Officer, Specialist Medical Consultant Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/2900EB23",
+      "applicationStartDate": "2026-12-21",
+      "lastDateToApply": "2027-01-04",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 5,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://www.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Chief%20Personnel%20Officer/Recruitment%20Notice/NewwAdd_BIO%20DATA%202_merged.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Brihanmumbai Municipal Corporation (BMC), Maharashtra, has invited applications for 5 posts in 2 roles under Advt No. HO/9143/Ksharus(VA). The posts include Medical Officer, Specialist Medical Consultant (SMC) - Paediatrician. Applications are to be sent offline and must reach the organisation by 4 January 2027. Advt No. HO/9143/Ksharus(VA) gives the full conditions for each post, including anything not covered in the tables on this page. Read it",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-21T17:00:30.000Z"
+    },
+    {
+      "id": "rss-nhm-krishna-district-asha-recruitment-2026-apply",
+      "slug": "nhm-krishna-district-asha-recruitment-2026-apply-offline-for-28-posts-freejobalert",
+      "title": "NHM Krishna District ASHA Recruitment 2026 – Apply Offline for 28 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/53C54F08",
+      "applicationStartDate": "2026-12-21",
+      "lastDateToApply": "2027-01-23",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 28,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s3c399862d3b9d6b76c8436e924a68c45b/uploads/2026/12/17978521569487.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The District Health Society, Krishna District (District Medical & Health Officer, Krishna District, Machilipatnam) will fill 28 ASHA posts (Rural – 26 and Urban – 2), open to women only, under notification Rc.No: 6/ASHA/2026 dated 21.12.2026. Applications are called from eligible candidates in the Swarna Gramam and Swarna Ward secretariats and must be received by 24.12.2026, 5.00 PM. The Commissioner of Health & Family Welfare and Mission Directo",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-21T17:11:02.000Z"
+    },
+    {
+      "id": "rss-rgi-stenographer-grade-i-recruitment-2026-apply-",
+      "slug": "rgi-stenographer-grade-i-recruitment-2026-apply-offline-for-23-posts-freejobalert",
+      "title": "RGI Stenographer Grade I Recruitment 2026 – Apply Offline for 23 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/6A0C8799",
+      "applicationStartDate": "2026-12-21",
+      "lastDateToApply": "2027-01-01",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 23,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://censusindia.gov.in/nada/index.php/catalog/47184/download/51432/Vacancy_102.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The Office of the Registrar General of India (RGI), Ministry of Home Affairs, is filling 23 posts of Stenographer Grade-I on deputation / absorption basis in its New Delhi office and in the Directorates of Census Operations (DCOs) in all capital cities / UTs of India. Applications in duplicate in the Annexure-II proforma must be forwarded through proper channel to The Under Secretary, Admin.V Section, Office of RGI, Janganana Bhawan, 2/A, Man Sin",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-21T17:11:26.000Z"
+    },
+    {
+      "id": "rss-dhfws-recruitment-2026-apply-online-for-8-pharma",
+      "slug": "dhfws-recruitment-2026-apply-online-for-8-pharmacist-laboratory-technician-and-more-posts-freejo",
+      "title": "DHFWS Recruitment 2026 – Apply Online for 8 Pharmacist, Laboratory Technician and More Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/4B99A871",
+      "applicationStartDate": "2026-12-21",
+      "lastDateToApply": "2027-01-06",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 8,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://hr.wbhealth.gov.in/Files/Recruitment_NACP_December_2026.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Diploma Holders"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "District Health & Family Welfare Samiti, Howrah (DHFWS), West Bengal, has invited applications for 8 posts in 5 roles under Advt No. DHFWS/HOW/2658. The posts include Medical Officer (ART under NACP), Counsellor (ART under NACP), Pharmacist (ART under NACP), Data Manager (ART under NACP) and 1 more. The online application is open from 22 December 2026 to 6 January 2027. Advt No. DHFWS/HOW/2658 gives the full conditions for each post, including an",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-21T19:30:25.000Z"
+    },
+    {
+      "id": "rss-dhfws-howrah-recruitment-2026-apply-online-for-1",
+      "slug": "dhfws-howrah-recruitment-2026-apply-online-for-10-ayush-doctor-multipurpose-worker-posts-freejob",
+      "title": "DHFWS Howrah Recruitment 2026 – Apply Online for 10 Ayush Doctor, Multipurpose Worker Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/F06E1CE8",
+      "applicationStartDate": "2026-12-21",
+      "lastDateToApply": "2027-01-06",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 10,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://hr.wbhealth.gov.in/Files/Recruitment_AYUSH_December_2026.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Diploma Holders"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "District Health & Family Welfare Samiti, Howrah (DHFWS Howrah), West Bengal, has invited applications for 10 posts in 3 roles under Advt No. DHFWS/HOW/2659. The posts include AYUSH Doctor (Homoeopathy), AYUSH Doctor (Ayurveda), Multipurpose Worker (MPW). The online application is open from 22 December 2026 to 6 January 2027. Advt No. DHFWS/HOW/2659 gives the full conditions for each post, including anything not covered in the tables on this page.",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-21T19:30:37.000Z"
+    },
     {
       "id": "rss-gsstfdcl-multi-tasking-staff-recruitment-2026-ap",
       "slug": "gsstfdcl-multi-tasking-staff-recruitment-2026-apply-offline-freejobalert",
@@ -3749,6 +4005,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-3c558a16",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 8,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 8 open jobs (112 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
+      "executedAt": "2026-12-21T21:27:54.292Z"
+    },
+    {
       "id": "sync-e1bd5214",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -4059,27 +4328,14 @@
       "status": "success",
       "summary": "Synced 6 feeds: added 7 open jobs (35 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
       "executedAt": "2026-12-16T13:20:09.435Z"
-    },
-    {
-      "id": "sync-e7f632e3",
-      "runType": "scheduled_cron",
-      "sourcesChecked": 6,
-      "jobsAdded": 8,
-      "admitCardsAdded": 0,
-      "resultsAdded": 0,
-      "answerKeysAdded": 0,
-      "expiredCleaned": 0,
-      "status": "success",
-      "summary": "Synced 6 feeds: added 8 open jobs (28 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
-      "executedAt": "2026-12-16T02:09:52.500Z"
     }
   ],
   "customFeedUrl": "https://raw.githubusercontent.com/niteshuday/sarkari-job-result/master/public/feeds/jobs.json",
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-21T12:37:48.497Z",
-    "nextRunAt": "2026-12-21T13:37:52.162Z",
+    "lastRunAt": "2026-12-21T21:27:54.292Z",
+    "nextRunAt": "2026-12-21T22:28:01.587Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
