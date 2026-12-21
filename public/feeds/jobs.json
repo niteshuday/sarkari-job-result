@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-20T23:05:29.322Z",
+  "generatedAt": "2026-12-21T04:08:59.265Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 102,
+    "jobs": 100,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 5
   },
-  "expiredJobsCount": 6,
+  "expiredJobsCount": 8,
   "jobs": [
     {
       "id": "rss-sub-divisional-magistrate-office-pachora-police-",
@@ -1069,38 +1069,6 @@
       "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
       "isTrending": false,
       "createdAt": "2026-12-18T13:22:14.000Z"
-    },
-    {
-      "id": "rss-rofpcl-chief-executive-officer-recruitment-2026-",
-      "slug": "rofpcl-chief-executive-officer-recruitment-2026-apply-offline-freejobalert",
-      "title": "ROFPCL Chief Executive Officer Recruitment 2026 – Apply Offline",
-      "departmentName": "FreeJobAlert Govt Jobs",
-      "advtNumber": "FEED/2026/F1F48C40",
-      "applicationStartDate": "2026-12-18",
-      "lastDateToApply": "2026-12-20",
-      "examDate": "As per Official Notice",
-      "salaryDetails": "As per Government Pay Matrix",
-      "totalVacancies": 1,
-      "jobLocation": "All India",
-      "state": "All India",
-      "officialNotificationPdf": "https://sambalpur.odisha.gov.in/sites/default/files/2026-12/RENGALI%20FPO%20CEO%20advertisement.pdf",
-      "applyOnlineLink": "#",
-      "category": "State Government Jobs",
-      "qualifications": [
-        "State Government Jobs",
-        "Graduates"
-      ],
-      "ageLimit": {
-        "minAge": 18,
-        "maxAge": 30,
-        "relaxationScSt": "5 Years",
-        "relaxationObc": "3 Years",
-        "relaxationPwd": "10 Years (As per Government Rules)"
-      },
-      "shortDescription": "Rengali Ormas Farmers Producer Company Limited (ROFPCL), Sambalpur, Odisha, invites applications for 1 post of Chief Executive Officer (CEO) on contractual engagement at Rs. 20,000 a month (consolidated). Applicants need 1+ year of experience working for farmers at grassroot level and must be aged a maximum of 40 years. Applications go by Registered Post to the Block Development Officer, Rengali Block, and must be received by 20 December 2026 up ",
-      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
-      "isTrending": false,
-      "createdAt": "2026-12-18T13:30:53.000Z"
     },
     {
       "id": "rss-anh-recruitment-2026-walk-in-for-3-senior-reside",
@@ -3067,38 +3035,6 @@
       "createdAt": "2026-12-13T07:50:34.000Z"
     },
     {
-      "id": "rss-drsc-karimnagar-district-road-safety-coordinator",
-      "slug": "drsc-karimnagar-district-road-safety-coordinator-recruitment-2026-apply-offline-freejobalert",
-      "title": "DRSC Karimnagar District Road Safety Coordinator Recruitment 2026 – Apply Offline",
-      "departmentName": "FreeJobAlert Govt Jobs",
-      "advtNumber": "FEED/2026/189880E8",
-      "applicationStartDate": "2026-12-13",
-      "lastDateToApply": "2026-12-20",
-      "examDate": "As per Official Notice",
-      "salaryDetails": "As per Government Pay Matrix",
-      "totalVacancies": 0,
-      "jobLocation": "All India",
-      "state": "All India",
-      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s372b32a1f754ba1c09b3695e0cb6cde7f/uploads/2026/12/17970886178083.pdf",
-      "applyOnlineLink": "#",
-      "category": "State Government Jobs",
-      "qualifications": [
-        "State Government Jobs",
-        "Engineers"
-      ],
-      "ageLimit": {
-        "minAge": 18,
-        "maxAge": 30,
-        "relaxationScSt": "5 Years",
-        "relaxationObc": "3 Years",
-        "relaxationPwd": "10 Years (As per Government Rules)"
-      },
-      "shortDescription": "The District Road Safety Coordinator post in Karimnagar district is a one-year contract engagement for B.E./B.Tech holders in Civil or Mechanical Engineering. Applications go to the Office of the District Transport Officer, Timmapur, Karimnagar, in person or by Registered Post or Speed Post. The last date printed for submission is 20 December 2026. Submit the filled application with enclosures at the District Transport Officer's office in Timmapu",
-      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
-      "isTrending": false,
-      "createdAt": "2026-12-13T08:30:39.000Z"
-    },
-    {
       "id": "rss-biada-recruitment-2026-apply-online-for-14-gener",
       "slug": "biada-recruitment-2026-apply-online-for-14-general-manager-deputy-general-manager-posts-freejoba",
       "title": "BIADA Recruitment 2026 – Apply Online for 14 General Manager, Deputy General Manager Posts",
@@ -3685,6 +3621,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-eb6fb1ce",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 3,
+      "jobsAdded": 0,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 2,
+      "status": "success",
+      "summary": "Synced 3 feeds: added 0 open jobs (100 total open), 0 admit cards, 0 results, 0 answer keys; archived 2 expired.",
+      "executedAt": "2026-12-21T04:08:47.819Z"
+    },
+    {
       "id": "sync-d013cba5",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -3995,27 +3944,14 @@
       "status": "success",
       "summary": "Synced 6 feeds: added 9 open jobs (20 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
       "executedAt": "2026-12-15T01:18:44.070Z"
-    },
-    {
-      "id": "sync-7abb2c28",
-      "runType": "scheduled_cron",
-      "sourcesChecked": 6,
-      "jobsAdded": 3,
-      "admitCardsAdded": 0,
-      "resultsAdded": 0,
-      "answerKeysAdded": 0,
-      "expiredCleaned": 0,
-      "status": "success",
-      "summary": "Synced 6 feeds: added 3 open jobs (11 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
-      "executedAt": "2026-12-14T03:40:06.290Z"
     }
   ],
   "customFeedUrl": "https://raw.githubusercontent.com/niteshuday/sarkari-job-result/master/public/feeds/jobs.json",
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-20T23:05:24.273Z",
-    "nextRunAt": "2026-12-21T00:05:29.322Z",
+    "lastRunAt": "2026-12-21T04:08:47.819Z",
+    "nextRunAt": "2026-12-21T05:08:59.265Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
