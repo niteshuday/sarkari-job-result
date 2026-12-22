@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T18:48:10.085Z",
+  "generatedAt": "2026-12-22T23:40:52.193Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
@@ -4290,6 +4290,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-837a5b16",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 0,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Verified 6 feeds: all 121 open jobs, admit cards, results & answer keys are up to date.",
+      "executedAt": "2026-12-22T23:40:44.872Z"
+    },
+    {
       "id": "sync-5be72a14",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -4600,27 +4613,14 @@
       "status": "success",
       "summary": "Synced 6 feeds: added 5 open jobs (48 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
       "executedAt": "2026-12-17T10:47:21.418Z"
-    },
-    {
-      "id": "sync-fd70944e",
-      "runType": "scheduled_cron",
-      "sourcesChecked": 3,
-      "jobsAdded": 3,
-      "admitCardsAdded": 0,
-      "resultsAdded": 0,
-      "answerKeysAdded": 0,
-      "expiredCleaned": 2,
-      "status": "success",
-      "summary": "Synced 3 feeds: added 3 open jobs (43 total open), 0 admit cards, 0 results, 0 answer keys; archived 2 expired.",
-      "executedAt": "2026-12-17T03:02:00.436Z"
     }
   ],
   "customFeedUrl": "https://raw.githubusercontent.com/niteshuday/sarkari-job-result/master/public/feeds/jobs.json",
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-22T18:48:02.775Z",
-    "nextRunAt": "2026-12-22T19:48:10.085Z",
+    "lastRunAt": "2026-12-22T23:40:44.872Z",
+    "nextRunAt": "2026-12-23T00:40:52.193Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
