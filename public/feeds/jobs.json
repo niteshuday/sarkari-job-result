@@ -1,15 +1,240 @@
 {
-  "generatedAt": "2026-12-22T11:00:32.614Z",
+  "generatedAt": "2026-12-22T18:48:10.085Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 114,
+    "jobs": 121,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 5
   },
   "expiredJobsCount": 11,
   "jobs": [
+    {
+      "id": "rss-dlsa-baghpat-para-legal-volunteer-recruitment-20",
+      "slug": "dlsa-baghpat-para-legal-volunteer-recruitment-2026-apply-offline-for-25-posts-freejobalert",
+      "title": "DLSA Baghpat Para-Legal Volunteer Recruitment 2026 – Apply Offline for 25 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/977EDED2",
+      "applicationStartDate": "2026-12-22",
+      "lastDateToApply": "2027-01-07",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 25,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdnbbsr.s3waas.gov.in/s3ec054cf33e18ede11b79827bc78b7f20/uploads/2026/12/2026122231.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The District Legal Services Authority (Zila Vidhik Seva Pradhikaran), Baghpat is inviting applications for 25 Para-Legal Volunteers (Paravidhik Swayamsevak) to work at the district headquarters and tehsil level. Applications in the prescribed form must be received at the office of the District Legal Services Authority, Baghpat, by post or in person, by 4:00 PM on 7 January 2027 . The notice states that this is not a government post; selection is ",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-22T15:40:26.000Z"
+    },
+    {
+      "id": "rss-dlsa-banka-para-legal-volunteer-recruitment-2026",
+      "slug": "dlsa-banka-para-legal-volunteer-recruitment-2026-apply-offline-for-100-posts-freejobalert",
+      "title": "DLSA Banka Para Legal Volunteer Recruitment 2026 – Apply Offline for 100 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/7390A6B8",
+      "applicationStartDate": "2026-12-22",
+      "lastDateToApply": "2027-01-20",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 100,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdnbbsr.s3waas.gov.in/s3ec059627c45df543c816a3ddf2d8ea68/uploads/2026/12/2026122214.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The District Legal Services Authority (DLSA), Banka (Jila Vidhik Seva Pradhikar, Banka) is selecting 100 Para Legal Volunteers (PLVs). The volunteers will be chosen panchayat-wise from all areas of the district. The honorarium is Rs. 750 per day, paid only for specific days of assigned work. The qualification is Matric and advocates cannot apply. Selection is not an appointment to any government post: the notice calls it voluntary service work. A",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-22T15:40:43.000Z"
+    },
+    {
+      "id": "rss-nhm-sindhudurg-recruitment-2026-apply-offline-fo",
+      "slug": "nhm-sindhudurg-recruitment-2026-apply-offline-for-21-store-keeper-clerk-medical-officer-and-more",
+      "title": "NHM Sindhudurg Recruitment 2026 – Apply Offline for 21 Store Keeper / Clerk, Medical Officer and More Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/7724DA1B",
+      "applicationStartDate": "2026-12-22",
+      "lastDateToApply": "2027-01-05",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 21,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s3fae0b27c451c728867a567e8c1bb4e53/uploads/2026/12/17979403155830.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Diploma Holders",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "National Ayush Mission – Sindhudurg District Integrated Ayush Hospital (Sindhudurg District Integrated Health & Family Welfare Society, National Health Mission Sindhudurg) (NHM Sindhudurg), Sindhudurgnagari, Maharashtra, has invited applications for 21 posts in 14 roles. The posts include Medical Officer, Resident Medical Officer, Accounts Officer, Assistant Matron and 10 more. Applications are to be sent offline and must reach the organisation b",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-22T15:50:35.000Z"
+    },
+    {
+      "id": "rss-cuddalore-forest-division-recruitment-2026-apply",
+      "slug": "cuddalore-forest-division-recruitment-2026-apply-online-for-interns-naturalists-posts-freejobale",
+      "title": "Cuddalore Forest Division Recruitment 2026 – Apply Online for Interns / Naturalists Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/039BEEA0",
+      "applicationStartDate": "2026-12-22",
+      "lastDateToApply": "2026-12-28",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s3a96b65a721e561e1e3de768ac819ffbb/uploads/2026/12/17979441385424.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Cuddalore Forest Division, Cuddalore District, Tamil Nadu, has invited applications for the post of Interns / Naturalists. Applications go by email to [email protected] and must be sent by 28 December 2026. The official notification does not specify the application fee. The official notification gives the full conditions for the post, including anything not covered in the tables on this page. Read it before applying. The download link is in the I",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-22T15:50:52.000Z"
+    },
+    {
+      "id": "rss-janpad-panchayat-narayanpur-employment-assistant",
+      "slug": "janpad-panchayat-narayanpur-employment-assistant-recruitment-2026-apply-offline-for-37-posts-fre",
+      "title": "Janpad Panchayat Narayanpur Employment Assistant Recruitment 2026 – Apply Offline for 37 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/09297A8B",
+      "applicationStartDate": "2026-12-22",
+      "lastDateToApply": "2027-01-05",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 37,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s32afe4567e1bf64d32a5527244d104cea/uploads/2026/12/17979507039660.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Janpad Panchayat Narayanpur, District Narayanpur (Chhattisgarh) has invited applications for 37 posts of Employment Assistant under Advt No. 2011/ज0पं0/स्था/2026. Applications are to be sent offline and must reach the organisation by 5 January 2027. The official notification does not specify the application fee. Advt No. 2011/ज0पं0/स्था/2026 gives the full conditions for the post, including anything not covered in the tables on this page. Read it",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-22T15:51:03.000Z"
+    },
+    {
+      "id": "rss-pngrb-recruitment-2026-apply-offline-for-4-priva",
+      "slug": "pngrb-recruitment-2026-apply-offline-for-4-private-secretary-group-and-more-posts-freejobalert",
+      "title": "PNGRB Recruitment 2026 – Apply Offline for 4 Private Secretary, Group and More Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/34188081",
+      "applicationStartDate": "2026-12-22",
+      "lastDateToApply": "2027-01-05",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 4,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://pngrb.gov.in/pdf/public-notice/20261222_PN_PS_PA.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Petroleum and Natural Gas Regulatory Board (PNGRB), New Delhi, Delhi, has invited applications for 4 posts in 4 roles under Advt No. PNGRB/Admin/12-HR (04)/2026 (E-6648). The posts include Private Secretary (PS), Group 'B', Personal Assistant (PA), Group 'B', Assistant-cum-Data Entry Operator (Assistant-cum-DEO), Group 'C', Senior Secretariate Assistant (SSA), Group 'C'. Applications are to be sent offline and must reach the organisation by 5 Jan",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-22T16:20:46.000Z"
+    },
+    {
+      "id": "rss-lbsnaa-administrative-officer-recruitment-2026-a",
+      "slug": "lbsnaa-administrative-officer-recruitment-2026-apply-offline-freejobalert",
+      "title": "LBSNAA Administrative Officer Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/0F01B321",
+      "applicationStartDate": "2026-12-22",
+      "lastDateToApply": "2027-02-20",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://www.lbsnaa.gov.in/storage/uploads/vacancy/nIO2CbG8UI07ubNyR8wCyxhaGgc4iUQQ5CZKmPgD.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Lal Bahadur Shastri National Academy of Administration (LBSNAA), Mussoorie, Uttarakhand, has invited applications for the post of Administrative Officer (Accounts) under Advt No. A-12011/45/2012-ADM. Applications are to be sent offline and must reach the organisation by 20 February 2027. The official notification does not specify the application fee. Advt No. A-12011/45/2012-ADM gives the full conditions for the post, including anything not cover",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-22T17:40:38.000Z"
+    },
     {
       "id": "rss-kea-recruitment-2026-apply-online-for-12-junior-",
       "slug": "kea-recruitment-2026-apply-online-for-12-junior-engineer-posts-freejobalert",
@@ -4065,6 +4290,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-5be72a14",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 7,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 7 open jobs (121 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
+      "executedAt": "2026-12-22T18:48:02.775Z"
+    },
+    {
       "id": "sync-d35302bc",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -4375,27 +4613,14 @@
       "status": "success",
       "summary": "Synced 3 feeds: added 3 open jobs (43 total open), 0 admit cards, 0 results, 0 answer keys; archived 2 expired.",
       "executedAt": "2026-12-17T03:02:00.436Z"
-    },
-    {
-      "id": "sync-ccde242b",
-      "runType": "scheduled_cron",
-      "sourcesChecked": 6,
-      "jobsAdded": 7,
-      "admitCardsAdded": 0,
-      "resultsAdded": 0,
-      "answerKeysAdded": 0,
-      "expiredCleaned": 0,
-      "status": "success",
-      "summary": "Synced 6 feeds: added 7 open jobs (42 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
-      "executedAt": "2026-12-16T22:04:09.215Z"
     }
   ],
   "customFeedUrl": "https://raw.githubusercontent.com/niteshuday/sarkari-job-result/master/public/feeds/jobs.json",
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-22T11:00:26.325Z",
-    "nextRunAt": "2026-12-22T12:00:32.614Z",
+    "lastRunAt": "2026-12-22T18:48:02.775Z",
+    "nextRunAt": "2026-12-22T19:48:10.085Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
