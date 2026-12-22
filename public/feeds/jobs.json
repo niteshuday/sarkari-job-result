@@ -1,15 +1,143 @@
 {
-  "generatedAt": "2026-12-22T03:01:57.355Z",
+  "generatedAt": "2026-12-22T11:00:32.614Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 110,
+    "jobs": 114,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 5
   },
   "expiredJobsCount": 11,
   "jobs": [
+    {
+      "id": "rss-kea-recruitment-2026-apply-online-for-12-junior-",
+      "slug": "kea-recruitment-2026-apply-online-for-12-junior-engineer-posts-freejobalert",
+      "title": "KEA Recruitment 2026 – Apply Online for 12 Junior Engineer Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/BC551E91",
+      "applicationStartDate": "2026-12-22",
+      "lastDateToApply": "2027-01-19",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cetonline.karnataka.gov.in/keawebentry456/jeelerpc2026/rpc22122026kannada.pdf",
+      "applyOnlineLink": "https://cetonline.karnataka.gov.in/kea/",
+      "category": "Engineers",
+      "qualifications": [
+        "Engineers",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Diploma holders in Electrical Engineering can apply online for 12 Junior Engineer (Electrical) (Kiriya Abhiyantararu (Vidyut)) posts – 9 in the Public Works Department, 2 in Karnataka State Minerals Corporation Limited and 1 in Karnataka Housing Board – through the Karnataka Examinations Authority (Karnataka Pariksha Pradhikara), Bengaluru. These are Group-C direct recruitment posts in the residual parent cadre under the Karnataka Civil Services ",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-22T10:00:43.000Z"
+    },
+    {
+      "id": "rss-women-and-child-development-department-jashpur-d",
+      "slug": "women-and-child-development-department-jashpur-district-co-ordinator-recruitment-2026-apply-offl",
+      "title": "Women and Child Development Department, Jashpur District Co-ordinator Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/25D557C7",
+      "applicationStartDate": "2026-12-22",
+      "lastDateToApply": "2027-01-08",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 2,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s385fc37b18c57097425b52fc7afbb6969/uploads/2026/12/17979310918502.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Office of the Collector District Jashpur, Chhattisgarh (Women and Child Development Department, Jashpur) has invited applications for 2 posts of District Co-ordinator under Advt No. 1189/मबावि/स्था./2026-27. Applications are to be sent offline and must reach the organisation by 8 January 2027. The official notification does not specify the application fee. Advt No. 1189/मबावि/स्था./2026-27 gives the full conditions for the post, including anythin",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-22T10:10:34.000Z"
+    },
+    {
+      "id": "rss-tehsil-office-sengaon-mahsul-sevak-recruitment-2",
+      "slug": "tehsil-office-sengaon-mahsul-sevak-recruitment-2026-apply-online-freejobalert",
+      "title": "Tehsil Office, Sengaon Mahsul Sevak Recruitment 2026 – Apply Online",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/73EA57FA",
+      "applicationStartDate": "2026-12-22",
+      "lastDateToApply": "2026-12-31",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s306409663226af2f3114485aa4e0a23b4/uploads/2026/12/17975961991713.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Tahsil Office (Tahsil Karyalaya), Sengaon in Hingoli district, Maharashtra, is filling 6 temporary posts of Revenue Servant, Mahsul Sevak (Kotwal), on its establishment. These are honorarium posts. Candidates must have passed at least the 4th standard, be able to read and write Marathi, be permanent residents of the concerned taluka, and be 18 to 40+1 years old on 31 December 2026. Applications are accepted only online at kotwalh.recruitonline.in",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-22T10:20:19.000Z"
+    },
+    {
+      "id": "rss-iocl-director-recruitment-2026-apply-online-free",
+      "slug": "iocl-director-recruitment-2026-apply-online-freejobalert",
+      "title": "IOCL Director Recruitment 2026 – Apply Online",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/AAA0F15C",
+      "applicationStartDate": "2026-12-22",
+      "lastDateToApply": "2027-01-07",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://mopng.gov.in/mopng-media/whats-new/c09159d9-ff8b-40d6-ba59-e15115648563.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The Public Enterprises Selection Board (PESB), Department of Personnel & Training, Government of India, has invited online applications for the board-level post of Director (Marketing) in Indian Oil Corporation Limited (IOCL), a Schedule 'A' CPSE, in the pay scale of Rs. 180000 – 340000 (IDA), under Advertisement No. 133/2026. Only applicants employed in a regular capacity in a CPSE, Central Government Group 'A' service, Armed Forces, Public Sect",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-22T10:21:16.000Z"
+    },
     {
       "id": "rss-kea-recruitment-2026-apply-online-for-13-kannada",
       "slug": "kea-recruitment-2026-apply-online-for-13-kannada-teacher-english-teacher-and-more-posts-freejoba",
@@ -3937,6 +4065,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-d35302bc",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 4,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 4 open jobs (114 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
+      "executedAt": "2026-12-22T11:00:26.325Z"
+    },
+    {
       "id": "sync-f710ba5e",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -4247,27 +4388,14 @@
       "status": "success",
       "summary": "Synced 6 feeds: added 7 open jobs (42 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
       "executedAt": "2026-12-16T22:04:09.215Z"
-    },
-    {
-      "id": "sync-1173fbc8",
-      "runType": "scheduled_cron",
-      "sourcesChecked": 6,
-      "jobsAdded": 0,
-      "admitCardsAdded": 0,
-      "resultsAdded": 0,
-      "answerKeysAdded": 0,
-      "expiredCleaned": 0,
-      "status": "success",
-      "summary": "Verified 6 feeds: all 35 open jobs, admit cards, results & answer keys are up to date.",
-      "executedAt": "2026-12-16T13:28:36.237Z"
     }
   ],
   "customFeedUrl": "https://raw.githubusercontent.com/niteshuday/sarkari-job-result/master/public/feeds/jobs.json",
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-22T03:01:50.567Z",
-    "nextRunAt": "2026-12-22T04:01:57.355Z",
+    "lastRunAt": "2026-12-22T11:00:26.325Z",
+    "nextRunAt": "2026-12-22T12:00:32.614Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
