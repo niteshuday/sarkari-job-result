@@ -1,15 +1,111 @@
 {
-  "generatedAt": "2026-12-22T23:40:52.193Z",
+  "generatedAt": "2026-12-23T04:55:33.734Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 121,
+    "jobs": 122,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 5
   },
-  "expiredJobsCount": 11,
+  "expiredJobsCount": 13,
   "jobs": [
+    {
+      "id": "rss-nabard-grade-a-recruitment-2026-notification-out",
+      "slug": "nabard-grade-a-recruitment-2026-notification-out-apply-online-for-158-assistant-manager-posts-fr",
+      "title": "NABARD Grade A Recruitment 2026 Notification Out - Apply Online for 158 Assistant Manager Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/BEB67848",
+      "applicationStartDate": "2026-12-23",
+      "lastDateToApply": "2027-01-11",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "#",
+      "applyOnlineLink": "https://ibpsreg.ibps.in/nabrdamdec26/",
+      "category": "Banking Jobs",
+      "qualifications": [
+        "Banking Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The National Bank for Agriculture and Rural Development (NABARD) has released the NABARD Grade A Recruitment 2026 notification for 158 Assistant Manager posts in Rural Development Banking Service (RDBS), Rajbhasha and Protocol & Security Service. The online application process begins on 23 December 2026 and closes on 11 January 2027. Eligible Indian citizens can apply online through the official website, nabard.org, for positions with posting opp",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-23T03:52:26.000Z"
+    },
+    {
+      "id": "rss-upsc-cds-1-2027-last-date-extended-apply-online-",
+      "slug": "upsc-cds-1-2027-last-date-extended-apply-online-for-451-vacancies-freejobalert",
+      "title": "UPSC CDS 1 2027 Last Date Extended – Apply Online for 451 Vacancies",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/306C90B7",
+      "applicationStartDate": "2026-12-23",
+      "lastDateToApply": "2026-12-24",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 451,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://www.upsc.gov.in/exam-notification/",
+      "applyOnlineLink": "#",
+      "category": "UPSC Jobs",
+      "qualifications": [
+        "UPSC Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "UPSC CDS 1 2027: The Union Public Service Commission (UPSC) has released the Combined Defence Services Examination (I), 2027 notification on 2 December 2026 under Examination Notice No. 4/2027-CDS-I. A total of 451 vacancies have been announced for admission to the Indian Military Academy (IMA), Indian Naval Academy (INA), Air Force Academy (AFA) and Officers' Training Academy (OTA). The online application process for UPSC CDS 1 2027 is scheduled",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-23T03:54:24.000Z"
+    },
+    {
+      "id": "rss-rcfl-operator-trainee-recruitment-2026-27-apply-",
+      "slug": "rcfl-operator-trainee-recruitment-2026-27-apply-online-for-50-posts-freejobalert",
+      "title": "RCFL Operator Trainee Recruitment 2026-27 – Apply Online for 50 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/DADFEBF9",
+      "applicationStartDate": "2026-12-23",
+      "lastDateToApply": "2027-01-05",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 50,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "#",
+      "applyOnlineLink": "https://ibpsreg.ibps.in/rcflocedec26/",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Rashtriya Chemicals and Fertilizers Limited (RCF), a Navratna company and Government of India Undertaking at Chembur, Mumbai, has invited applications for 50 Operator (Chemical) Trainee posts under Advertisement No. 10122026 in the Unionized Category. Selected candidates receive a consolidated stipend of Rs. 22,000/- during six months of on-the-job training and are then absorbed as Operator (Chemical) Grade - II in the pay scale of Rs. 22000-6000",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-23T04:01:30.000Z"
+    },
     {
       "id": "rss-dlsa-baghpat-para-legal-volunteer-recruitment-20",
       "slug": "dlsa-baghpat-para-legal-volunteer-recruitment-2026-apply-offline-for-25-posts-freejobalert",
@@ -2161,38 +2257,6 @@
       "createdAt": "2026-12-18T07:00:34.000Z"
     },
     {
-      "id": "rss-actrec-specialist-senior-resident-recruitment-20",
-      "slug": "actrec-specialist-senior-resident-recruitment-2026-walkin-freejobalert",
-      "title": "ACTREC Specialist Senior Resident Recruitment 2026 – Walkin",
-      "departmentName": "FreeJobAlert Govt Jobs",
-      "advtNumber": "FEED/2026/A705912A",
-      "applicationStartDate": "2026-12-18",
-      "lastDateToApply": "2026-12-22",
-      "examDate": "As per Official Notice",
-      "salaryDetails": "As per Government Pay Matrix",
-      "totalVacancies": 0,
-      "jobLocation": "All India",
-      "state": "All India",
-      "officialNotificationPdf": "https://actrec.gov.in/sites/default/files/2026-12/Final%20%20Advt%20-%20Specialist%20Senior%20Resident%20%20in%20BMT%20-%2024.12.26.pdf",
-      "applyOnlineLink": "#",
-      "category": "State Government Jobs",
-      "qualifications": [
-        "State Government Jobs",
-        "Engineers"
-      ],
-      "ageLimit": {
-        "minAge": 18,
-        "maxAge": 30,
-        "relaxationScSt": "5 Years",
-        "relaxationObc": "3 Years",
-        "relaxationPwd": "10 Years (As per Government Rules)"
-      },
-      "shortDescription": "Quick answer: Tata Memorial Centre, Advanced Centre for Treatment, Research and Education in Cancer (ACTREC) has announced 1 vacancy for Specialist Senior Resident (BMT). Selection is by walk-in interview on 24 December 2026. Qualification: DM, DNB, MS/MD, maximum age 40 years. Job location: Maharashtra. The notification PDF, application form, fee, salary and selection process are given below. The walk-in interview for Specialist Senior Resident ",
-      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
-      "isTrending": false,
-      "createdAt": "2026-12-18T07:10:25.000Z"
-    },
-    {
       "id": "rss-tahsildar-office-mulchera-kotwal-recruitment-202",
       "slug": "tahsildar-office-mulchera-kotwal-recruitment-2026-apply-offline-freejobalert",
       "title": "Tahsildar Office Mulchera Kotwal Recruitment 2026 – Apply Offline",
@@ -2672,38 +2736,6 @@
       "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
       "isTrending": false,
       "createdAt": "2026-12-17T09:47:25.000Z"
-    },
-    {
-      "id": "rss-malkangiri-municipality-recruitment-2026-apply-o",
-      "slug": "malkangiri-municipality-recruitment-2026-apply-offline-for-11-swachhasathi-plant-manager-posts-f",
-      "title": "Malkangiri Municipality Recruitment 2026 – Apply Offline for 11 Swachhasathi, Plant Manager Posts",
-      "departmentName": "FreeJobAlert Govt Jobs",
-      "advtNumber": "FEED/2026/C35691F7",
-      "applicationStartDate": "2026-12-17",
-      "lastDateToApply": "2026-12-22",
-      "examDate": "As per Official Notice",
-      "salaryDetails": "As per Government Pay Matrix",
-      "totalVacancies": 11,
-      "jobLocation": "All India",
-      "state": "All India",
-      "officialNotificationPdf": "https://malkangiri.odisha.gov.in/sites/default/files/2026-12/Engagement%20of%20SS%20&%20PM.pdf",
-      "applyOnlineLink": "#",
-      "category": "State Government Jobs",
-      "qualifications": [
-        "State Government Jobs",
-        "Graduates"
-      ],
-      "ageLimit": {
-        "minAge": 18,
-        "maxAge": 30,
-        "relaxationScSt": "5 Years",
-        "relaxationObc": "3 Years",
-        "relaxationPwd": "10 Years (As per Government Rules)"
-      },
-      "shortDescription": "Office of the Malkangiri Municipality, Malkangiri, Odisha, has invited applications for 11 posts in 2 roles under Advt No. 6434. The posts include Swachhasathi, Plant Manager. Applications are to be sent offline and must reach the organisation by 22 December 2026. The official notification does not specify the application fee. Advt No. 6434 gives the full conditions for each post, including anything not covered in the tables on this page. Read it",
-      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
-      "isTrending": false,
-      "createdAt": "2026-12-17T10:02:26.000Z"
     },
     {
       "id": "rss-up-police-si-asi-clerk-recruitment-2027-notifica",
@@ -4290,6 +4322,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-cc1c351a",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 3,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 2,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 3 open jobs (122 total open), 0 admit cards, 0 results, 0 answer keys; archived 2 expired.",
+      "executedAt": "2026-12-23T04:55:26.817Z"
+    },
+    {
       "id": "sync-837a5b16",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -4600,27 +4645,14 @@
       "status": "success",
       "summary": "Synced 6 feeds: added 4 open jobs (52 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
       "executedAt": "2026-12-17T17:05:22.482Z"
-    },
-    {
-      "id": "sync-5adc779f",
-      "runType": "scheduled_cron",
-      "sourcesChecked": 6,
-      "jobsAdded": 5,
-      "admitCardsAdded": 0,
-      "resultsAdded": 0,
-      "answerKeysAdded": 0,
-      "expiredCleaned": 0,
-      "status": "success",
-      "summary": "Synced 6 feeds: added 5 open jobs (48 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
-      "executedAt": "2026-12-17T10:47:21.418Z"
     }
   ],
   "customFeedUrl": "https://raw.githubusercontent.com/niteshuday/sarkari-job-result/master/public/feeds/jobs.json",
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-22T23:40:44.872Z",
-    "nextRunAt": "2026-12-23T00:40:52.193Z",
+    "lastRunAt": "2026-12-23T04:55:26.817Z",
+    "nextRunAt": "2026-12-23T05:55:33.734Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
