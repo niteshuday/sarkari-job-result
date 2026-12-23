@@ -1,15 +1,80 @@
 {
-  "generatedAt": "2026-12-23T04:55:33.734Z",
+  "generatedAt": "2026-12-23T12:00:15.476Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 122,
+    "jobs": 124,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 5
   },
   "expiredJobsCount": 13,
   "jobs": [
+    {
+      "id": "rss-maharashtra-rto-driver-recruitment-2026-apply-on",
+      "slug": "maharashtra-rto-driver-recruitment-2026-apply-online-from-24-december-for-117-posts-freejobalert",
+      "title": "Maharashtra RTO Driver Recruitment 2026 - Apply Online from 24 December for 117 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/6B987DD1",
+      "applicationStartDate": "2026-12-23",
+      "lastDateToApply": "2027-01-13",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 117,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://transport.maharashtra.gov.in/Site/Upload/GR/Vehicle-Driver-Recruitment-Advertisement-2026.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "10th Pass Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The Maharashtra Motor Vehicle Department (MVD), Office of the Transport Commissioner, Mumbai, has released the Maharashtra RTO Driver Recruitment 2026 notification for 117 Group C Vehicle Driver vacancies across 13 regional transport divisions. Eligible candidates can apply online from 24 December 2026 to 13 January 2027 through the official website, transport.maharashtra.gov.in. The last date for payment of the examination fee is 14 January 2027",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-23T10:59:09.000Z"
+    },
+    {
+      "id": "rss-mssc-security-supervisory-officer-sso-recruitmen",
+      "slug": "mssc-security-supervisory-officer-sso-recruitment-2026-apply-offline-for-2-posts-freejobalert",
+      "title": "MSSC Security Supervisory Officer (SSO) Recruitment 2026 – Apply Offline for 2 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/1BC96173",
+      "applicationStartDate": "2026-12-23",
+      "lastDateToApply": "2027-01-04",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 2,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://maharashtra.gov.in/Site/Upload/PDF/Advertisement-Security-Supervisory-Officer-23-12-2026.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Maharashtra State Security Corporation (MSSC), Mumbai, has invited applications for 2 posts of Security Supervisory Officer (SSO). Applications are to be sent offline and must reach the organisation by 4 January 2027. The official notification does not specify the application fee. The official notification gives the full conditions for the post, including anything not covered in the tables on this page. Read it before applying. The download link ",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-23T11:20:56.000Z"
+    },
     {
       "id": "rss-nabard-grade-a-recruitment-2026-notification-out",
       "slug": "nabard-grade-a-recruitment-2026-notification-out-apply-online-for-158-assistant-manager-posts-fr",
@@ -4322,6 +4387,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-dcfcda5d",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 2,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 2 open jobs (124 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
+      "executedAt": "2026-12-23T12:00:10.388Z"
+    },
+    {
       "id": "sync-cc1c351a",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -4632,27 +4710,14 @@
       "status": "success",
       "summary": "Synced 6 feeds: added 9 open jobs (61 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
       "executedAt": "2026-12-17T21:49:38.847Z"
-    },
-    {
-      "id": "sync-30e56df3",
-      "runType": "scheduled_cron",
-      "sourcesChecked": 6,
-      "jobsAdded": 4,
-      "admitCardsAdded": 0,
-      "resultsAdded": 0,
-      "answerKeysAdded": 0,
-      "expiredCleaned": 0,
-      "status": "success",
-      "summary": "Synced 6 feeds: added 4 open jobs (52 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
-      "executedAt": "2026-12-17T17:05:22.482Z"
     }
   ],
   "customFeedUrl": "https://raw.githubusercontent.com/niteshuday/sarkari-job-result/master/public/feeds/jobs.json",
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-23T04:55:26.817Z",
-    "nextRunAt": "2026-12-23T05:55:33.734Z",
+    "lastRunAt": "2026-12-23T12:00:10.388Z",
+    "nextRunAt": "2026-12-23T13:00:15.476Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
