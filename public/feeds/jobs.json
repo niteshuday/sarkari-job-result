@@ -1,15 +1,143 @@
 {
-  "generatedAt": "2026-12-23T12:00:15.476Z",
+  "generatedAt": "2026-12-23T18:56:26.312Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 124,
+    "jobs": 128,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 5
   },
   "expiredJobsCount": 13,
   "jobs": [
+    {
+      "id": "rss-sessions-judge-hyderabad-prosecuting-officer-rec",
+      "slug": "sessions-judge-hyderabad-prosecuting-officer-recruitment-2026-apply-offline-freejobalert",
+      "title": "Sessions Judge, Hyderabad Prosecuting Officer Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/28361D21",
+      "applicationStartDate": "2026-12-23",
+      "lastDateToApply": "2026-12-28",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdnbbsr.s3waas.gov.in/s3ec05acf922154627f6788918f03c42b1/uploads/2026/12/2026122342.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The official notification does not specify the age limit, the pay, the application fee or the selection process. The notification was also sent to the President, Bar Association, Criminal Courts, Hyderabad for circulation among its members for submission of applications. The official notification does not specify the minimum educational qualification beyond membership of the Bar. Candidates should check the official notification and G.O.Ms. No. 1",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-23T16:11:01.000Z"
+    },
+    {
+      "id": "rss-mohfw-deputy-director-pmssy-recruitment-2026-app",
+      "slug": "mohfw-deputy-director-pmssy-recruitment-2026-apply-offline-freejobalert",
+      "title": "MoHFW Deputy Director (PMSSY) Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/685E9D69",
+      "applicationStartDate": "2026-12-23",
+      "lastDateToApply": "2026-12-27",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://mohfw-dohfw.gov.in/static/uploads/2026/12/6c744ec7ee2e522096fbb0105e2e0def.pdf",
+      "applyOnlineLink": "https://www.mohfw-dohfw.gov.in/offerings/vacancies",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Ministry of Health & Family Welfare (MoHFW), New Delhi, Delhi, has invited applications for the post of Deputy Director (Administration) under Advt No. Z-28015/114/2026-PMSSY-IV (8427347). Applications are to be sent offline and must reach the organisation by 27 December 2026. The official notification does not specify the application fee. Advt No. Z-28015/114/2026-PMSSY-IV (8427347) gives the full conditions for the post, including anything not ",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-23T16:20:32.000Z"
+    },
+    {
+      "id": "rss-mamc-mru-recruitment-2026-walkin-for-5-lab-assis",
+      "slug": "mamc-mru-recruitment-2026-walkin-for-5-lab-assistant-data-entry-operator-research-scientist-and-",
+      "title": "MAMC MRU Recruitment 2026 – Walkin for 5 Lab Assistant / Data Entry Operator, Research Scientist and More Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/23CE80A7",
+      "applicationStartDate": "2026-12-23",
+      "lastDateToApply": "2027-01-13",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 5,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://mamc.delhi.gov.in/sites/default/files/mamc/circulars-orders/459_0001.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Multidisciplinary Research Unit (MRU), Maulana Azad Medical College and Associated Hospitals (MAMC MRU), New Delhi, Delhi, has invited applications for 5 posts in 4 roles under Advt No. MRU/MAMC/2026-27/459. The posts include Research Scientist-II (Scientist 'C' - Non-Medical), Research Scientist-I (Scientist 'B' - Non-Medical), Laboratory Technician, Lab Assistant / Data Entry Operator (DEO). Selection is through a walk-in interview on 30 Decemb",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-23T17:30:50.000Z"
+    },
+    {
+      "id": "rss-lokpal-media-consultant-recruitment-2026-apply-o",
+      "slug": "lokpal-media-consultant-recruitment-2026-apply-offline-freejobalert",
+      "title": "Lokpal Media Consultant Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/FA06D37C",
+      "applicationStartDate": "2026-12-23",
+      "lastDateToApply": "2027-01-31",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://lokpal.gov.in/api/cms-file?path=%2Fuploads%2Fcms%2F6%2F150%2F1_Media_Consultant_23.12.2026.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Lokpal of India, New Delhi, Delhi, has invited applications for the post of Media Consultant under Advt No. F-20019/24/2026-LOKPAL. Applications are to be sent offline and must reach the organisation by 31 January 2027. The official notification does not specify the application fee. Advt No. F-20019/24/2026-LOKPAL gives the full conditions for the post, including anything not covered in the tables on this page. Read it before applying. The downlo",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-23T17:31:17.000Z"
+    },
     {
       "id": "rss-maharashtra-rto-driver-recruitment-2026-apply-on",
       "slug": "maharashtra-rto-driver-recruitment-2026-apply-online-from-24-december-for-117-posts-freejobalert",
@@ -4387,6 +4515,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-44dc473d",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 4,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 4 open jobs (128 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
+      "executedAt": "2026-12-23T18:56:21.296Z"
+    },
+    {
       "id": "sync-dcfcda5d",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -4697,27 +4838,14 @@
       "status": "success",
       "summary": "Synced 6 feeds: added 0 open jobs (60 total open), 0 admit cards, 0 results, 0 answer keys; archived 1 expired.",
       "executedAt": "2026-12-18T01:14:07.497Z"
-    },
-    {
-      "id": "sync-928457e8",
-      "runType": "scheduled_cron",
-      "sourcesChecked": 6,
-      "jobsAdded": 9,
-      "admitCardsAdded": 0,
-      "resultsAdded": 0,
-      "answerKeysAdded": 0,
-      "expiredCleaned": 0,
-      "status": "success",
-      "summary": "Synced 6 feeds: added 9 open jobs (61 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
-      "executedAt": "2026-12-17T21:49:38.847Z"
     }
   ],
   "customFeedUrl": "https://raw.githubusercontent.com/niteshuday/sarkari-job-result/master/public/feeds/jobs.json",
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-23T12:00:10.388Z",
-    "nextRunAt": "2026-12-23T13:00:15.476Z",
+    "lastRunAt": "2026-12-23T18:56:21.296Z",
+    "nextRunAt": "2026-12-23T19:56:26.312Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
