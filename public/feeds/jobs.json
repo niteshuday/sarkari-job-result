@@ -1,15 +1,239 @@
 {
-  "generatedAt": "2026-12-24T12:18:25.958Z",
+  "generatedAt": "2026-12-24T19:25:01.691Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 143,
+    "jobs": 150,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 5
   },
   "expiredJobsCount": 13,
   "jobs": [
+    {
+      "id": "rss-family-court-damoh-counsellor-recruitment-2026-a",
+      "slug": "family-court-damoh-counsellor-recruitment-2026-apply-offline-freejobalert",
+      "title": "Family Court Damoh Counsellor Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/54D4CE1D",
+      "applicationStartDate": "2026-12-24",
+      "lastDateToApply": "2027-01-09",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdnbbsr.s3waas.gov.in/s3ec0506ee4c5c93a9957c9b1bb3bd89e8/uploads/2026/12/2026122493.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The Office of the Principal Judge, Family Court, Damoh (Karyalay Pradhan Nyayadhish Kutumb Nyayalay Damoh), Madhya Pradesh, has invited applications for 3 vacant posts of Counsellor (Paramarshdata). Applications in the prescribed format must be submitted at the Office of the Principal Judge, Family Court, Damoh (M.P.) by 9 January 2027 . Applicants must hold a degree with Social Science or Psychology as one subject, have at least two years' exper",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-24T15:40:39.000Z"
+    },
+    {
+      "id": "rss-hbch-rc-muzaffarpur-multi-tasking-staff-recruitm",
+      "slug": "hbch-rc-muzaffarpur-multi-tasking-staff-recruitment-2026-walkin-for-18-posts-freejobalert",
+      "title": "HBCH&RC Muzaffarpur Multi-Tasking Staff Recruitment 2026 – Walkin for 18 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/38A8449A",
+      "applicationStartDate": "2026-12-24",
+      "lastDateToApply": "2026-12-30",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 18,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://tmc.gov.in/postmaster/ViewFile.aspx?FileId=J9QY9x8pTb4q7b6g72i81Q==",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The walk-in interview is on Tuesday, 29 December 2026, with reporting between 9:00 am and 10:00 am at Homi Bhabha Cancer Hospital and Research Centre, Umanagar, Muzaffarpur (Bihar) – 842004. There are 18 Multi-Tasking Staff (MTS) posts at Rs. 14,690/- gross per month, for 10th pass candidates with relevant experience. The posts are filled through M/s Principal Security and Allied Services Pvt. Ltd., an outsourcing agency, on contract basis (Advt.",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-24T16:40:26.000Z"
+    },
+    {
+      "id": "rss-hbch-visakhapatnam-assistant-cook-recruitment-20",
+      "slug": "hbch-visakhapatnam-assistant-cook-recruitment-2026-walkin-freejobalert",
+      "title": "HBCH Visakhapatnam Assistant Cook Recruitment 2026 – Walkin",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/D7FA87C6",
+      "applicationStartDate": "2026-12-24",
+      "lastDateToApply": "2027-01-11",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 1,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://tmc.gov.in/postmaster/ViewFile.aspx?FileId=Bu3LEB3VlQWkttV9PnJBkg==",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The walk-in interview is on 08.01.2027, with reporting between 09:30 A.M and 10:30 A.M at the HRD Department, first floor, Homi Bhabha Cancer Hospital & Research Centre, Visakhapatnam; the notice prints no PIN code. There is 1 post of Assistant Cook in the Food Services Department at a consolidated Rs.24,260/- per month. The posts are filled through M/s Innovsource Services Pvt. Ltd. (Advt. No. OS/VIZAG/26/41), a private agency, and are purely te",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-24T16:40:41.000Z"
+    },
+    {
+      "id": "rss-brauss-recruitment-2026-apply-offline-for-2-fiel",
+      "slug": "brauss-recruitment-2026-apply-offline-for-2-field-workers-computer-operator-posts-freejobalert",
+      "title": "BRAUSS Recruitment 2026 – Apply Offline for 2 Field Workers, Computer Operator Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/22864095",
+      "applicationStartDate": "2026-12-24",
+      "lastDateToApply": "2026-12-31",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 2,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://brauss.mp.gov.in/Uploaded%20Document/Vacancies%202022-23-24-25/%E0%A4%AE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A6%E0%A5%87%E0%A4%B6%20%E0%A4%AA%E0%A4%BF%E0%A4%9B%E0%A5%9C%E0%A4%BE%20%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%97%20%E0%A4%95%E0%A4%B2%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A3,%20%E0%A4%AD%E0%A5%8B%E0%A4%AA%E0%A4%BE%E0%A4%B2%20%E0%A4%95%E0%A5%80%20%E0%A4%B6%E0%A5%8B%E0%A4%A7%20%E0%A4%AA%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE%20%E0%A4%B9%E0%A5%87%E0%A4%A4%E0%A5%81%20%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%AA%E0%A4%A8%2023-",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Dr. B. R. Ambedkar University of Social Sciences (BRAUSS), Mhow (Dr. Ambedkar Nagar), Madhya Pradesh, has invited applications for 2 posts in 2 roles under Advt No. ब्राउस/निदेशालय/रा.सि.म.परि./2026/2228. The posts include Field Workers, Computer Operator. Applications are to be sent offline and must reach the organisation by 31 December 2026. The official notification does not specify the application fee. Advt No. ब्राउस/निदेशालय/रा.सि.म.परि./20",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-24T17:20:39.000Z"
+    },
+    {
+      "id": "rss-mpa-hindi-translator-recruitment-2026-apply-onli",
+      "slug": "mpa-hindi-translator-recruitment-2026-apply-online-freejobalert",
+      "title": "MPA Hindi Translator Recruitment 2026 – Apply Online",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/B65DE9D2",
+      "applicationStartDate": "2026-12-24",
+      "lastDateToApply": "2027-01-11",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://mormugaoport.gov.in/careers_doc/view/1798131103881213.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Mormugao Port Authority (MPA), Headland Sada, Goa, has invited applications for the post of Hindi Translator (On Contract). Applications go by email to [email protected] and must be sent by 11 January 2027. The official notification does not specify the application fee. The official notification gives the full conditions for the post, including anything not covered in the tables on this page. Read it before applying. The download link is in the I",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-24T17:30:28.000Z"
+    },
+    {
+      "id": "rss-triveni-bakri-mahila-producer-company-recruitmen",
+      "slug": "triveni-bakri-mahila-producer-company-recruitment-2026-apply-offline-for-2-accountant-ceo-posts-",
+      "title": "Triveni Bakri Mahila Producer Company Recruitment 2026 – Apply Offline for 2 Accountant, CEO Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/802DAFEA",
+      "applicationStartDate": "2026-12-24",
+      "lastDateToApply": "2027-01-15",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 2,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s385fc37b18c57097425b52fc7afbb6969/uploads/2026/12/17981297637045.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Triveni Bakri Mahila Producer Company Limited, Bagicha, District Jashpur (Chhattisgarh State Rural Livelihood Mission Bihan) has invited applications for 2 posts in 2 roles under Advt No. 02/NRLM/FPC/2026-27. The posts include Chief Executive Officer (CEO-FPC), Accountant. Applications are to be sent offline and must reach the organisation by 15 January 2027. The official notification does not specify the application fee. Advt No. 02/NRLM/FPC/202",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-24T17:40:53.000Z"
+    },
+    {
+      "id": "rss-district-commissioner-kamrup-recruitment-2026-ap",
+      "slug": "district-commissioner-kamrup-recruitment-2026-apply-offline-for-18-cook-counsellor-and-more-post",
+      "title": "District Commissioner Kamrup Recruitment 2026 – Apply Offline for 18 Cook, Counsellor and More Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/283FDD6D",
+      "applicationStartDate": "2026-12-24",
+      "lastDateToApply": "2027-01-22",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 18,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://kamrup.assam.gov.in/sites/default/files/public_utility/x3757/kamrup/assets/2026/12/v2-r6t3/MissionVatsalyaAdv%20%282%29.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Diploma Holders"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The Office of the District Commissioner, Kamrup, Assam (Women and Child Development) has invited applications for 18 posts in 13 categories under Mission Vatsalya, Women & Child Development Department, at the District Child Protection Unit (DCPU) and Government-run Child Care Institutions of Kamrup. Applicants must be permanent residents of Assam. The prescribed form, downloaded from the SCPS Assam website, goes with self-attested documents to th",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-24T18:00:26.000Z"
+    },
     {
       "id": "rss-actrec-ad-hoc-consultant-recruitment-2026-apply-",
       "slug": "actrec-ad-hoc-consultant-recruitment-2026-apply-online-freejobalert",
@@ -4999,6 +5223,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-f6326d5a",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 7,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 7 open jobs (150 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
+      "executedAt": "2026-12-24T19:24:55.678Z"
+    },
+    {
       "id": "sync-4bb25263",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -5309,27 +5546,14 @@
       "status": "success",
       "summary": "Verified 6 feeds: all 82 open jobs, admit cards, results & answer keys are up to date.",
       "executedAt": "2026-12-18T23:22:10.741Z"
-    },
-    {
-      "id": "sync-51c42217",
-      "runType": "scheduled_cron",
-      "sourcesChecked": 6,
-      "jobsAdded": 8,
-      "admitCardsAdded": 0,
-      "resultsAdded": 0,
-      "answerKeysAdded": 0,
-      "expiredCleaned": 0,
-      "status": "success",
-      "summary": "Synced 6 feeds: added 8 open jobs (82 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
-      "executedAt": "2026-12-18T19:30:21.491Z"
     }
   ],
   "customFeedUrl": "https://raw.githubusercontent.com/niteshuday/sarkari-job-result/master/public/feeds/jobs.json",
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-24T12:18:21.078Z",
-    "nextRunAt": "2026-12-24T13:18:25.958Z",
+    "lastRunAt": "2026-12-24T19:24:55.678Z",
+    "nextRunAt": "2026-12-24T20:25:01.691Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
