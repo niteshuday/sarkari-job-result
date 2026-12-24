@@ -1,15 +1,208 @@
 {
-  "generatedAt": "2026-12-24T04:59:40.347Z",
+  "generatedAt": "2026-12-24T12:18:25.958Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 137,
+    "jobs": 143,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 5
   },
   "expiredJobsCount": 13,
   "jobs": [
+    {
+      "id": "rss-actrec-ad-hoc-consultant-recruitment-2026-apply-",
+      "slug": "actrec-ad-hoc-consultant-recruitment-2026-apply-online-freejobalert",
+      "title": "ACTREC Ad-hoc Consultant Recruitment 2026 – Apply Online",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/0335A0A5",
+      "applicationStartDate": "2026-12-24",
+      "lastDateToApply": "2026-12-29",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 1,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://actrec.gov.in/sites/default/files/2026-12/Advertisement%20(41).pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The Advanced Centre for Treatment, Research and Education in Cancer (ACTREC), Tata Memorial Centre, Navi Mumbai, has 1 post of Ad-hoc Consultant (Thoracic Oncology) in its Department of Surgical Oncology. Candidates must email their request for an online interview, with the documents listed, to [email protected] on or before 29 December 2026 (Tuesday), 05.30 p.m. The online interview is on 31 December 2026 (Thursday) from 02.00 p.m. onwards. ACTR",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-24T10:51:44.000Z"
+    },
+    {
+      "id": "rss-department-of-fisheries-deputy-director-recruitm",
+      "slug": "department-of-fisheries-deputy-director-recruitment-2026-apply-offline-freejobalert",
+      "title": "Department of Fisheries Deputy Director Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/EAB9E5D2",
+      "applicationStartDate": "2026-12-24",
+      "lastDateToApply": "2027-02-19",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://vacancy.dopt.gov.in/Uploads/FISH_11zonPUODM.pdf",
+      "applyOnlineLink": "#",
+      "category": "Engineers",
+      "qualifications": [
+        "Engineers",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Department of Fisheries, Ministry of Fisheries, Animal Husbandry & Dairying, Bengaluru, Delhi, has invited applications for the post of Deputy Director (Civil Engineering) under Advt No. j-1304/4/2026-Fy (e:27865). Applications are to be sent offline and must reach the organisation by 19 February 2027. The official notification does not specify the application fee. Advt No. j-1304/4/2026-Fy (e:27865) gives the full conditions for the post, includ",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-24T11:00:25.000Z"
+    },
+    {
+      "id": "rss-trai-advisor-recruitment-2026-apply-online-freej",
+      "slug": "trai-advisor-recruitment-2026-apply-online-freejobalert",
+      "title": "TRAI Advisor Recruitment 2026 – Apply Online",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/CB2AF567",
+      "applicationStartDate": "2026-12-24",
+      "lastDateToApply": "2027-01-05",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://vacancy.dopt.gov.in/Uploads/TRAI4oYHN.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Officers of the Central Government, State Governments, Union territory Administrations, autonomous or statutory bodies, public sector undertakings, recognised universities and recognised research institutions can apply for the post of Advisor (Financial & Economic Analysis) at the headquarters of the Telecom Regulatory Authority of India (TRAI), New Delhi. The post is filled on deputation on foreign service terms, initially for three years (or ti",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-24T11:06:54.000Z"
+    },
+    {
+      "id": "rss-karnataka-forest-department-beat-forester-forest",
+      "slug": "karnataka-forest-department-beat-forester-forest-guard-recruitment-2026-last-date-extended-apply",
+      "title": "Karnataka Forest Department Beat Forester / Forest Guard Recruitment 2026 Last date Extended - Apply Online for 355 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/DAED8077",
+      "applicationStartDate": "2026-12-24",
+      "lastDateToApply": "2026-12-30",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 355,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://aranya.gov.in/aranyacms/(S(4pgvmnpk5cra0jfprzkuosta))/downloads/Recruitment/beat%20forester%2095%20HK.pdf",
+      "applyOnlineLink": "https://cetonline.karnataka.gov.in/kea/",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "12th Pass Jobs"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The Karnataka Forest Department has announced 450 Beat Forester (Group C) vacancies for 2026-27 across the Residual Parent Cadre (RPC) and Kalyana Karnataka (KK) cadres. Eligible candidates can apply online through the Karnataka Examinations Authority (KEA) by 30 December 2026. The application fee payment deadline is 31 December 2026. Candidates must have passed PUC or an equivalent qualification and meet the applicable age, physical and cadre-sp",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-24T11:18:37.000Z"
+    },
+    {
+      "id": "rss-karnataka-forest-department-beat-forester-recrui",
+      "slug": "karnataka-forest-department-beat-forester-recruitment-2026-last-date-extended-apply-online-for-9",
+      "title": "Karnataka Forest Department Beat Forester Recruitment 2026 Last date extended – Apply Online for 95 Forest Guard Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/F701E127",
+      "applicationStartDate": "2026-12-24",
+      "lastDateToApply": "2026-12-30",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://aranya.gov.in/aranyacms/(S(4pgvmnpk5cra0jfprzkuosta))/downloads/Recruitment/beat%20forester%2095%20HK.pdf",
+      "applyOnlineLink": "https://cetonline.karnataka.gov.in/kea/",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "12th Pass Jobs"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The Karnataka Forest Department has invited applications for 95 Beat Forester (Forest Guard) Group C posts in the Kalyana Karnataka (KK) cadre for 2026-27. Eligible candidates can apply online through the Karnataka Examinations Authority (KEA) by 30 December 2026. The fee payment deadline is 31 December 2026. Candidates must have passed PUC or an equivalent qualification and meet the applicable KK local-candidate, age and physical requirements. T",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-24T11:21:45.000Z"
+    },
+    {
+      "id": "rss-nhm-satara-recruitment-2026-apply-offline-for-4-",
+      "slug": "nhm-satara-recruitment-2026-apply-offline-for-4-district-programme-manager-ayush-medical-officer",
+      "title": "NHM Satara Recruitment 2026 – Apply Offline for 4 District Programme Manager, Ayush Medical Officer and More Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/02300889",
+      "applicationStartDate": "2026-12-24",
+      "lastDateToApply": "2027-01-05",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 4,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdnbbsr.s3waas.gov.in/s37cac11e2f46ed46c339ec3d569853759/uploads/2026/12/20261221126700120.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Diploma Holders",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Applications closed on 06 March 2026. The original recruitment details are preserved below. National Health Mission, Satara (NHM Satara), Maharashtra, has invited applications for 4 posts in 4 roles. The posts include District Programme Manager (Ayush), Ayush Medical Officer (PG), Yoga and Naturopathy Expert, Nutritionist. Applications are to be sent offline and must reach the organisation by 6 March 2026. The official notification gives the full",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-24T11:25:30.000Z"
+    },
     {
       "id": "rss-district-women-and-child-development-office-dhar",
       "slug": "district-women-and-child-development-office-dharashiv-recruitment-2026-apply-offline-for-6-cook-",
@@ -4806,6 +4999,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-4bb25263",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 6,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 6 open jobs (143 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
+      "executedAt": "2026-12-24T12:18:21.078Z"
+    },
+    {
       "id": "sync-d3a3cc2e",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -5116,27 +5322,14 @@
       "status": "success",
       "summary": "Synced 6 feeds: added 8 open jobs (82 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
       "executedAt": "2026-12-18T19:30:21.491Z"
-    },
-    {
-      "id": "sync-8c8f7001",
-      "runType": "scheduled_cron",
-      "sourcesChecked": 6,
-      "jobsAdded": 10,
-      "admitCardsAdded": 0,
-      "resultsAdded": 0,
-      "answerKeysAdded": 0,
-      "expiredCleaned": 0,
-      "status": "success",
-      "summary": "Synced 6 feeds: added 10 open jobs (74 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
-      "executedAt": "2026-12-18T14:42:27.972Z"
     }
   ],
   "customFeedUrl": "https://raw.githubusercontent.com/niteshuday/sarkari-job-result/master/public/feeds/jobs.json",
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-24T04:59:33.918Z",
-    "nextRunAt": "2026-12-24T05:59:40.347Z",
+    "lastRunAt": "2026-12-24T12:18:21.078Z",
+    "nextRunAt": "2026-12-24T13:18:25.958Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
