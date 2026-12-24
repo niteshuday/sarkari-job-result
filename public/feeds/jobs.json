@@ -1,15 +1,111 @@
 {
-  "generatedAt": "2026-12-24T19:25:01.691Z",
+  "generatedAt": "2026-12-24T23:55:46.882Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 150,
+    "jobs": 153,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 5
   },
   "expiredJobsCount": 13,
   "jobs": [
+    {
+      "id": "rss-wmd-uttarakhand-recruitment-2026-apply-online-fo",
+      "slug": "wmd-uttarakhand-recruitment-2026-apply-online-for-5-consultant-hydro-geologist-and-more-posts-fr",
+      "title": "WMD Uttarakhand Recruitment 2026 – Apply Online for 5 Consultant, Hydro-Geologist and More Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/9856E0D0",
+      "applicationStartDate": "2026-12-24",
+      "lastDateToApply": "2027-01-08",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 5,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://wmduk.gov.in/TOR/UCRRFP/Dec2026/advt_ucrrfpdec_2026.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Diploma Holders"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Watershed Management Directorate, Uttarakhand (WMD Uttarakhand), Dehradun, has invited applications for 5 posts in 5 roles under Advt No. 1170/11-12(5)/UCRRFP/2026-27. The posts include GHG Emission Expert, Climate Resilient Agriculture Practices Expert, Soil & Water Conservation Expert, Monitoring & Evaluation Consultant and 1 more. Applications are accepted online until 8 January 2027. The official notification does not specify the application ",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-24T20:30:27.000Z"
+    },
+    {
+      "id": "rss-mppsc-recruitment-2026-apply-online-for-36-assis",
+      "slug": "mppsc-recruitment-2026-apply-online-for-36-assistant-conservator-of-forest-forest-ranger-posts-f",
+      "title": "MPPSC Recruitment 2026 – Apply Online for 36 Assistant Conservator of Forest, Forest Ranger Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/97DA4836",
+      "applicationStartDate": "2026-12-24",
+      "lastDateToApply": "2027-01-08",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 36,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_State_Forest_Service_Examination_2027_Dated_24_12_2026.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Madhya Pradesh Public Service Commission (MPPSC), Indore, has invited applications for 36 posts in 2 roles under Advt No. 16/2026. The posts include Assistant Conservator of Forest, Forest Ranger. The online application is open from 26 December 2026 to 8 January 2027. Advt No. 16/2026 gives the full conditions for each post, including anything not covered in the tables on this page. Read it before applying. The download link is in the Important L",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-24T22:00:22.000Z"
+    },
+    {
+      "id": "rss-mppsc-state-service-examination-2027-recruitment",
+      "slug": "mppsc-state-service-examination-2027-recruitment-2026-apply-online-for-361-posts-freejobalert",
+      "title": "MPPSC State Service Examination 2027 Recruitment 2026 – Apply Online for 361 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/6A62A58A",
+      "applicationStartDate": "2026-12-24",
+      "lastDateToApply": "2027-01-08",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 361,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_State_Service_Exam_2027_Dated_24_12_2026.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Madhya Pradesh Public Service Commission (MPPSC), Indore, has invited applications for 361 posts of State Service Examination 2027 Posts (18 posts in the notice's table) under Advt No. 15/2026. The online application is open from 26 December 2026 to 8 January 2027. Advt No. 15/2026 gives the full conditions for the post, including anything not covered in the tables on this page. Read it before applying. The download link is in the Important Links",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-24T22:00:47.000Z"
+    },
     {
       "id": "rss-family-court-damoh-counsellor-recruitment-2026-a",
       "slug": "family-court-damoh-counsellor-recruitment-2026-apply-offline-freejobalert",
@@ -5223,6 +5319,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-9413e87c",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 7,
+      "jobsAdded": 3,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 7 feeds: added 3 open jobs (153 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
+      "executedAt": "2026-12-24T23:55:42.201Z"
+    },
+    {
       "id": "sync-f6326d5a",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -5533,27 +5642,14 @@
       "status": "success",
       "summary": "Synced 6 feeds: added 0 open jobs (80 total open), 0 admit cards, 0 results, 0 answer keys; archived 2 expired.",
       "executedAt": "2026-12-19T03:59:11.407Z"
-    },
-    {
-      "id": "sync-b1f95704",
-      "runType": "scheduled_cron",
-      "sourcesChecked": 6,
-      "jobsAdded": 0,
-      "admitCardsAdded": 0,
-      "resultsAdded": 0,
-      "answerKeysAdded": 0,
-      "expiredCleaned": 0,
-      "status": "success",
-      "summary": "Verified 6 feeds: all 82 open jobs, admit cards, results & answer keys are up to date.",
-      "executedAt": "2026-12-18T23:22:10.741Z"
     }
   ],
   "customFeedUrl": "https://raw.githubusercontent.com/niteshuday/sarkari-job-result/master/public/feeds/jobs.json",
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-24T19:24:55.678Z",
-    "nextRunAt": "2026-12-24T20:25:01.691Z",
+    "lastRunAt": "2026-12-24T23:55:42.201Z",
+    "nextRunAt": "2026-12-25T00:55:46.882Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
