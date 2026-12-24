@@ -1,15 +1,306 @@
 {
-  "generatedAt": "2026-12-23T23:40:32.530Z",
+  "generatedAt": "2026-12-24T04:59:40.347Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 128,
+    "jobs": 137,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 5
   },
   "expiredJobsCount": 13,
   "jobs": [
+    {
+      "id": "rss-district-women-and-child-development-office-dhar",
+      "slug": "district-women-and-child-development-office-dharashiv-recruitment-2026-apply-offline-for-6-cook-",
+      "title": "District Women and Child Development Office, Dharashiv Recruitment 2026 – Apply Offline for 6 Cook, Counselor and More Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/E831D4C7",
+      "applicationStartDate": "2026-12-24",
+      "lastDateToApply": "2026-12-28",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 6,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s3642e92efb79421734881b53e1e1b18b6/uploads/2026/12/17978539783434.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The District Women and Child Development Officer (Jilha Mahila va Bal Vikas Adhikari), Dharashiv has invited applications for 6 temporary contractual posts at the Children's Observation Home / Children's Home (Mulanche Nirikshangruha Balgruha), Dharashiv: 1 Counselor, 2 Caregiver / Housefather, 2 Cook and 1 Helper. Applications must be submitted in person during office hours at the Observation Home / Children's Home, Dharashiv, Nalegaonkar Comple",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-24T03:40:48.000Z"
+    },
+    {
+      "id": "rss-msacs-lab-technician-recruitment-2026-apply-offl",
+      "slug": "msacs-lab-technician-recruitment-2026-apply-offline-freejobalert",
+      "title": "MSACS Lab Technician Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/709C1D86",
+      "applicationStartDate": "2026-12-24",
+      "lastDateToApply": "2027-01-07",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s3642e92efb79421734881b53e1e1b18b6/uploads/2026/12/17979376207291.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Civil Surgeon, Dharashiv (MSACS), Maharashtra, has invited applications for the post of Lab Technician under Advt No. Admin/Contract/Recruit.. Applications are to be sent offline and must reach the organisation by 7 January 2027. The official notification does not specify the application fee. Advt No. Admin/Contract/Recruit. gives the full conditions for the post, including anything not covered in the tables on this page. Read it before applying.",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-24T03:41:04.000Z"
+    },
+    {
+      "id": "rss-ossc-nursing-tutor-recruitment-2026-notification",
+      "slug": "ossc-nursing-tutor-recruitment-2026-notification-out-for-197-posts-freejobalert",
+      "title": "OSSC Nursing Tutor Recruitment 2026 Notification Out for 197 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/D4ACA16E",
+      "applicationStartDate": "2026-12-24",
+      "lastDateToApply": "2027-01-05",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 197,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "#",
+      "applyOnlineLink": "https://www.ossc.gov.in/Public/OSSC/Default.aspx",
+      "category": "SSC Jobs",
+      "qualifications": [
+        "SSC Jobs",
+        "Diploma Holders",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The Odisha Staff Selection Commission (OSSC) has released the OSSC Tutor Recruitment 2026 indicative notification for 197 Tutor (Group B) vacancies under the Directorate of Nursing, Health and Family Welfare Department, Government of Odisha. The notification was released on 23 December 2026. Eligible candidates will be able to apply online through the official website, ossc.gov.in, once the application link is activated. Candidates possessing an ",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-24T03:52:58.000Z"
+    },
+    {
+      "id": "rss-ossc-assistant-lecturer-and-instructor-recruitme",
+      "slug": "ossc-assistant-lecturer-and-instructor-recruitment-2026-apply-online-for-18-posts-freejobalert",
+      "title": "OSSC Assistant Lecturer and Instructor Recruitment 2026 - Apply Online for 18 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/35CE0E82",
+      "applicationStartDate": "2026-12-24",
+      "lastDateToApply": "2027-02-07",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 18,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://www.ossc.gov.in/Public/OSSC/Default.aspx",
+      "applyOnlineLink": "#",
+      "category": "SSC Jobs",
+      "qualifications": [
+        "SSC Jobs",
+        "Engineers",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The Odisha Staff Selection Commission (OSSC) has released the OSSC Assistant Lecturer and Instructor Recruitment 2026 notification for 18 Group B vacancies under the Odia Language, Literature and Culture Department, Government of Odisha. Online registration will commence on 5 January 2027 and close on 7 February 2027. Eligible candidates can submit their completed online application forms until 7 February 2027 through the official website, ossc.g",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-24T04:10:19.000Z"
+    },
+    {
+      "id": "rss-manipur-police-recruitment-2026-2698-constable-s",
+      "slug": "manipur-police-recruitment-2026-2698-constable-si-and-other-posts-freejobalert",
+      "title": "Manipur Police Recruitment 2026 - 2698 Constable, SI and Other Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/F90C081E",
+      "applicationStartDate": "2026-12-24",
+      "lastDateToApply": "2026-12-31",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 2698,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://manipurpolice.gov.in/wp-content/uploads/2026/12/CORRIGENDUM-FORM-FILL-UP-last-date-31.pdf",
+      "applyOnlineLink": "#",
+      "category": "Police Jobs",
+      "qualifications": [
+        "Police Jobs",
+        "Diploma Holders"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Update: The Manipur Police Headquarters notification dated 17 December 2026 extends the last date for submitting filled application forms to the concerned District Superintendent of Police to 31 December 2026. Employment Exchange-sponsored candidate lists must now reach Police Headquarters in hard and soft copy by 10 January 2027. Update: The Manipur Police corrigendum dated 10 November 2026 extends the last date for submitting application forms ",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-24T04:11:33.000Z"
+    },
+    {
+      "id": "rss-pbti-recruitment-2026-apply-offline-for-7-scient",
+      "slug": "pbti-recruitment-2026-apply-offline-for-7-scientific-assistant-assistant-scientific-officer-and-",
+      "title": "PBTI Recruitment 2026 – Apply Offline for 7 Scientific Assistant, Assistant Scientific Officer and More Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/62770C0D",
+      "applicationStartDate": "2026-12-24",
+      "lastDateToApply": "2026-12-31",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 7,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://pbtilabs.punjab.gov.in/pdf/Draft---Corrigendum-dt-23-12-226.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Punjab Biotechnology Incubator (PBTI), Department of Science, Technology & Environment, Government of Punjab, has invited applications for 7 posts: Administrative cum Finance & Accounts Officer, Assistant Scientific Officer (Analytical/Instrumentation), Junior Scientific Officer (Analytical/Instrumentation) and four Scientific Assistant posts. The posts are filled through direct recruitment purely on a contractual basis for 5 years. The last date",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-24T04:17:00.000Z"
+    },
+    {
+      "id": "rss-goa-ssc-group-c-recruitment-2026-apply-online-fo",
+      "slug": "goa-ssc-group-c-recruitment-2026-apply-online-for-676-mts-driver-sailor-and-other-posts-freejoba",
+      "title": "Goa SSC Group C Recruitment 2026 - Apply Online for 676 MTS, Driver, Sailor and Other Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/E30C102E",
+      "applicationStartDate": "2026-12-24",
+      "lastDateToApply": "2027-01-04",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://gssc.goa.gov.in/docs/recruitment/candidates/advertisements/brief-advt-no-5-year-2026-dated-14-12-2026.pdf",
+      "applyOnlineLink": "#",
+      "category": "SSC Jobs",
+      "qualifications": [
+        "SSC Jobs",
+        "10th Pass Jobs",
+        "Diploma Holders"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Update: A supplementary notice dated 23 December 2026 changes the Skill Test/PET ratio after CBT II: 5 times the posts for Sailor, Police Constable (Band) and Milkman, 6 times for Police Constable (Cook Helper) and 10 times for Assistant Cook (both departments) and Field Khalasis. The Computer Proficiency Test is now held after CBT II and Skill Test/PET for the posts at Sl. No. 1, 3, 5, 6 and 9 to 26; the rest of the advertisement is unchanged. T",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-24T04:18:38.000Z"
+    },
+    {
+      "id": "rss-rcfl-officer-e1-grade-recruitment-2026-apply-onl",
+      "slug": "rcfl-officer-e1-grade-recruitment-2026-apply-online-for-10-posts-freejobalert",
+      "title": "RCFL Officer E1 Grade Recruitment 2026 – Apply Online for 10 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/D8BEB105",
+      "applicationStartDate": "2026-12-24",
+      "lastDateToApply": "2027-01-01",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 10,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "#",
+      "applyOnlineLink": "https://ibpsreg.ibps.in/rcffodec26/",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Rashtriya Chemicals and Fertilizers Limited (RCF Ltd), a Government of India Undertaking at Chembur, Mumbai, has invited online applications for 10 Officer (Finance) E1 Grade posts under Advertisement No. 10112026. The pay scale is Rs. 40,000 - 1,40,000. Applicants need CA/CMA, or a finance-specialisation PG qualification, and 2 years' post-qualification experience. Applications are made through www.rcfltd.com. The official notification does not ",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-24T04:20:43.000Z"
+    },
+    {
+      "id": "rss-ircs-kullu-recruitment-2026-apply-offline-for-7-",
+      "slug": "ircs-kullu-recruitment-2026-apply-offline-for-7-senior-prosthetist-orthotist-trans-disciplinary-",
+      "title": "IRCS Kullu Recruitment 2026 – Apply Offline for 7 Senior Prosthetist/Orthotist, Trans Disciplinary Special Educator and More Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/6CABF25F",
+      "applicationStartDate": "2026-12-24",
+      "lastDateToApply": "2026-12-26",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 7,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s368d30a9594728bc39aa24be94b319d21/uploads/2026/12/17980195497924.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Diploma Holders"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Indian Red Cross Society, District Branch, Kullu (Himachal Pradesh) has invited applications for 7 temporary posts in the District Disability Rehabilitation Centre, Kullu. The posts are Rehabilitation Psychologist or Clinical Psychologist, Sr. Prosthetist/Orthotist, Trans Disciplinary Special Educator, Vocational Counselor-cum-Computer Assistant, Early Intervention Therapist and Multi-Purpose Rehabilitation Worker. Applications on the Annexure-I ",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-24T04:22:42.000Z"
+    },
     {
       "id": "rss-sessions-judge-hyderabad-prosecuting-officer-rec",
       "slug": "sessions-judge-hyderabad-prosecuting-officer-recruitment-2026-apply-offline-freejobalert",
@@ -4515,6 +4806,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-d3a3cc2e",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 9,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 9 open jobs (137 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
+      "executedAt": "2026-12-24T04:59:33.918Z"
+    },
+    {
       "id": "sync-902d54e2",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -4825,27 +5129,14 @@
       "status": "success",
       "summary": "Synced 6 feeds: added 10 open jobs (74 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
       "executedAt": "2026-12-18T14:42:27.972Z"
-    },
-    {
-      "id": "sync-b8f408a5",
-      "runType": "scheduled_cron",
-      "sourcesChecked": 6,
-      "jobsAdded": 4,
-      "admitCardsAdded": 0,
-      "resultsAdded": 0,
-      "answerKeysAdded": 0,
-      "expiredCleaned": 0,
-      "status": "success",
-      "summary": "Synced 6 feeds: added 4 open jobs (64 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
-      "executedAt": "2026-12-18T07:47:24.025Z"
     }
   ],
   "customFeedUrl": "https://raw.githubusercontent.com/niteshuday/sarkari-job-result/master/public/feeds/jobs.json",
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-23T23:40:27.237Z",
-    "nextRunAt": "2026-12-24T00:40:32.530Z",
+    "lastRunAt": "2026-12-24T04:59:33.918Z",
+    "nextRunAt": "2026-12-24T05:59:40.347Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
