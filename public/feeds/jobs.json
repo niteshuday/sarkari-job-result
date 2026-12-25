@@ -1,15 +1,79 @@
 {
-  "generatedAt": "2026-12-25T04:49:43.557Z",
+  "generatedAt": "2026-12-25T11:57:29.073Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 147,
+    "jobs": 149,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 5
   },
   "expiredJobsCount": 19,
   "jobs": [
+    {
+      "id": "rss-deputy-commissioner-office-mandi-recruitment-202",
+      "slug": "deputy-commissioner-office-mandi-recruitment-2026-apply-offline-for-4-tehsildar-naib-tehsildar-p",
+      "title": "Deputy Commissioner Office Mandi Recruitment 2026 – Apply Offline for 4 Tehsildar, Naib Tehsildar Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/6E69D856",
+      "applicationStartDate": "2026-12-25",
+      "lastDateToApply": "2026-12-31",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 4,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s308c5433a60135c32e34f46a71175850c/uploads/2026/12/17981645808785.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The Office of the Deputy Commissioner, Mandi District, Mandi, H.P. needs retired officers for 4 posts on a remuneration basis: 1 Tehsildar and 3 Naib Tehsildar. The application form, along with all supporting documents and certificates, must reach the office of the Deputy Commissioner, Mandi on or before 31 December 2026 (05:00 PM) . Only retirees with at least 05 years of service in any wing of the Revenue Department of Himachal Pradesh before s",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-25T08:10:39.000Z"
+    },
+    {
+      "id": "rss-east-godavari-district-court-special-judicial-ma",
+      "slug": "east-godavari-district-court-special-judicial-magistrate-recruitment-2026-apply-offline-freejoba",
+      "title": "East Godavari District Court Special Judicial Magistrate Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/74432CC9",
+      "applicationStartDate": "2026-12-25",
+      "lastDateToApply": "2027-01-07",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 2,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdnbbsr.s3waas.gov.in/s3ec01a0ba2648acd23dc7a5829968ce53/uploads/2026/12/2026122587.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Office of the Principal District & Sessions Judge, East Godavari at Rajamahendravaram (East Godavari District Court), Andhra Pradesh, has invited applications for 2 posts in 2 roles under Advt No. Dis. 12505. The posts include Special Judicial Magistrate of II Class (Peddapuram), Special Judicial Magistrate of II Class (Anaparthi, 13th Finance Commission). Applications are to be sent offline and must reach the organisation by 7 January 2027. The ",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-25T09:10:25.000Z"
+    },
     {
       "id": "rss-wmd-uttarakhand-recruitment-2026-apply-online-fo",
       "slug": "wmd-uttarakhand-recruitment-2026-apply-online-for-5-consultant-hydro-geologist-and-more-posts-fr",
@@ -5123,6 +5187,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-e76d111f",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 2,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 2 open jobs (149 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
+      "executedAt": "2026-12-25T11:57:25.540Z"
+    },
+    {
       "id": "sync-ff7b50c7",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -5433,27 +5510,14 @@
       "status": "success",
       "summary": "Synced 6 feeds: added 8 open jobs (95 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
       "executedAt": "2026-12-19T15:25:15.840Z"
-    },
-    {
-      "id": "sync-23531def",
-      "runType": "scheduled_cron",
-      "sourcesChecked": 6,
-      "jobsAdded": 7,
-      "admitCardsAdded": 0,
-      "resultsAdded": 0,
-      "answerKeysAdded": 0,
-      "expiredCleaned": 0,
-      "status": "success",
-      "summary": "Synced 6 feeds: added 7 open jobs (87 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
-      "executedAt": "2026-12-19T09:57:35.607Z"
     }
   ],
   "customFeedUrl": "https://raw.githubusercontent.com/niteshuday/sarkari-job-result/master/public/feeds/jobs.json",
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-25T04:49:38.048Z",
-    "nextRunAt": "2026-12-25T05:49:43.557Z",
+    "lastRunAt": "2026-12-25T11:57:25.540Z",
+    "nextRunAt": "2026-12-25T12:57:29.073Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
