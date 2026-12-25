@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-24T23:55:46.882Z",
+  "generatedAt": "2026-12-25T04:49:43.557Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 153,
+    "jobs": 147,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 5
   },
-  "expiredJobsCount": 13,
+  "expiredJobsCount": 19,
   "jobs": [
     {
       "id": "rss-wmd-uttarakhand-recruitment-2026-apply-online-fo",
@@ -1040,38 +1040,6 @@
       "createdAt": "2026-12-23T03:52:26.000Z"
     },
     {
-      "id": "rss-upsc-cds-1-2027-last-date-extended-apply-online-",
-      "slug": "upsc-cds-1-2027-last-date-extended-apply-online-for-451-vacancies-freejobalert",
-      "title": "UPSC CDS 1 2027 Last Date Extended – Apply Online for 451 Vacancies",
-      "departmentName": "FreeJobAlert Govt Jobs",
-      "advtNumber": "FEED/2026/306C90B7",
-      "applicationStartDate": "2026-12-23",
-      "lastDateToApply": "2026-12-24",
-      "examDate": "As per Official Notice",
-      "salaryDetails": "As per Government Pay Matrix",
-      "totalVacancies": 451,
-      "jobLocation": "All India",
-      "state": "All India",
-      "officialNotificationPdf": "https://www.upsc.gov.in/exam-notification/",
-      "applyOnlineLink": "#",
-      "category": "UPSC Jobs",
-      "qualifications": [
-        "UPSC Jobs",
-        "Graduates"
-      ],
-      "ageLimit": {
-        "minAge": 18,
-        "maxAge": 30,
-        "relaxationScSt": "5 Years",
-        "relaxationObc": "3 Years",
-        "relaxationPwd": "10 Years (As per Government Rules)"
-      },
-      "shortDescription": "UPSC CDS 1 2027: The Union Public Service Commission (UPSC) has released the Combined Defence Services Examination (I), 2027 notification on 2 December 2026 under Examination Notice No. 4/2027-CDS-I. A total of 451 vacancies have been announced for admission to the Indian Military Academy (IMA), Indian Naval Academy (INA), Air Force Academy (AFA) and Officers' Training Academy (OTA). The online application process for UPSC CDS 1 2027 is scheduled",
-      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
-      "isTrending": false,
-      "createdAt": "2026-12-23T03:54:24.000Z"
-    },
-    {
       "id": "rss-rcfl-operator-trainee-recruitment-2026-27-apply-",
       "slug": "rcfl-operator-trainee-recruitment-2026-27-apply-online-for-50-posts-freejobalert",
       "title": "RCFL Operator Trainee Recruitment 2026-27 – Apply Online for 50 Posts",
@@ -1551,38 +1519,6 @@
       "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
       "isTrending": false,
       "createdAt": "2026-12-21T16:10:22.000Z"
-    },
-    {
-      "id": "rss-kanniyakumari-district-child-protection-unit-cas",
-      "slug": "kanniyakumari-district-child-protection-unit-case-worker-recruitment-2026-apply-offline-freejoba",
-      "title": "Kanniyakumari District Child Protection Unit Case Worker Recruitment 2026 – Apply Offline",
-      "departmentName": "FreeJobAlert Govt Jobs",
-      "advtNumber": "FEED/2026/17066D82",
-      "applicationStartDate": "2026-12-21",
-      "lastDateToApply": "2026-12-24",
-      "examDate": "As per Official Notice",
-      "salaryDetails": "As per Government Pay Matrix",
-      "totalVacancies": 0,
-      "jobLocation": "All India",
-      "state": "All India",
-      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s38fe0093bb30d6f8c31474bd0764e6ac0/uploads/2026/12/17978542302950.pdf",
-      "applyOnlineLink": "#",
-      "category": "State Government Jobs",
-      "qualifications": [
-        "State Government Jobs",
-        "Engineers"
-      ],
-      "ageLimit": {
-        "minAge": 18,
-        "maxAge": 30,
-        "relaxationScSt": "5 Years",
-        "relaxationObc": "3 Years",
-        "relaxationPwd": "10 Years (As per Government Rules)"
-      },
-      "shortDescription": "The District Child Protection Unit, Kanniyakumari District (Department of Children Welfare and Special Services) is filling 1 Case Worker post at the district children's help centre on a purely temporary contract basis, at a monthly consolidated pay of Rs. 18000/-. Eligible persons from Kanniyakumari district must send the application with a passport size photograph by post so that it reaches Nagercoil by 5.30 PM on 5 January 2027. The official n",
-      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
-      "isTrending": false,
-      "createdAt": "2026-12-21T16:20:25.000Z"
     },
     {
       "id": "rss-bmc-recruitment-2026-apply-offline-for-5-medical",
@@ -2159,38 +2095,6 @@
       "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
       "isTrending": false,
       "createdAt": "2026-12-19T13:40:37.000Z"
-    },
-    {
-      "id": "rss-dlsa-hyderabad-receptionist-cum-data-entry-opera",
-      "slug": "dlsa-hyderabad-receptionist-cum-data-entry-operator-recruitment-2026-apply-offline-freejobalert",
-      "title": "DLSA Hyderabad Receptionist cum Data Entry Operator Recruitment 2026 – Apply Offline",
-      "departmentName": "FreeJobAlert Govt Jobs",
-      "advtNumber": "FEED/2026/6DA05E94",
-      "applicationStartDate": "2026-12-19",
-      "lastDateToApply": "2026-12-24",
-      "examDate": "As per Official Notice",
-      "salaryDetails": "As per Government Pay Matrix",
-      "totalVacancies": 0,
-      "jobLocation": "All India",
-      "state": "All India",
-      "officialNotificationPdf": "https://cdnbbsr.s3waas.gov.in/s3ec05acf922154627f6788918f03c42b1/uploads/2026/12/2026121912.pdf",
-      "applyOnlineLink": "#",
-      "category": "State Government Jobs",
-      "qualifications": [
-        "State Government Jobs",
-        "Graduates"
-      ],
-      "ageLimit": {
-        "minAge": 18,
-        "maxAge": 30,
-        "relaxationScSt": "5 Years",
-        "relaxationObc": "3 Years",
-        "relaxationPwd": "10 Years (As per Government Rules)"
-      },
-      "shortDescription": "One post of Receptionist-cum-Data Entry Operator is open on a contractual basis in the Office of the Legal Aid Defence Counsel System (LADCS), District Legal Services Authority (Sessions Division), Hyderabad, at Rs. 15,000/- per month. Applications go by Speed Post or in an envelope personally to the office of the Secretary, District Legal Services Authority (Sessions Division), Hyderabad, and must be received on or before 24 December 2026 by 05:",
-      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
-      "isTrending": false,
-      "createdAt": "2026-12-19T13:40:48.000Z"
     },
     {
       "id": "rss-dlsa-para-legal-volunteer-recruitment-2026-apply",
@@ -3093,38 +2997,6 @@
       "createdAt": "2026-12-18T14:10:33.000Z"
     },
     {
-      "id": "rss-dhew-district-mission-coordinator-recruitment-20",
-      "slug": "dhew-district-mission-coordinator-recruitment-2026-apply-offline-freejobalert",
-      "title": "DHEW District Mission Coordinator Recruitment 2026 – Apply Offline",
-      "departmentName": "FreeJobAlert Govt Jobs",
-      "advtNumber": "FEED/2026/CD101D55",
-      "applicationStartDate": "2026-12-18",
-      "lastDateToApply": "2026-12-24",
-      "examDate": "As per Official Notice",
-      "salaryDetails": "As per Government Pay Matrix",
-      "totalVacancies": 0,
-      "jobLocation": "All India",
-      "state": "All India",
-      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s3c203d8a151612acf12457e4d67635a95/uploads/2026/12/17975808118900.pdf",
-      "applyOnlineLink": "#",
-      "category": "State Government Jobs",
-      "qualifications": [
-        "State Government Jobs",
-        "Graduates"
-      ],
-      "ageLimit": {
-        "minAge": 18,
-        "maxAge": 30,
-        "relaxationScSt": "5 Years",
-        "relaxationObc": "3 Years",
-        "relaxationPwd": "10 Years (As per Government Rules)"
-      },
-      "shortDescription": "District Hub for Empowerment of Women (DHEW), Social Welfare Department, Nagapattinam District, Tamil Nadu, has invited applications for the post of District Mission Coordinator. Applications are to be sent offline and must reach the organisation by 24 December 2026. The official notification does not specify the application fee. The official notification gives the full conditions for the post, including anything not covered in the tables on this",
-      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
-      "isTrending": false,
-      "createdAt": "2026-12-18T14:11:09.000Z"
-    },
-    {
       "id": "rss-scram-recruitment-2026-apply-offline-for-3-junio",
       "slug": "scram-recruitment-2026-apply-offline-for-3-junior-engineer-project-assistant-and-more-posts-free",
       "title": "SCRAM Recruitment 2026 – Apply Offline for 3 Junior Engineer, Project Assistant and More Posts",
@@ -3701,38 +3573,6 @@
       "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
       "isTrending": false,
       "createdAt": "2026-12-17T09:40:52.000Z"
-    },
-    {
-      "id": "rss-mwrra-recruitment-2026-apply-offline-for-12-sten",
-      "slug": "mwrra-recruitment-2026-apply-offline-for-12-stenographer-lower-clerk-typist-and-more-posts-freej",
-      "title": "MWRRA Recruitment 2026 – Apply Offline for 12 Stenographer Lower, Clerk-Typist and More Posts",
-      "departmentName": "FreeJobAlert Govt Jobs",
-      "advtNumber": "FEED/2026/E5BD6E57",
-      "applicationStartDate": "2026-12-17",
-      "lastDateToApply": "2026-12-24",
-      "examDate": "As per Official Notice",
-      "salaryDetails": "As per Government Pay Matrix",
-      "totalVacancies": 12,
-      "jobLocation": "All India",
-      "state": "All India",
-      "officialNotificationPdf": "https://mwrra.maharashtra.gov.in/wp-content/uploads/2026/12/doc06605820261216173942.pdf",
-      "applyOnlineLink": "#",
-      "category": "State Government Jobs",
-      "qualifications": [
-        "State Government Jobs",
-        "Diploma Holders"
-      ],
-      "ageLimit": {
-        "minAge": 18,
-        "maxAge": 30,
-        "relaxationScSt": "5 Years",
-        "relaxationObc": "3 Years",
-        "relaxationPwd": "10 Years (As per Government Rules)"
-      },
-      "shortDescription": "Update: MWRRA has extended the last date for the Director, Deputy Director (Enforcement, Entitlement and Regulation), Deputy Director (Groundwater) and Assistant Director posts to 24 December 2026 (5:00 PM); the other posts are unchanged (18 December 2026). MWRRA may also relax the qualification, age limit and experience rules for these posts if suitable candidates are not found. Maharashtra Water Resources Regulatory Authority (MWRRA), Mumbai, h",
-      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
-      "isTrending": false,
-      "createdAt": "2026-12-17T09:47:25.000Z"
     },
     {
       "id": "rss-up-police-si-asi-clerk-recruitment-2027-notifica",
@@ -4801,42 +4641,6 @@
       "createdAt": "2026-12-13T14:50:36.000Z"
     },
     {
-      "id": "rss-rbi-officers-grade-a-notification-2026-apply-onl",
-      "slug": "rbi-officers-grade-a-notification-2026-apply-online-fastjob",
-      "title": "RBI Officers Grade A Notification 2026 Apply Online",
-      "departmentName": "FastJob Live Feed",
-      "advtNumber": "FEED/2026/B1BE88B0",
-      "applicationStartDate": "2026-12-08",
-      "lastDateToApply": "2026-12-24",
-      "examDate": "As per Official Notice",
-      "salaryDetails": "As per Government Pay Matrix",
-      "totalVacancies": 2026,
-      "jobLocation": "All India",
-      "state": "All India",
-      "officialNotificationPdf": "https://rbi.org.in/",
-      "applyOnlineLink": "https://ibpsreg.ibps.in/rbiocsgaug26/",
-      "category": "Banking Jobs",
-      "qualifications": [
-        "Banking Jobs",
-        "10th Pass Jobs",
-        "12th Pass Jobs",
-        "Diploma Holders",
-        "Engineers",
-        "Graduates"
-      ],
-      "ageLimit": {
-        "minAge": 18,
-        "maxAge": 30,
-        "relaxationScSt": "5 Years",
-        "relaxationObc": "3 Years",
-        "relaxationPwd": "10 Years (As per Government Rules)"
-      },
-      "shortDescription": "RBI Officers Grade A Notification 2026: The Reserve Bank of India has released the application form for the Officers in Grade ‘A’ (DR) (General) in the CSG Cadre – PY 2026 post. The official website for the RBI Officers Grade A Notification 2026 Apply Online is https://rbi.org.in/ . This blog post provides comprehensive information on the RBI Officers Grade A Vacancy 2026, including educational qualifications, age limits, reservation details, syl",
-      "sourcePortal": "FastJob Live Feed Live RSS",
-      "isTrending": false,
-      "createdAt": "2026-12-08T18:43:00.000Z"
-    },
-    {
       "id": "rss-bpsc-aedo-vacancy-2026-apply-online-935-posts-fa",
       "slug": "bpsc-aedo-vacancy-2026-apply-online-935-posts-fastjob",
       "title": "BPSC AEDO Vacancy 2026 Apply Online: 935 Posts",
@@ -5319,6 +5123,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-ff7b50c7",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 0,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 6,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 0 open jobs (147 total open), 0 admit cards, 0 results, 0 answer keys; archived 6 expired.",
+      "executedAt": "2026-12-25T04:49:38.048Z"
+    },
+    {
       "id": "sync-9413e87c",
       "runType": "scheduled_cron",
       "sourcesChecked": 7,
@@ -5629,27 +5446,14 @@
       "status": "success",
       "summary": "Synced 6 feeds: added 7 open jobs (87 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
       "executedAt": "2026-12-19T09:57:35.607Z"
-    },
-    {
-      "id": "sync-6c758cac",
-      "runType": "scheduled_cron",
-      "sourcesChecked": 6,
-      "jobsAdded": 0,
-      "admitCardsAdded": 0,
-      "resultsAdded": 0,
-      "answerKeysAdded": 0,
-      "expiredCleaned": 2,
-      "status": "success",
-      "summary": "Synced 6 feeds: added 0 open jobs (80 total open), 0 admit cards, 0 results, 0 answer keys; archived 2 expired.",
-      "executedAt": "2026-12-19T03:59:11.407Z"
     }
   ],
   "customFeedUrl": "https://raw.githubusercontent.com/niteshuday/sarkari-job-result/master/public/feeds/jobs.json",
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-24T23:55:42.201Z",
-    "nextRunAt": "2026-12-25T00:55:46.882Z",
+    "lastRunAt": "2026-12-25T04:49:38.048Z",
+    "nextRunAt": "2026-12-25T05:49:43.557Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
