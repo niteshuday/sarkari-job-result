@@ -1,15 +1,80 @@
 {
-  "generatedAt": "2026-12-25T11:57:29.073Z",
+  "generatedAt": "2026-12-25T18:32:28.368Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 149,
+    "jobs": 151,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 5
   },
   "expiredJobsCount": 19,
   "jobs": [
+    {
+      "id": "rss-zp-amravati-recruitment-2026-apply-offline-for-4",
+      "slug": "zp-amravati-recruitment-2026-apply-offline-for-4-program-manager-medical-officer-and-more-posts-",
+      "title": "ZP Amravati Recruitment 2026 – Apply Offline for 4 Program Manager, Medical Officer and More Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/0647441C",
+      "applicationStartDate": "2026-12-25",
+      "lastDateToApply": "2027-01-06",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 4,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdnbbsr.s3waas.gov.in/s328b60a16b55fd531047c0c958ce14b95/uploads/2026/12/202612251331814002.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Diploma Holders",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "National Ayush Mission, District Amravati (Zilla Parishad Amravati) (ZP Amravati), Maharashtra, has invited applications for 4 posts in 4 roles under Advt No. 736/05. The posts include District Program Manager - Ayush, Ayush Medical Officer (PG), Yoga and Naturopathy Expert, Nutritionist. Applications are to be sent offline and must reach the organisation by 6 January 2027. Advt No. 736/05 gives the full conditions for each post, including anythi",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-25T14:00:33.000Z"
+    },
+    {
+      "id": "rss-dr-rml-hospital-recruitment-2026-apply-offline-f",
+      "slug": "dr-rml-hospital-recruitment-2026-apply-offline-for-4-guest-faculty-guest-lecture-faculty-and-mor",
+      "title": "Dr. RML Hospital Recruitment 2026 – Apply Offline for 4 Guest Faculty, Guest Lecture Faculty and More Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/65DA5DA6",
+      "applicationStartDate": "2026-12-25",
+      "lastDateToApply": "2026-12-25",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 4,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://rmlh.mohfw.gov.in/WriteReadData/LINKS/rtt-pages-deleted31ef0388-7560-4227-a7cb-11b0e9d8bf80.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Atal Bihari Vajpayee Institute of Medical Sciences & Dr. Ram Manohar Lohia Hospital, New Delhi (Dr. RML Hospital) has invited applications for 4 posts in 4 roles under Advt No. 10-12/26-RMLH /CON. The posts include Guest Lecture Faculty (English), Guest Lecture Faculty (Sociology), Guest Lecture Faculty (Computer), Guest Lecture Faculty (Statistics). Applications are to be sent offline and must reach the organisation by 25 December 2026. The offi",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-25T15:30:36.000Z"
+    },
     {
       "id": "rss-deputy-commissioner-office-mandi-recruitment-202",
       "slug": "deputy-commissioner-office-mandi-recruitment-2026-apply-offline-for-4-tehsildar-naib-tehsildar-p",
@@ -5187,6 +5252,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-598823d5",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 5,
+      "jobsAdded": 2,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 5 feeds: added 2 open jobs (151 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
+      "executedAt": "2026-12-25T18:32:06.128Z"
+    },
+    {
       "id": "sync-e76d111f",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -5497,27 +5575,14 @@
       "status": "success",
       "summary": "Synced 6 feeds: added 3 open jobs (98 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
       "executedAt": "2026-12-19T19:32:07.420Z"
-    },
-    {
-      "id": "sync-ecbac960",
-      "runType": "scheduled_cron",
-      "sourcesChecked": 6,
-      "jobsAdded": 8,
-      "admitCardsAdded": 0,
-      "resultsAdded": 0,
-      "answerKeysAdded": 0,
-      "expiredCleaned": 0,
-      "status": "success",
-      "summary": "Synced 6 feeds: added 8 open jobs (95 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
-      "executedAt": "2026-12-19T15:25:15.840Z"
     }
   ],
   "customFeedUrl": "https://raw.githubusercontent.com/niteshuday/sarkari-job-result/master/public/feeds/jobs.json",
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-25T11:57:25.540Z",
-    "nextRunAt": "2026-12-25T12:57:29.073Z",
+    "lastRunAt": "2026-12-25T18:32:06.128Z",
+    "nextRunAt": "2026-12-25T19:32:28.368Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
