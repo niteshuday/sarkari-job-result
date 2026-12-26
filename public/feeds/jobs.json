@@ -1,15 +1,143 @@
 {
-  "generatedAt": "2026-12-26T11:27:24.095Z",
+  "generatedAt": "2026-12-26T17:23:00.015Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 153,
+    "jobs": 157,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 5
   },
   "expiredJobsCount": 21,
   "jobs": [
+    {
+      "id": "rss-kpesrb-skilled-worker-fitter-recruitment-2027-ap",
+      "slug": "kpesrb-skilled-worker-fitter-recruitment-2027-apply-online-freejobalert",
+      "title": "KPESRB Skilled Worker Fitter Recruitment 2027 – Apply Online",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/71FD4EA3",
+      "applicationStartDate": "2026-12-26",
+      "lastDateToApply": "2027-01-22",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://kpesrb.kerala.gov.in/wp-content/uploads/2026/11/047-2026-Skilled-Worker-Fitter-FIRST-NCA-Notification-for-LC-AI-Steel-and-Industrial-Forgings-Limited.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Only Latin Catholic/Anglo Indian (LC/AI) community candidates can apply for one Skilled Worker - Fitter post in Steel and Industrial Forgings Limited (SIFL), on a pay scale of 18,750 - 24,825. The Kerala Public Enterprises (Selection & Recruitment) Board requires SSLC, a Fitter trade certificate and an apprenticeship certificate. Apply online from 22 December 2026 to 22 January 2027. The maximum age is 39 years, including age relaxation, as on th",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-26T12:45:47.000Z"
+    },
+    {
+      "id": "rss-esic-junior-engineer-recruitment-2027-apply-offl",
+      "slug": "esic-junior-engineer-recruitment-2027-apply-offline-for-4-posts-freejobalert",
+      "title": "ESIC Junior Engineer Recruitment 2027 – Apply Offline for 4 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/C21FBB88",
+      "applicationStartDate": "2026-12-26",
+      "lastDateToApply": "2027-01-31",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 4,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://esic.gov.in/attachments/recruitmentfile/ENGAGEMENT_OF_RETIRED_ENGINEERS_ON_CONTRACTUAL_BASIS_IN_WB_amp_SIKKIM_REGION_1798103521.pdf",
+      "applyOnlineLink": "#",
+      "category": "Engineers",
+      "qualifications": [
+        "Engineers",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Retired engineers can apply for four contractual Junior Engineer (JE) posts, in Civil and Electrical disciplines, at ESIC Hospital, Haldia and ESIC Hospital, Siliguri in West Bengal. The Employees' State Insurance Corporation (Ministry of Labour & Employment, Government of India), Regional Office Kolkata, offers a consolidated ₹56,000 per month to retired PSU / Semi-Government employees (non-pensionable employment) and last drawn Basic Pay minus ",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-26T13:02:15.000Z"
+    },
+    {
+      "id": "rss-dfo-latehar-recruitment-2026-apply-online-for-5-",
+      "slug": "dfo-latehar-recruitment-2026-apply-online-for-5-team-leader-rs-gis-expert-and-more-posts-freejob",
+      "title": "DFO Latehar Recruitment 2026 – Apply Online for 5 Team Leader, RS-GIS Expert and More Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/ED9EDAB2",
+      "applicationStartDate": "2026-12-26",
+      "lastDateToApply": "2027-01-08",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 5,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s3ba2fd310dcaa8781a9a652a31baf3c68/uploads/2026/12/17982713178777.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The walk-in interview is on 04 January 2027 at 11:00 AM at the Office of the Divisional Forest Officer, Latehar Forest Division, Chandandih, Latehar, Jharkhand – PIN 829206. It is for 5 contractual posts of Team Leader, RS-GIS Expert, Statistics Expert and Field Data Collector, each with a consolidated remuneration of Rs. 30,000 per month. Applications can also be sent by email on or before 04 January 2027 at 10:30 AM. The official notification d",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-26T13:40:31.000Z"
+    },
+    {
+      "id": "rss-jkssb-recruitment-2026-apply-online-for-274-sub-",
+      "slug": "jkssb-recruitment-2026-apply-online-for-274-sub-inspector-sub-inspector-posts-freejobalert",
+      "title": "JKSSB Recruitment 2026 – Apply Online for 274 Sub-Inspector, Sub-Inspector Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/F80EC4BD",
+      "applicationStartDate": "2026-12-26",
+      "lastDateToApply": "2027-02-20",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://jkssb.nic.in/Pdf/Advertisement_Notification_14OF2026_26122026.pdf",
+      "applyOnlineLink": "#",
+      "category": "Police Jobs",
+      "qualifications": [
+        "Police Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The Jammu and Kashmir Services Selection Board (JKSSB) is recruiting 274 Home Department posts, 244 Sub-Inspector and 30 Sub-Inspector (Telecommunication), in Level-6C (35700-113100). Selection involves a written test and physical tests, and only domiciles of Jammu and Kashmir can apply. Online applications run from 22 January 2027 to 20 February 2027. This direct recruitment under Advertisement Notification No. 14 of 2026 fills UT cadre police p",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-26T16:00:27.000Z"
+    },
     {
       "id": "rss-nhm-jharkhand-smo-scrutiny-list-2026-out-downloa",
       "slug": "nhm-jharkhand-smo-scrutiny-list-2026-out-download-specialist-medical-officer-candidates-list-pdf",
@@ -5315,6 +5443,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-176b1eb6",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 4,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 4 open jobs (157 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
+      "executedAt": "2026-12-26T17:22:54.896Z"
+    },
+    {
       "id": "sync-c5601edf",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -5625,27 +5766,14 @@
       "status": "success",
       "summary": "Synced 6 feeds: added 2 open jobs (101 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
       "executedAt": "2026-12-20T14:05:44.454Z"
-    },
-    {
-      "id": "sync-04554898",
-      "runType": "scheduled_cron",
-      "sourcesChecked": 5,
-      "jobsAdded": 1,
-      "admitCardsAdded": 0,
-      "resultsAdded": 0,
-      "answerKeysAdded": 0,
-      "expiredCleaned": 0,
-      "status": "success",
-      "summary": "Synced 5 feeds: added 1 open jobs (99 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
-      "executedAt": "2026-12-20T07:38:41.445Z"
     }
   ],
   "customFeedUrl": "https://raw.githubusercontent.com/niteshuday/sarkari-job-result/master/public/feeds/jobs.json",
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-26T11:27:18.439Z",
-    "nextRunAt": "2026-12-26T12:27:24.095Z",
+    "lastRunAt": "2026-12-26T17:22:54.896Z",
+    "nextRunAt": "2026-12-26T18:23:00.015Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
