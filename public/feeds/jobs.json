@@ -1,15 +1,79 @@
 {
-  "generatedAt": "2026-12-26T04:44:57.139Z",
+  "generatedAt": "2026-12-26T11:27:24.095Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 151,
+    "jobs": 153,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 5
   },
   "expiredJobsCount": 21,
   "jobs": [
+    {
+      "id": "rss-nhm-jharkhand-smo-scrutiny-list-2026-out-downloa",
+      "slug": "nhm-jharkhand-smo-scrutiny-list-2026-out-download-specialist-medical-officer-candidates-list-pdf",
+      "title": "NHM Jharkhand SMO Scrutiny List 2026 Out - Download Specialist Medical Officer Candidates List PDF",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/41EEF8D2",
+      "applicationStartDate": "2026-12-26",
+      "lastDateToApply": "2026-12-27",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://jrhms.jharkhand.gov.in/uploads/reports/e64765ad-2dd6-4b29-92a3-1ae94968cd89.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Have a question about this exam? Ask about dates, admit card or syllabus and get replies. Ananya is an aspiring job research and content writer who focuses on gathering useful employment information for students and job seekers. As a fresher, she supports recruitment content preparation by researching official job announcements and identifying essential application details. Ananya aims to create simple, engaging, and informative articles that hel",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-26T10:04:02.000Z"
+    },
+    {
+      "id": "rss-nhm-jharkhand-scrutiny-list-2026-out-download-ra",
+      "slug": "nhm-jharkhand-scrutiny-list-2026-out-download-radiologist-cardiologist-ent-other-posts-pdf-freej",
+      "title": "NHM Jharkhand Scrutiny List 2026 Out - Download Radiologist, Cardiologist, ENT & Other Posts PDF",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/C195B8BE",
+      "applicationStartDate": "2026-12-26",
+      "lastDateToApply": "2026-12-27",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://jrhms.jharkhand.gov.in/uploads/reports/9a8c1a32-1f46-49e4-a138-a50ff9080477.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Diploma Holders"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "This list only shows the applications received and screened. It is not a selection or merit list. Have a question about this exam? Ask about dates, admit card or syllabus and get replies. You can download the official PDF from the JRHMS website, jrhms.jharkhand.gov.in, where it is listed as 'Candidates List after Scrutiny - SMO Recruitment from NHM'. The direct link is given in the Important Links table above. Aarav Sharma is an experienced recru",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-26T10:11:33.000Z"
+    },
     {
       "id": "rss-esic-junior-engineer-recruitment-2026-apply-offl",
       "slug": "esic-junior-engineer-recruitment-2026-apply-offline-freejobalert",
@@ -5251,6 +5315,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-c5601edf",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 2,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 2 open jobs (153 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
+      "executedAt": "2026-12-26T11:27:18.439Z"
+    },
+    {
       "id": "sync-fba092a9",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -5561,27 +5638,14 @@
       "status": "success",
       "summary": "Synced 5 feeds: added 1 open jobs (99 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
       "executedAt": "2026-12-20T07:38:41.445Z"
-    },
-    {
-      "id": "sync-8f0f5519",
-      "runType": "scheduled_cron",
-      "sourcesChecked": 6,
-      "jobsAdded": 0,
-      "admitCardsAdded": 0,
-      "resultsAdded": 0,
-      "answerKeysAdded": 0,
-      "expiredCleaned": 1,
-      "status": "success",
-      "summary": "Synced 6 feeds: added 0 open jobs (98 total open), 0 admit cards, 0 results, 0 answer keys; archived 1 expired.",
-      "executedAt": "2026-12-20T01:42:20.852Z"
     }
   ],
   "customFeedUrl": "https://raw.githubusercontent.com/niteshuday/sarkari-job-result/master/public/feeds/jobs.json",
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-26T04:44:52.302Z",
-    "nextRunAt": "2026-12-26T05:44:57.139Z",
+    "lastRunAt": "2026-12-26T11:27:18.439Z",
+    "nextRunAt": "2026-12-26T12:27:24.095Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
