@@ -1,15 +1,47 @@
 {
-  "generatedAt": "2026-12-25T23:19:32.133Z",
+  "generatedAt": "2026-12-26T04:44:57.139Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 152,
+    "jobs": 151,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 5
   },
-  "expiredJobsCount": 19,
+  "expiredJobsCount": 21,
   "jobs": [
+    {
+      "id": "rss-esic-junior-engineer-recruitment-2026-apply-offl",
+      "slug": "esic-junior-engineer-recruitment-2026-apply-offline-freejobalert",
+      "title": "ESIC Junior Engineer Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/92A0F156",
+      "applicationStartDate": "2026-12-26",
+      "lastDateToApply": "2027-01-20",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://esic.gov.in/attachments/recruitmentfile/ENGAGEMENT_OF_RETIRED_ENGINEERS_ON_CONTRACTUAL_BASIS_1798114274.pdf",
+      "applyOnlineLink": "#",
+      "category": "Engineers",
+      "qualifications": [
+        "Engineers",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The Employees' State Insurance Corporation (ESIC), Regional Office, Andhra Pradesh Region, is engaging retired engineers on a purely contractual basis as Junior Engineer (JE) in Civil and Electrical disciplines, with a consolidated ₹56,000 per month for retired PSU / Semi-Government employees. Only retired Central/State Government and PSU/Semi-Government employees who held JE or AE at retirement may apply. Applications must reach by 20 January 20",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-26T03:30:55.000Z"
+    },
     {
       "id": "rss-vamnicom-consultant-recruitment-2026-apply-offli",
       "slug": "vamnicom-consultant-recruitment-2026-apply-offline-freejobalert",
@@ -74,38 +106,6 @@
       "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
       "isTrending": false,
       "createdAt": "2026-12-25T14:00:33.000Z"
-    },
-    {
-      "id": "rss-dr-rml-hospital-recruitment-2026-apply-offline-f",
-      "slug": "dr-rml-hospital-recruitment-2026-apply-offline-for-4-guest-faculty-guest-lecture-faculty-and-mor",
-      "title": "Dr. RML Hospital Recruitment 2026 – Apply Offline for 4 Guest Faculty, Guest Lecture Faculty and More Posts",
-      "departmentName": "FreeJobAlert Govt Jobs",
-      "advtNumber": "FEED/2026/65DA5DA6",
-      "applicationStartDate": "2026-12-25",
-      "lastDateToApply": "2026-12-25",
-      "examDate": "As per Official Notice",
-      "salaryDetails": "As per Government Pay Matrix",
-      "totalVacancies": 4,
-      "jobLocation": "All India",
-      "state": "All India",
-      "officialNotificationPdf": "https://rmlh.mohfw.gov.in/WriteReadData/LINKS/rtt-pages-deleted31ef0388-7560-4227-a7cb-11b0e9d8bf80.pdf",
-      "applyOnlineLink": "#",
-      "category": "State Government Jobs",
-      "qualifications": [
-        "State Government Jobs",
-        "Engineers"
-      ],
-      "ageLimit": {
-        "minAge": 18,
-        "maxAge": 30,
-        "relaxationScSt": "5 Years",
-        "relaxationObc": "3 Years",
-        "relaxationPwd": "10 Years (As per Government Rules)"
-      },
-      "shortDescription": "Atal Bihari Vajpayee Institute of Medical Sciences & Dr. Ram Manohar Lohia Hospital, New Delhi (Dr. RML Hospital) has invited applications for 4 posts in 4 roles under Advt No. 10-12/26-RMLH /CON. The posts include Guest Lecture Faculty (English), Guest Lecture Faculty (Sociology), Guest Lecture Faculty (Computer), Guest Lecture Faculty (Statistics). Applications are to be sent offline and must reach the organisation by 25 December 2026. The offi",
-      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
-      "isTrending": false,
-      "createdAt": "2026-12-25T15:30:36.000Z"
     },
     {
       "id": "rss-deputy-commissioner-office-mandi-recruitment-202",
@@ -3222,39 +3222,6 @@
       "createdAt": "2026-12-18T06:40:26.000Z"
     },
     {
-      "id": "rss-kmb-registering-authority-recruitment-2026-apply",
-      "slug": "kmb-registering-authority-recruitment-2026-apply-online-freejobalert",
-      "title": "KMB Registering Authority Recruitment 2026 – Apply Online",
-      "departmentName": "FreeJobAlert Govt Jobs",
-      "advtNumber": "FEED/2026/04F5B3F2",
-      "applicationStartDate": "2026-12-18",
-      "lastDateToApply": "2026-12-25",
-      "examDate": "As per Official Notice",
-      "salaryDetails": "As per Government Pay Matrix",
-      "totalVacancies": 0,
-      "jobLocation": "All India",
-      "state": "All India",
-      "officialNotificationPdf": "https://cmd.kerala.gov.in/wp-content/uploads/2026/12/KERALA-MARITIME-BOARD-notification.pdf",
-      "applyOnlineLink": "#",
-      "category": "State Government Jobs",
-      "qualifications": [
-        "State Government Jobs",
-        "Diploma Holders",
-        "Engineers"
-      ],
-      "ageLimit": {
-        "minAge": 18,
-        "maxAge": 30,
-        "relaxationScSt": "5 Years",
-        "relaxationObc": "3 Years",
-        "relaxationPwd": "10 Years (As per Government Rules)"
-      },
-      "shortDescription": "Quick answer: Kerala Maritime Board (KMB) has announced 1 vacancy for Registering Authority. Apply online by 27 December 2026. Qualification: Any Graduate, maximum age 62 years. Job location: Kerala. The notification PDF, application link, fee, salary and selection process are given below. Kerala Maritime Board (KMB), a statutory board of the Government of Kerala, is filling one post of Registering Authority on contract at a consolidated pay of R",
-      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
-      "isTrending": false,
-      "createdAt": "2026-12-18T06:50:25.000Z"
-    },
-    {
       "id": "rss-iica-research-associate-rbi-research-chair-recru",
       "slug": "iica-research-associate-rbi-research-chair-recruitment-2026-apply-online-freejobalert",
       "title": "IICA Research Associate (RBI Research Chair) Recruitment 2026 – Apply Online",
@@ -5284,6 +5251,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-fba092a9",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 1,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 2,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 1 open jobs (151 total open), 0 admit cards, 0 results, 0 answer keys; archived 2 expired.",
+      "executedAt": "2026-12-26T04:44:52.302Z"
+    },
+    {
       "id": "sync-218d78c7",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -5594,27 +5574,14 @@
       "status": "success",
       "summary": "Synced 6 feeds: added 0 open jobs (98 total open), 0 admit cards, 0 results, 0 answer keys; archived 1 expired.",
       "executedAt": "2026-12-20T01:42:20.852Z"
-    },
-    {
-      "id": "sync-c6b1c492",
-      "runType": "scheduled_cron",
-      "sourcesChecked": 6,
-      "jobsAdded": 1,
-      "admitCardsAdded": 0,
-      "resultsAdded": 0,
-      "answerKeysAdded": 0,
-      "expiredCleaned": 0,
-      "status": "success",
-      "summary": "Synced 6 feeds: added 1 open jobs (99 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
-      "executedAt": "2026-12-19T22:48:09.293Z"
     }
   ],
   "customFeedUrl": "https://raw.githubusercontent.com/niteshuday/sarkari-job-result/master/public/feeds/jobs.json",
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-25T23:19:26.193Z",
-    "nextRunAt": "2026-12-26T00:19:32.133Z",
+    "lastRunAt": "2026-12-26T04:44:52.302Z",
+    "nextRunAt": "2026-12-26T05:44:57.139Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
