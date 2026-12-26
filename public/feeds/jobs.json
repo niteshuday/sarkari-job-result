@@ -1,15 +1,111 @@
 {
-  "generatedAt": "2026-12-26T17:23:00.015Z",
+  "generatedAt": "2026-12-26T21:25:54.505Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 157,
+    "jobs": 160,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 5
   },
   "expiredJobsCount": 21,
   "jobs": [
+    {
+      "id": "rss-kpesrb-skilled-worker-draughtsman-recruitment-20",
+      "slug": "kpesrb-skilled-worker-draughtsman-recruitment-2026-apply-online-freejobalert",
+      "title": "KPESRB Skilled Worker - Draughtsman Recruitment 2026 – Apply Online",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/0D73B282",
+      "applicationStartDate": "2026-12-26",
+      "lastDateToApply": "2027-01-22",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://kpesrb.kerala.gov.in/wp-content/uploads/2026/11/049-2026-Skilled-Worker-Draughtsman-Mechanical-THIRD-NCA-Notification-for-E-T-B-Steel-and-Industrial-Forgings-Limited.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "KPESRB Recruitment 2026 offers one permanent Skilled Worker - Draughtsman (Mechanical) post in Steel and Industrial Forgings Limited (SIFL), earmarked for the Ezhava/Thiyya/Billava (E/T/B) community, with a pay scale of 18,750 - 24,825. Candidates need SSLC, a National Trade Certificate in the trade and a National Apprenticeship Certificate. Apply online to the Kerala Public Enterprises (Selection & Recruitment) Board by 22 January 2027 . One per",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-26T12:30:30.000Z"
+    },
+    {
+      "id": "rss-mhc-recruitment-2026-apply-online-for-143-photoc",
+      "slug": "mhc-recruitment-2026-apply-online-for-143-photocopier-operator-junior-transcriptor-and-more-post",
+      "title": "MHC Recruitment 2026 – Apply Online for 143 Photocopier Operator, Junior Transcriptor and More Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/18AF799A",
+      "applicationStartDate": "2026-12-26",
+      "lastDateToApply": "2027-01-27",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 143,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://www.mhc.tn.gov.in/recruitment/docs/NOTIFICATION%20for%20Junior%20Transcriptor,%20Bearer,%20Transport%20Assistant%20-2026.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The High Court of Madras is recruiting 143 staff for the Madras High Court Service: 113 Junior Transcriptors, 25 Transport Assistants / Chauffeurs, 4 Photocopier Operators and 1 Bearer, with pay from Rs.21,700 to Rs.92,300. Selection is through a written examination followed by a skill or practical test, plus a viva-voce for Bearer. Candidates must hold the required qualifications on 27 December 2026 and apply online by 27 January 2027. This is a",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-26T20:00:41.000Z"
+    },
+    {
+      "id": "rss-svims-faculty-recruitment-2026-apply-offline-for",
+      "slug": "svims-faculty-recruitment-2026-apply-offline-for-76-professor-associate-assistant-professor-post",
+      "title": "SVIMS Faculty Recruitment 2026 – Apply Offline for 76 Professor, Associate & Assistant Professor Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/65C94E06",
+      "applicationStartDate": "2026-12-26",
+      "lastDateToApply": "2027-01-20",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 76,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://svimstpt.ap.nic.in/jobs_files/facultynoti-27122026.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Sri Venkateswara Institute of Medical Sciences (SVIMS), Tirupati, is filling 76 medical faculty posts , including backlog, on regular basis as Assistant Professor, Associate Professor and Professor in ten departments, with pay from Rs.101500 to Rs.211400. Only persons professing Hindu religion should apply. The hard copy application must be sent to the Registrar on or before 20 January 2027 by 5 PM . All three posts need a medical qualification u",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-26T20:10:31.000Z"
+    },
     {
       "id": "rss-kpesrb-skilled-worker-fitter-recruitment-2027-ap",
       "slug": "kpesrb-skilled-worker-fitter-recruitment-2027-apply-online-freejobalert",
@@ -5443,6 +5539,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-b4882341",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 3,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 3 open jobs (160 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
+      "executedAt": "2026-12-26T21:25:49.808Z"
+    },
+    {
       "id": "sync-176b1eb6",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -5753,27 +5862,14 @@
       "status": "success",
       "summary": "Synced 6 feeds: added 1 open jobs (102 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
       "executedAt": "2026-12-20T19:04:52.276Z"
-    },
-    {
-      "id": "sync-2aab96f2",
-      "runType": "scheduled_cron",
-      "sourcesChecked": 6,
-      "jobsAdded": 2,
-      "admitCardsAdded": 0,
-      "resultsAdded": 0,
-      "answerKeysAdded": 0,
-      "expiredCleaned": 0,
-      "status": "success",
-      "summary": "Synced 6 feeds: added 2 open jobs (101 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
-      "executedAt": "2026-12-20T14:05:44.454Z"
     }
   ],
   "customFeedUrl": "https://raw.githubusercontent.com/niteshuday/sarkari-job-result/master/public/feeds/jobs.json",
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-26T17:22:54.896Z",
-    "nextRunAt": "2026-12-26T18:23:00.015Z",
+    "lastRunAt": "2026-12-26T21:25:49.808Z",
+    "nextRunAt": "2026-12-26T22:25:54.505Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
