@@ -1,15 +1,111 @@
 {
-  "generatedAt": "2026-12-27T08:15:51.296Z",
+  "generatedAt": "2026-12-27T15:52:49.511Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 156,
+    "jobs": 159,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 5
   },
   "expiredJobsCount": 25,
   "jobs": [
+    {
+      "id": "rss-apcrda-recruitment-2026-apply-online-for-10-prin",
+      "slug": "apcrda-recruitment-2026-apply-online-for-10-principal-planner-senior-planner-and-more-posts-free",
+      "title": "APCRDA Recruitment 2026 – Apply Online for 10 Principal Planner, Senior Planner and More Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/77F00958",
+      "applicationStartDate": "2026-12-27",
+      "lastDateToApply": "2027-01-09",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 10,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://crda.ap.gov.in/apcrdacommuni/Media/APCRDADOCS/Careers/Notifications/ce7dbad1a05f41e49fc724086b71af5e.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The Andhra Pradesh Capital Region Development Authority (APCRDA), Amaravati, is engaging 10 professionals on contract in the Infrastructure Planning Section of its Urban Services Division: 1 Principal Planner, 1 Senior Planner, 4 Associate Planners and 4 Assistant Planners, on consolidated pay of ₹1,00,000 to ₹2,50,000 a month. The essential qualification is a 4-year graduation in civil engineering or planning and a master's in infrastructure pla",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-27T09:10:28.000Z"
+    },
+    {
+      "id": "rss-district-and-sessions-judge-ludhiana-process-ser",
+      "slug": "district-and-sessions-judge-ludhiana-process-server-recruitment-2026-apply-offline-freejobalert",
+      "title": "District and Sessions Judge, Ludhiana Process Server Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/7FF0EA77",
+      "applicationStartDate": "2026-12-27",
+      "lastDateToApply": "2027-01-11",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 3,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdnbbsr.s3waas.gov.in/s3ec03cfcce0621b49c983991ead4c3d4d/uploads/2026/12/2026122798.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Office of the District and Sessions Judge, Ludhiana, Punjab, has invited applications for 3 posts of Process Server under Advt No. 5 OF 2026. Applications are to be sent offline and must reach the organisation by 11 January 2027. The official notification does not specify the application fee. Advt No. 5 OF 2026 gives the full conditions for the post, including anything not covered in the tables on this page. Read it before applying. The download ",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-27T14:20:35.000Z"
+    },
+    {
+      "id": "rss-ludhiana-district-court-recruitment-2026-apply-o",
+      "slug": "ludhiana-district-court-recruitment-2026-apply-offline-for-23-peon-process-server-posts-freejoba",
+      "title": "Ludhiana District Court Recruitment 2026 – Apply Offline for 23 Peon, Process Server Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/C44DEC75",
+      "applicationStartDate": "2026-12-27",
+      "lastDateToApply": "2027-01-11",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 23,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdnbbsr.s3waas.gov.in/s3ec03cfcce0621b49c983991ead4c3d4d/uploads/2026/12/2026122787.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Office of the District & Sessions Judge, Ludhiana (Ludhiana District Court), Punjab, has invited applications for 23 posts in 2 roles under Advt No. 6249/G. The posts include Peon, Process Server. Applications are to be sent offline and must reach the organisation by 11 January 2027. The official notification does not specify the application fee. Advt No. 6249/G gives the full conditions for each post, including anything not covered in the tables",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-27T14:20:57.000Z"
+    },
     {
       "id": "rss-kpesrb-skilled-worker-draughtsman-recruitment-20",
       "slug": "kpesrb-skilled-worker-draughtsman-recruitment-2026-apply-online-freejobalert",
@@ -5411,6 +5507,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-34750620",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 3,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 3 open jobs (159 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
+      "executedAt": "2026-12-27T15:52:43.310Z"
+    },
+    {
       "id": "sync-b09f544a",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -5721,27 +5830,14 @@
       "status": "success",
       "summary": "Synced 6 feeds: added 4 open jobs (104 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
       "executedAt": "2026-12-21T12:37:48.497Z"
-    },
-    {
-      "id": "sync-eb6fb1ce",
-      "runType": "scheduled_cron",
-      "sourcesChecked": 3,
-      "jobsAdded": 0,
-      "admitCardsAdded": 0,
-      "resultsAdded": 0,
-      "answerKeysAdded": 0,
-      "expiredCleaned": 2,
-      "status": "success",
-      "summary": "Synced 3 feeds: added 0 open jobs (100 total open), 0 admit cards, 0 results, 0 answer keys; archived 2 expired.",
-      "executedAt": "2026-12-21T04:08:47.819Z"
     }
   ],
   "customFeedUrl": "https://raw.githubusercontent.com/niteshuday/sarkari-job-result/master/public/feeds/jobs.json",
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-27T08:15:46.009Z",
-    "nextRunAt": "2026-12-27T09:15:51.296Z",
+    "lastRunAt": "2026-12-27T15:52:43.310Z",
+    "nextRunAt": "2026-12-27T16:52:49.511Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
