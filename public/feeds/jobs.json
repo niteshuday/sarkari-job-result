@@ -1,15 +1,48 @@
 {
-  "generatedAt": "2026-12-27T15:52:49.511Z",
+  "generatedAt": "2026-12-27T20:23:44.896Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 159,
+    "jobs": 160,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 5
   },
   "expiredJobsCount": 25,
   "jobs": [
+    {
+      "id": "rss-punjab-and-haryana-high-court-additional-distric",
+      "slug": "punjab-and-haryana-high-court-additional-district-sessions-judge-recruitment-2026-apply-online-f",
+      "title": "Punjab and Haryana High Court Additional District & Sessions Judge Recruitment 2026 – Apply Online for 32 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/C1CBEACA",
+      "applicationStartDate": "2026-12-27",
+      "lastDateToApply": "2027-01-31",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 32,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://highcourtchd.gov.in/sub_pages/left_menu/recruitments/judicialofficers/openings/advts_hsjs_28122026_ae710.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Diploma Holders",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The High Court of Punjab & Haryana, Chandigarh will take online applications from 05.01.2027 to 31.01.2027 for 32 posts of Additional District & Sessions Judge in the Haryana Superior Judicial Service, filled by direct recruitment (25% quota) under Rule 6(1)(c) of the Haryana Superior Judicial Service Rules, 2007. Eligible Advocates and persons in the Subordinate Judicial Service can apply, aged not less than 35 and not more than 45 years on 31.0",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-27T19:40:20.000Z"
+    },
     {
       "id": "rss-apcrda-recruitment-2026-apply-online-for-10-prin",
       "slug": "apcrda-recruitment-2026-apply-online-for-10-principal-planner-senior-planner-and-more-posts-free",
@@ -5507,6 +5540,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-37d7d4cd",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 1,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 1 open jobs (160 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
+      "executedAt": "2026-12-27T20:23:40.033Z"
+    },
+    {
       "id": "sync-34750620",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -5817,27 +5863,14 @@
       "status": "success",
       "summary": "Synced 6 feeds: added 8 open jobs (112 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
       "executedAt": "2026-12-21T21:27:54.292Z"
-    },
-    {
-      "id": "sync-e1bd5214",
-      "runType": "scheduled_cron",
-      "sourcesChecked": 6,
-      "jobsAdded": 4,
-      "admitCardsAdded": 0,
-      "resultsAdded": 0,
-      "answerKeysAdded": 0,
-      "expiredCleaned": 0,
-      "status": "success",
-      "summary": "Synced 6 feeds: added 4 open jobs (104 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
-      "executedAt": "2026-12-21T12:37:48.497Z"
     }
   ],
   "customFeedUrl": "https://raw.githubusercontent.com/niteshuday/sarkari-job-result/master/public/feeds/jobs.json",
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-27T15:52:43.310Z",
-    "nextRunAt": "2026-12-27T16:52:49.511Z",
+    "lastRunAt": "2026-12-27T20:23:40.033Z",
+    "nextRunAt": "2026-12-27T21:23:44.896Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
