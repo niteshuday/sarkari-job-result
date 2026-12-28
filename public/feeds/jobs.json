@@ -1,15 +1,176 @@
 {
-  "generatedAt": "2026-12-28T00:37:37.171Z",
+  "generatedAt": "2026-12-28T07:45:36.054Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 156,
+    "jobs": 161,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 5
   },
   "expiredJobsCount": 29,
   "jobs": [
+    {
+      "id": "rss-national-library-lis-intern-recruitment-2026-app",
+      "slug": "national-library-lis-intern-recruitment-2026-apply-online-for-25-posts-freejobalert",
+      "title": "National Library LIS Intern Recruitment 2026 – Apply Online for 25 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/CBB41478",
+      "applicationStartDate": "2026-12-28",
+      "lastDateToApply": "2026-12-31",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 25,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://nationallibrary.gov.in/home/download/NjY0OTJjNjY3ZDdhZTFlNWQwNzIzN2U1NzY4Y2UwNGZmOWI4YmM4NjBkNjE1ZWQ4MTA2NmIyZjhiNThmNmNmYWM4NTFlYzBhODhkYmNlNDhkOGFjMzNkNjUxMGUzOGM5M2Y3Y2UxYjBkY2ZkYjk1YTNiMTZlY2Y0MzU4MjQ3NDBHOFFteU43YnJsRXRxU3ZXaTNXaWtYUFFxbko4aDVFb2dxVTFnQzdaMVhnZ3RVOFdiak1IbmVrK0VvZmYwQk5TVkNmVjdhVEt1aXgwZ2k0QWtWYldDZz09",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The official notification does not specify the last date or the application fee. Candidates should check the official notification for the full eligibility conditions of each language position. Selection runs in this order: short-listing on merit, then an examination on LIS (MCQ), a practical exam and an interview. The Top-Scorer in each language would be selected as LIS Intern, and a panel would be drawn accordingly. Applications are short-liste",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-28T06:22:13.000Z"
+    },
+    {
+      "id": "rss-aniidco-consultant-recruitment-2026-walkin-freej",
+      "slug": "aniidco-consultant-recruitment-2026-walkin-freejobalert",
+      "title": "ANIIDCO Consultant Recruitment 2026 – Walkin",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/D3945631",
+      "applicationStartDate": "2026-12-28",
+      "lastDateToApply": "2027-01-06",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-905-Details%20of%20Consultant%20Portal%20Publication.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Andaman and Nicobar Islands Integrated Development Corporation Limited (ANIIDCO), New Delhi, has invited applications for the post of Consultant. Selection is through a walk-in interview on 12 January 2027. The venue is given in the official notification (see the link below). The official notification does not specify the application fee. The official notification gives the full conditions for the post, including anything not covered in the table",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-28T06:23:03.000Z"
+    },
+    {
+      "id": "rss-icds-daman-recruitment-2026-walkin-for-7-anganwa",
+      "slug": "icds-daman-recruitment-2026-walkin-for-7-anganwadi-worker-anganwadi-helper-posts-freejobalert",
+      "title": "ICDS Daman Recruitment 2026 – Walkin for 7 Anganwadi Worker, Anganwadi Helper Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/290C70B3",
+      "applicationStartDate": "2026-12-28",
+      "lastDateToApply": "2027-01-11",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 7,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2026/12/202612281008733982.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Child Development Project Department, Daman, Administration of the Union Territory of Dadra and Nagar Haveli and Daman and Diu (ICDS Daman) has invited applications for 7 posts in 2 roles under Advt No. ICDS/CDPO/AWC/2026-27/217. The posts include Anganwadi Worker, Anganwadi Helper. Selection is through a walk-in interview on 12 January 2027. The venue is given in the official notification (see the link below). The official notification does not ",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-28T06:24:21.000Z"
+    },
+    {
+      "id": "rss-pr-ccit-delhi-stenographer-grade-i-recruitment-2",
+      "slug": "pr-ccit-delhi-stenographer-grade-i-recruitment-2026-apply-offline-for-151-posts-freejobalert",
+      "title": "Pr.CCIT Delhi Stenographer Grade I Recruitment 2026 – Apply Offline for 151 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/75F0379A",
+      "applicationStartDate": "2026-12-28",
+      "lastDateToApply": "2027-01-15",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 151,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://incometaxdelhi.gov.in/pdf/whatsnewfiles/122826110856Steno%20Deputation%202026.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Office of the Principal Chief Commissioner of Income Tax, Delhi (Pr.CCIT Delhi), New Delhi, has invited applications for 151 posts of Stenographer Grade I under Advt No. Pr.CCIT/Pers./Deputation/Steno-I/2026-27/14539. Applications are to be sent offline and must reach the organisation by 15 January 2027. The official notification does not specify the application fee. Advt No. Pr.CCIT/Pers./Deputation/Steno-I/2026-27/14539 gives the full condition",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-28T06:40:23.000Z"
+    },
+    {
+      "id": "rss-mahabubabad-district-recruitment-2026-apply-offl",
+      "slug": "mahabubabad-district-recruitment-2026-apply-offline-for-8-typist-junior-assistant-and-more-posts",
+      "title": "Mahabubabad District Recruitment 2026 – Apply Offline for 8 Typist, Junior Assistant and More Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/2A3F366D",
+      "applicationStartDate": "2026-12-28",
+      "lastDateToApply": "2027-01-07",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 8,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s3a3f390d88e4c41f2747bfa2f1b5f87db/uploads/2026/12/17980056501942.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Diploma Holders",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Eight backlog posts reserved for persons with disabilities – Typist, Junior Assistant, Office Subordinate (2), Night Watchman, Public Health Worker, Cook and Kamati – are to be filled in various departments of Mahabubabad district, and all eight vacancies fall in the Blind category. Only disabled candidates belonging to Mahabubabad district can apply, by submitting a paper application to the District Welfare Officer, Women, Children, Disabled and",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-28T06:47:26.000Z"
+    },
     {
       "id": "rss-punjab-and-haryana-high-court-additional-distric",
       "slug": "punjab-and-haryana-high-court-additional-district-sessions-judge-recruitment-2026-apply-online-f",
@@ -5412,6 +5573,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-82bbeac8",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 5,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 5 open jobs (161 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
+      "executedAt": "2026-12-28T07:45:30.365Z"
+    },
+    {
       "id": "sync-942d9995",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -5722,27 +5896,14 @@
       "status": "success",
       "summary": "Synced 6 feeds: added 4 open jobs (114 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
       "executedAt": "2026-12-22T11:00:26.325Z"
-    },
-    {
-      "id": "sync-f710ba5e",
-      "runType": "scheduled_cron",
-      "sourcesChecked": 6,
-      "jobsAdded": 1,
-      "admitCardsAdded": 0,
-      "resultsAdded": 0,
-      "answerKeysAdded": 0,
-      "expiredCleaned": 3,
-      "status": "success",
-      "summary": "Synced 6 feeds: added 1 open jobs (110 total open), 0 admit cards, 0 results, 0 answer keys; archived 3 expired.",
-      "executedAt": "2026-12-22T03:01:50.567Z"
     }
   ],
   "customFeedUrl": "https://raw.githubusercontent.com/niteshuday/sarkari-job-result/master/public/feeds/jobs.json",
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-28T00:37:32.349Z",
-    "nextRunAt": "2026-12-28T01:37:37.171Z",
+    "lastRunAt": "2026-12-28T07:45:30.365Z",
+    "nextRunAt": "2026-12-28T08:45:36.054Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
