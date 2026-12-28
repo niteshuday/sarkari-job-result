@@ -1,15 +1,303 @@
 {
-  "generatedAt": "2026-12-28T07:45:36.054Z",
+  "generatedAt": "2026-12-28T18:37:08.569Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 161,
+    "jobs": 170,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 5
   },
   "expiredJobsCount": 29,
   "jobs": [
+    {
+      "id": "rss-apmdc-assistant-manager-recruitment-2026-apply-o",
+      "slug": "apmdc-assistant-manager-recruitment-2026-apply-offline-freejobalert",
+      "title": "APMDC Assistant Manager Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/A2A2E376",
+      "applicationStartDate": "2026-12-28",
+      "lastDateToApply": "2027-01-11",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 1,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://apmdc.ap.gov.in/wp-content/uploads/2026/12/6b2cedf323df1c5bc74fefa7.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The Andhra Pradesh Mineral Development Corporation Limited (APMDC), a Government of Andhra Pradesh undertaking, is filling 1 post of Assistant Manager (Mining) on contract at its Barytes Project, Mangampet, Annamayya District. Applications go by post or email to [email protected] and must be received on or before 11 January 2027 by 5:00 PM; the pay is ₹65,000 per month, consolidated. The official notification does not specify the application fee.",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-28T14:30:58.000Z"
+    },
+    {
+      "id": "rss-mpigr-recruitment-2026-apply-online-for-8-steno-",
+      "slug": "mpigr-recruitment-2026-apply-online-for-8-steno-typist-assistant-posts-freejobalert",
+      "title": "MPIGR Recruitment 2026 – Apply Online for 8 Steno Typist, Assistant Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/2B8BBD55",
+      "applicationStartDate": "2026-12-28",
+      "lastDateToApply": "2027-01-23",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 8,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://iforms.mponline.gov.in/",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Office of the Inspector General of Registration and Superintendent of Stamps, Madhya Pradesh (MPIGR) has invited applications for 8 posts in 2 roles. The posts include Steno Typist, Assistant Grade-3. Applications are accepted online until 23 January 2027. The official notification gives the full conditions for each post, including anything not covered in the tables on this page. Read it before applying. The download link is in the Important Link",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-28T14:31:23.000Z"
+    },
+    {
+      "id": "rss-jnpa-deputy-chief-vigilance-officer-recruitment-",
+      "slug": "jnpa-deputy-chief-vigilance-officer-recruitment-2026-apply-offline-freejobalert",
+      "title": "JNPA Deputy Chief Vigilance Officer Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/441F5D4F",
+      "applicationStartDate": "2026-12-28",
+      "lastDateToApply": "2027-01-22",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://www.jnport.gov.in/uploads/content_manager/Dy__Chief_Vigilance_Add_New.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Jawaharlal Nehru Port Authority (JNPA), Navi Mumbai, Maharashtra, has invited applications for the post of Deputy Chief Vigilance Officer under Advt No. A/P/E/A-06/2026/1607. Applications are to be sent offline and must reach the organisation by 22 January 2027. The official notification does not specify the application fee. Advt No. A/P/E/A-06/2026/1607 gives the full conditions for the post, including anything not covered in the tables on this ",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-28T14:40:19.000Z"
+    },
+    {
+      "id": "rss-wdra-consultant-recruitment-2026-apply-offline-f",
+      "slug": "wdra-consultant-recruitment-2026-apply-offline-freejobalert",
+      "title": "WDRA Consultant Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/25352308",
+      "applicationStartDate": "2026-12-28",
+      "lastDateToApply": "2027-01-28",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://wdra.gov.in/documents/d/wdra/advt-outstation-consultant-chennai-28122026",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The Warehousing Development and Regulatory Authority (WDRA), Government of India, has one Outstation Consultant post at Chennai on contract basis, open only to eligible retired officers. Applications in the prescribed format go by post to the Deputy Secretary, WDRA, New Delhi, on or before 28 January 2027 (website: www.wdra.gov.in ). The official notification does not specify an age limit for applying, the application fee or a fixed pay amount. T",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-28T14:50:31.000Z"
+    },
+    {
+      "id": "rss-ntr-district-health-society-asha-recruitment-202",
+      "slug": "ntr-district-health-society-asha-recruitment-2026-apply-offline-for-57-posts-freejobalert",
+      "title": "NTR District Health Society ASHA Recruitment 2026 – Apply Offline for 57 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/0193E8B2",
+      "applicationStartDate": "2026-12-28",
+      "lastDateToApply": "2027-01-11",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 57,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s39461cce28ebe3e76fb4b931c35a169b0/uploads/2026/12/17984576095646.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "A total of 57 ASHA posts (Rural: 29, Urban: 28) in NTR District, Andhra Pradesh are to be filled through the District Health Society, Vijayawada, under the Chairmanship of the Collector & District Magistrate, NTR District. Only women can apply, and the last date of receipt of applications is 5 January 2027 (5.00 PM). Applications are called at the Swarna Gramam and Swarna Ward secretariats. The posts are notified with permission from the Commissi",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-28T14:50:54.000Z"
+    },
+    {
+      "id": "rss-salem-district-social-worker-recruitment-2026-ap",
+      "slug": "salem-district-social-worker-recruitment-2026-apply-offline-freejobalert",
+      "title": "Salem District Social Worker Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/45285248",
+      "applicationStartDate": "2026-12-28",
+      "lastDateToApply": "2027-01-12",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s3c81e728d9d4c2f636f067f89cc14862c/uploads/2026/12/17984525381263.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "District Child Protection Office, Salem (Salem District), Tamil Nadu, has invited applications for the post of Social Worker. Applications are to be sent offline and must reach the organisation by 12 January 2027. The official notification does not specify the application fee. The official notification gives the full conditions for the post, including anything not covered in the tables on this page. Read it before applying. The download link is i",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-28T15:20:57.000Z"
+    },
+    {
+      "id": "rss-hbch-mpmmcc-varanasi-physician-assistant-recruit",
+      "slug": "hbch-mpmmcc-varanasi-physician-assistant-recruitment-2026-apply-online-freejobalert",
+      "title": "HBCH MPMMCC Varanasi Physician Assistant Recruitment 2026 – Apply Online",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/BCCADDAF",
+      "applicationStartDate": "2026-12-28",
+      "lastDateToApply": "2027-01-03",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2895",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "One contract post of Physician Assistant (AB-PMJAY) is open at Homi Bhabha Cancer Hospital & Mahamana Pandit Madan Mohan Malviya Cancer Centre, Varanasi, with consolidated monthly remuneration from Rs. 65,000 (fresher) to Rs. 80,000 (3 years' and above experience). The qualification is MBBS/BDS/BAMS/BHMS/BUMS from a recognized university. The posts are filled through M/s. SBC Exports Ltd., an outsourcing agency, so this is a contract job and not ",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-28T15:32:03.000Z"
+    },
+    {
+      "id": "rss-asbb-internship-position-recruitment-2026-apply-",
+      "slug": "asbb-internship-position-recruitment-2026-apply-offline-for-32-posts-freejobalert",
+      "title": "ASBB Internship Position Recruitment 2026 – Apply Offline for 32 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/FB16EA99",
+      "applicationStartDate": "2026-12-28",
+      "lastDateToApply": "2027-01-06",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 32,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://www.asbb.gov.in/pdf/whats_new/281226/Advertisement%20Internship%20Position%20(Biodiversity).pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Diploma Holders"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Assam State Biodiversity Board (ASBB), Guwahati, has invited applications for 32 posts of Internship Position (Biodiversity) under Advt No. ABB/Village Biodiversity Registers (VBR)/2026/264. Applications are to be sent offline and must reach the organisation by 6 January 2027. The official notification does not specify the application fee. Advt No. ABB/Village Biodiversity Registers (VBR)/2026/264 gives the full conditions for the post, including",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-28T16:30:34.000Z"
+    },
+    {
+      "id": "rss-kpsc-gazetted-probationer-group-a-and-group-b-re",
+      "slug": "kpsc-gazetted-probationer-group-a-and-group-b-recruitment-2026-apply-online-for-319-posts-freejo",
+      "title": "KPSC Gazetted Probationer Group-A and Group-B Recruitment 2026 – Apply Online for 319 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/012927F1",
+      "applicationStartDate": "2026-12-28",
+      "lastDateToApply": "2027-01-13",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 319,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://kpsc.karnataka.gov.in/uploads/GP-2026_Mains_TimeTable_1798473092.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Karnataka Public Service Commission (KPSC), Bengaluru, has invited applications for 319 posts of Gazetted Probationer Group-A and Group-B under Advt No. KPSCKA/EXA1/EXMF/9/2026-EXAM-1. The online application is open from 30 December 2026 to 13 January 2027. Advt No. KPSCKA/EXA1/EXMF/9/2026-EXAM-1 gives the full conditions for the post, including anything not covered in the tables on this page. Read it before applying. The download link is in the ",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-28T16:40:32.000Z"
+    },
     {
       "id": "rss-national-library-lis-intern-recruitment-2026-app",
       "slug": "national-library-lis-intern-recruitment-2026-apply-online-for-25-posts-freejobalert",
@@ -5573,6 +5861,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-48e66279",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 9,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 9 open jobs (170 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
+      "executedAt": "2026-12-28T18:37:00.989Z"
+    },
+    {
       "id": "sync-82bbeac8",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -5883,27 +6184,14 @@
       "status": "success",
       "summary": "Synced 6 feeds: added 7 open jobs (121 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
       "executedAt": "2026-12-22T18:48:02.775Z"
-    },
-    {
-      "id": "sync-d35302bc",
-      "runType": "scheduled_cron",
-      "sourcesChecked": 6,
-      "jobsAdded": 4,
-      "admitCardsAdded": 0,
-      "resultsAdded": 0,
-      "answerKeysAdded": 0,
-      "expiredCleaned": 0,
-      "status": "success",
-      "summary": "Synced 6 feeds: added 4 open jobs (114 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
-      "executedAt": "2026-12-22T11:00:26.325Z"
     }
   ],
   "customFeedUrl": "https://raw.githubusercontent.com/niteshuday/sarkari-job-result/master/public/feeds/jobs.json",
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-28T07:45:30.365Z",
-    "nextRunAt": "2026-12-28T08:45:36.054Z",
+    "lastRunAt": "2026-12-28T18:37:00.989Z",
+    "nextRunAt": "2026-12-28T19:37:08.569Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
