@@ -1,15 +1,80 @@
 {
-  "generatedAt": "2026-12-29T02:11:03.426Z",
+  "generatedAt": "2026-12-29T10:28:45.023Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 166,
+    "jobs": 168,
     "admitCards": 7,
     "results": 7,
-    "answerKeys": 5
+    "answerKeys": 6
   },
   "expiredJobsCount": 36,
   "jobs": [
+    {
+      "id": "rss-prsc-recruitment-2026-apply-offline-for-23-geosp",
+      "slug": "prsc-recruitment-2026-apply-offline-for-23-geospatial-assistant-project-assistant-and-more-posts",
+      "title": "PRSC Recruitment 2026 – Apply Offline for 23 Geospatial Assistant, Project Assistant and More Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/A8FDFEFE",
+      "applicationStartDate": "2026-12-29",
+      "lastDateToApply": "2027-01-25",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 23,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://prsc.punjab.gov.in/images/Advertisements/Advertisement_06_2026_27_12_2026_GRMA_GRAM.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Diploma Holders",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Punjab Remote Sensing Centre (PRSC), Ludhiana, has invited applications for 23 posts in 9 roles under Advt No. 06/2026. The posts include Principal Project Associate (Soil Science), Research Scientist (Soil Science), Research Associate (Soil Science), Research Fellow and 5 more. Applications are to be sent offline and must reach the organisation by 25 January 2027. Advt No. 06/2026 gives the full conditions for each post, including anything not c",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-29T08:10:22.000Z"
+    },
+    {
+      "id": "rss-tahsildar-office-korpana-revenue-servant-recruit",
+      "slug": "tahsildar-office-korpana-revenue-servant-recruitment-2026-apply-offline-freejobalert",
+      "title": "Tahsildar Office Korpana Revenue Servant Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/ACBA50C1",
+      "applicationStartDate": "2026-12-29",
+      "lastDateToApply": "2026-12-31",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 5,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s3fc221309746013ac554571fbd180e1c8/uploads/2026/12/17985281674952.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Office of the Tahsildar, Korpana (Tahsildar Office Korpana), Maharashtra, has invited applications for 5 posts in 5 roles under Advt No. Kavi/Mah.Saha/Sa.Astha/2026/695. The posts include Revenue Servant (Kotwal) - Mouza Sawalhira (T.S. No. 9), Revenue Servant (Kotwal) - Mouza Yergavhan (T.S. No. 10), Revenue Servant (Kotwal) - Mouza Bhoygaon (T.S. No. 4), Revenue Servant (Kotwal) - Mouza Gadchandur (T.S. No. 1) and 1 more. Applications are to be",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-29T08:10:36.000Z"
+    },
     {
       "id": "rss-jkssb-recruitment-2026-apply-online-for-1111-con",
       "slug": "jkssb-recruitment-2026-apply-online-for-1111-constable-constable-posts-freejobalert",
@@ -5529,6 +5594,17 @@
   ],
   "answerKeys": [
     {
+      "id": "rss-ak-7AFD613F",
+      "slug": "uiic-assistant-apply-online-2027-admit-card-result-answer-key-fastjob",
+      "examName": "UIIC Assistant Apply Online 2027 Admit Card, Result & Answer Key",
+      "organization": "FastJob Live Feed",
+      "examDate": "Recently Held",
+      "releaseDate": "2026-12-28",
+      "objectionLastDate": "Check Notice",
+      "downloadUrl": "https://ibpsreg.ibps.in/uiiclajul26/",
+      "createdAt": "2026-12-28T19:11:57.000Z"
+    },
+    {
       "id": "rss-ak-4A1EDC91",
       "slug": "uppsc-pcs-prelims-answer-key-2026-out-check-gs-paper-1-and-paper-2-answer-key-freejobalert",
       "examName": "UPPSC PCS Prelims Answer Key 2026 Out – Check GS Paper 1 and Paper 2 Answer Key",
@@ -5731,6 +5807,19 @@
     }
   ],
   "syncLogs": [
+    {
+      "id": "sync-08ebb145",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 2,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 1,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 2 open jobs (168 total open), 0 admit cards, 0 results, 1 answer keys; archived 0 expired.",
+      "executedAt": "2026-12-29T10:28:38.603Z"
+    },
     {
       "id": "sync-bf9cba3e",
       "runType": "scheduled_cron",
@@ -6042,27 +6131,14 @@
       "status": "success",
       "summary": "Synced 6 feeds: added 3 open jobs (122 total open), 0 admit cards, 0 results, 0 answer keys; archived 2 expired.",
       "executedAt": "2026-12-23T04:55:26.817Z"
-    },
-    {
-      "id": "sync-837a5b16",
-      "runType": "scheduled_cron",
-      "sourcesChecked": 6,
-      "jobsAdded": 0,
-      "admitCardsAdded": 0,
-      "resultsAdded": 0,
-      "answerKeysAdded": 0,
-      "expiredCleaned": 0,
-      "status": "success",
-      "summary": "Verified 6 feeds: all 121 open jobs, admit cards, results & answer keys are up to date.",
-      "executedAt": "2026-12-22T23:40:44.872Z"
     }
   ],
   "customFeedUrl": "https://raw.githubusercontent.com/niteshuday/sarkari-job-result/master/public/feeds/jobs.json",
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-29T02:10:58.283Z",
-    "nextRunAt": "2026-12-29T03:11:03.426Z",
+    "lastRunAt": "2026-12-29T10:28:38.603Z",
+    "nextRunAt": "2026-12-29T11:28:45.023Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
