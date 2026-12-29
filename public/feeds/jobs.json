@@ -1,15 +1,240 @@
 {
-  "generatedAt": "2026-12-29T10:28:45.023Z",
+  "generatedAt": "2026-12-29T18:32:09.098Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 168,
+    "jobs": 175,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 6
   },
   "expiredJobsCount": 36,
   "jobs": [
+    {
+      "id": "rss-cmo-ghazipur-recruitment-2026-apply-offline-for-",
+      "slug": "cmo-ghazipur-recruitment-2026-apply-offline-for-57-asha-and-urban-asha-posts-freejobalert",
+      "title": "CMO Ghazipur Recruitment 2026 – Apply Offline for 57 ASHA and Urban ASHA Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/B90A04E8",
+      "applicationStartDate": "2026-12-29",
+      "lastDateToApply": "2027-01-05",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 57,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s3f2fc990265c712c49d51a18a32b39f0c/uploads/2026/12/17985518537285.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Office of the Chief Medical Officer, Ghazipur (CMO Ghazipur), Uttar Pradesh, has invited applications for 57 posts in 2 roles. The posts include ASHA (Urban Primary Health Centre Rajdepur), ASHA (Urban Primary Health Centre Hathikhana). Applications are to be sent offline and must reach the organisation by 5 January 2027. The official notification gives the full conditions for each post, including anything not covered in the tables on this page. ",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-29T15:10:42.000Z"
+    },
+    {
+      "id": "rss-sjhifm-recruitment-2026-apply-online-for-26-inte",
+      "slug": "sjhifm-recruitment-2026-apply-online-for-26-interns-research-assistant-and-more-posts-freejobale",
+      "title": "SJHIFM Recruitment 2026 – Apply Online for 26 Interns, Research Assistant and More Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/5AFB6B25",
+      "applicationStartDate": "2026-12-29",
+      "lastDateToApply": "2027-01-20",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 26,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdnbbsr.s3waas.gov.in/s38b4224068a41c5d37f5e2d54f3995089/uploads/2026/12/20261229621054029.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Diploma Holders",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The Swarna Jayanti Haryana Institute for Fiscal Management (SJHIFM), Government of Haryana, Panchkula, is engaging 26 people on a contractual basis in eight posts under SJHIFM Recruitment 2026: Senior Research Associates, Research Associates, Research Assistants, Research Assistant (HR and Finance), Research Assistant (IT), Nodal Officer, Divisional Coordinator and Interns. Fixed remuneration runs from Rs. 15,000/- to Rs. 1,29,951/- depending on ",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-29T15:30:23.000Z"
+    },
+    {
+      "id": "rss-sjhifm-district-field-associates-recruitment-202",
+      "slug": "sjhifm-district-field-associates-recruitment-2026-apply-online-for-23-posts-freejobalert",
+      "title": "SJHIFM District Field Associates Recruitment 2026 – Apply Online for 23 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/B625D02B",
+      "applicationStartDate": "2026-12-29",
+      "lastDateToApply": "2027-01-06",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 23,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdnbbsr.s3waas.gov.in/s38b4224068a41c5d37f5e2d54f3995089/uploads/2026/12/202612291709267138.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The official notification does not specify the age limit or the application fee. Preference will be given to candidates residing or studying in the district applied for. Candidates should check the official notification for the discipline-specific eligibility of each post. Dhisha is a junior government jobs content researcher with more than 8 months of experience researching recruitment notifications and career-related updates. She assists in ide",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-29T15:30:42.000Z"
+    },
+    {
+      "id": "rss-artppg-state-information-commissioner-recruitmen",
+      "slug": "artppg-state-information-commissioner-recruitment-2026-apply-offline-freejobalert",
+      "title": "ARTPPG State Information Commissioner Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/C137446A",
+      "applicationStartDate": "2026-12-29",
+      "lastDateToApply": "2027-01-30",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://art.assam.gov.in/sites/default/files/public_utility/x1801/art/assets/2026/12/v2-8opg/Re-advertisement_0.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The Administrative Reforms, Training, Pension and Public Grievances Department (ARTPPG), Government of Assam, has re-invited applications from eligible citizens of India for one (1) vacant post of State Information Commissioner in the Assam State Information Commission, with salary and allowances as provided under the Right to Information Act, 2005. The application must be made in the prescribed format and submitted in physical form to the Secret",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-29T16:10:44.000Z"
+    },
+    {
+      "id": "rss-tmh-it-technical-engineer-recruitment-2026-walki",
+      "slug": "tmh-it-technical-engineer-recruitment-2026-walkin-freejobalert",
+      "title": "TMH IT Technical Engineer Recruitment 2026 – Walkin",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/8403F3FD",
+      "applicationStartDate": "2026-12-29",
+      "lastDateToApply": "2027-01-12",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2903",
+      "applyOnlineLink": "#",
+      "category": "Engineers",
+      "qualifications": [
+        "Engineers",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The walk-in interview for IT Technical Engineer will be held on 8 January 2027 (reporting 10:30 AM to 11:30 AM) at the H.R.D. Department, Outsourcing Cell, 4th floor, Service Block Building, Tata Memorial Hospital, Dr. E. Borges Road, Parel, Mumbai – 400012. M/s. A-1 Facility and Property Managers Pvt. Ltd., an outsourcing agency, has issued Advt. No. OS/TMH/68/2026 dated 29 December 2026 to fill the post for deployment at Tata Memorial Hospital ",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-29T16:20:23.000Z"
+    },
+    {
+      "id": "rss-tmc-project-technical-support-ii-recruitment-202",
+      "slug": "tmc-project-technical-support-ii-recruitment-2026-apply-online-freejobalert",
+      "title": "TMC Project Technical Support II Recruitment 2026 – Apply Online",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/C17C6EF3",
+      "applicationStartDate": "2026-12-29",
+      "lastDateToApply": "2027-01-06",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2904",
+      "applyOnlineLink": "https://tmc.gov.in/Temp/frm_Registration.aspx",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The H.R.D. Department of Tata Memorial Hospital, Tata Memorial Centre (a Grant-In-Aid Institute of the Department of Atomic Energy, Government of India), has invited online applications for 1 Project Technical Support-II post under the ICMR-funded project \"ICiCLe-ALL-24\" (Project A/c. No. 6449), initially for six months. Pay is Rs. 26,000/- p.m. including 30% HRA. Graduation in Life Science and 2 years of clinical research experience are required",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-29T16:31:23.000Z"
+    },
+    {
+      "id": "rss-kea-motor-vehicle-inspector-recruitment-2026-app",
+      "slug": "kea-motor-vehicle-inspector-recruitment-2026-apply-online-for-14-posts-freejobalert",
+      "title": "KEA Motor Vehicle Inspector Recruitment 2026 – Apply Online for 14 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/38A081CE",
+      "applicationStartDate": "2026-12-29",
+      "lastDateToApply": "2027-01-25",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 14,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cetonline.karnataka.gov.in/keawebentry456/rtokk2026/Notification_KKkannada.pdf",
+      "applyOnlineLink": "https://cetonline.karnataka.gov.in/kea/",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Karnataka Examinations Authority (KEA) has invited applications for 14 posts of Motor Vehicle Inspector under Advt No. ED/KEA/61/Ne.Vi/2026(KK). The online application is open from 29 December 2026 to 25 January 2027. Advt No. ED/KEA/61/Ne.Vi/2026(KK) gives the full conditions for the post, including anything not covered in the tables on this page. Read it before applying. The download link is in the Important Links table below. This article is b",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-29T18:10:39.000Z"
+    },
     {
       "id": "rss-prsc-recruitment-2026-apply-offline-for-23-geosp",
       "slug": "prsc-recruitment-2026-apply-offline-for-23-geospatial-assistant-project-assistant-and-more-posts",
@@ -5808,6 +6033,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-3c73535f",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 7,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 7 open jobs (175 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
+      "executedAt": "2026-12-29T18:32:05.021Z"
+    },
+    {
       "id": "sync-08ebb145",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -6118,27 +6356,14 @@
       "status": "success",
       "summary": "Synced 6 feeds: added 2 open jobs (124 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
       "executedAt": "2026-12-23T12:00:10.388Z"
-    },
-    {
-      "id": "sync-cc1c351a",
-      "runType": "scheduled_cron",
-      "sourcesChecked": 6,
-      "jobsAdded": 3,
-      "admitCardsAdded": 0,
-      "resultsAdded": 0,
-      "answerKeysAdded": 0,
-      "expiredCleaned": 2,
-      "status": "success",
-      "summary": "Synced 6 feeds: added 3 open jobs (122 total open), 0 admit cards, 0 results, 0 answer keys; archived 2 expired.",
-      "executedAt": "2026-12-23T04:55:26.817Z"
     }
   ],
   "customFeedUrl": "https://raw.githubusercontent.com/niteshuday/sarkari-job-result/master/public/feeds/jobs.json",
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-29T10:28:38.603Z",
-    "nextRunAt": "2026-12-29T11:28:45.023Z",
+    "lastRunAt": "2026-12-29T18:32:05.021Z",
+    "nextRunAt": "2026-12-29T19:32:09.098Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
