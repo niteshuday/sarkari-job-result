@@ -1,15 +1,111 @@
 {
-  "generatedAt": "2026-12-28T18:37:08.569Z",
+  "generatedAt": "2026-12-29T02:11:03.426Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 170,
+    "jobs": 166,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 5
   },
-  "expiredJobsCount": 29,
+  "expiredJobsCount": 36,
   "jobs": [
+    {
+      "id": "rss-jkssb-recruitment-2026-apply-online-for-1111-con",
+      "slug": "jkssb-recruitment-2026-apply-online-for-1111-constable-constable-posts-freejobalert",
+      "title": "JKSSB Recruitment 2026 – Apply Online for 1111 Constable, Constable Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/C765055A",
+      "applicationStartDate": "2026-12-28",
+      "lastDateToApply": "2027-03-09",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 1111,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://jkssb.nic.in/Pdf/Advertisement_16OF2026_28122026.pdf",
+      "applyOnlineLink": "#",
+      "category": "Police Jobs",
+      "qualifications": [
+        "Police Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The Jammu and Kashmir Services Selection Board (JKSSB) has advertised 1111 posts of Constable in J&K Police, Home Department, under Advertisement Notification No. 16 of 2026: 998 Constable (Armed) and 113 Constable (SDRF), UT Cadre, on Level-2 pay (19900-63200). Selection is by written test, Physical Standard Test, Physical Endurance Test, Document Verification and medical examination. Only domiciles of the UT of Jammu & Kashmir with a valid Domi",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-28T18:00:22.000Z"
+    },
+    {
+      "id": "rss-jkssb-recruitment-2026-apply-online-for-187-cons",
+      "slug": "jkssb-recruitment-2026-apply-online-for-187-constable-posts-freejobalert",
+      "title": "JKSSB Recruitment 2026 – Apply Online for 187 Constable Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/B1C5B6F6",
+      "applicationStartDate": "2026-12-28",
+      "lastDateToApply": "2027-02-28",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://jkssb.nic.in/Pdf/Advertisement_17OF2026_28122026.pdf",
+      "applyOnlineLink": "#",
+      "category": "Police Jobs",
+      "qualifications": [
+        "Police Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The Jammu and Kashmir Services Selection Board (JKSSB) will fill 187 Constable posts in J&K Police, Home Department: 179 Constable (Telecommunication) and 8 Constable (Photographer), on Pay Level-2 (19900-63200). Selection is by a written test followed by qualifying PST and PET. Only Domicile candidates of the UT of Jammu and Kashmir can apply online from 30 January 2027 to 28 February 2027. Advertisement Notification No. 17 of 2026, dated 28.12.",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-28T18:00:34.000Z"
+    },
+    {
+      "id": "rss-jkssb-recruitment-2026-apply-online-for-1346-con",
+      "slug": "jkssb-recruitment-2026-apply-online-for-1346-constable-posts-freejobalert",
+      "title": "JKSSB Recruitment 2026 – Apply Online for 1346 Constable Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/D5519DB2",
+      "applicationStartDate": "2026-12-28",
+      "lastDateToApply": "2027-03-09",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 1346,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://jkssb.nic.in/Pdf/Advertisement_15OF2026_28122026.pdf",
+      "applyOnlineLink": "#",
+      "category": "Police Jobs",
+      "qualifications": [
+        "Police Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The Jammu and Kashmir Services Selection Board (JKSSB), Government of Jammu and Kashmir, is filling 1346 posts of Constable (Executive Police) in J&K Police, Home Department: 1204 in Division Jammu and 142 in Division Kashmir, at pay Level-2 (19900-63200). Selection is through a written test followed by a qualifying Physical Standard Test and a qualifying Physical Endurance Test. Only domiciles of the UT of Jammu and Kashmir with Matriculation, a",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-28T18:00:51.000Z"
+    },
     {
       "id": "rss-apmdc-assistant-manager-recruitment-2026-apply-o",
       "slug": "apmdc-assistant-manager-recruitment-2026-apply-offline-freejobalert",
@@ -1487,38 +1583,6 @@
       "createdAt": "2026-12-24T11:25:30.000Z"
     },
     {
-      "id": "rss-district-women-and-child-development-office-dhar",
-      "slug": "district-women-and-child-development-office-dharashiv-recruitment-2026-apply-offline-for-6-cook-",
-      "title": "District Women and Child Development Office, Dharashiv Recruitment 2026 – Apply Offline for 6 Cook, Counselor and More Posts",
-      "departmentName": "FreeJobAlert Govt Jobs",
-      "advtNumber": "FEED/2026/E831D4C7",
-      "applicationStartDate": "2026-12-24",
-      "lastDateToApply": "2026-12-28",
-      "examDate": "As per Official Notice",
-      "salaryDetails": "As per Government Pay Matrix",
-      "totalVacancies": 6,
-      "jobLocation": "All India",
-      "state": "All India",
-      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s3642e92efb79421734881b53e1e1b18b6/uploads/2026/12/17978539783434.pdf",
-      "applyOnlineLink": "#",
-      "category": "State Government Jobs",
-      "qualifications": [
-        "State Government Jobs",
-        "Graduates"
-      ],
-      "ageLimit": {
-        "minAge": 18,
-        "maxAge": 30,
-        "relaxationScSt": "5 Years",
-        "relaxationObc": "3 Years",
-        "relaxationPwd": "10 Years (As per Government Rules)"
-      },
-      "shortDescription": "The District Women and Child Development Officer (Jilha Mahila va Bal Vikas Adhikari), Dharashiv has invited applications for 6 temporary contractual posts at the Children's Observation Home / Children's Home (Mulanche Nirikshangruha Balgruha), Dharashiv: 1 Counselor, 2 Caregiver / Housefather, 2 Cook and 1 Helper. Applications must be submitted in person during office hours at the Observation Home / Children's Home, Dharashiv, Nalegaonkar Comple",
-      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
-      "isTrending": false,
-      "createdAt": "2026-12-24T03:40:48.000Z"
-    },
-    {
       "id": "rss-msacs-lab-technician-recruitment-2026-apply-offl",
       "slug": "msacs-lab-technician-recruitment-2026-apply-offline-freejobalert",
       "title": "MSACS Lab Technician Recruitment 2026 – Apply Offline",
@@ -1744,38 +1808,6 @@
       "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
       "isTrending": false,
       "createdAt": "2026-12-24T04:20:43.000Z"
-    },
-    {
-      "id": "rss-sessions-judge-hyderabad-prosecuting-officer-rec",
-      "slug": "sessions-judge-hyderabad-prosecuting-officer-recruitment-2026-apply-offline-freejobalert",
-      "title": "Sessions Judge, Hyderabad Prosecuting Officer Recruitment 2026 – Apply Offline",
-      "departmentName": "FreeJobAlert Govt Jobs",
-      "advtNumber": "FEED/2026/28361D21",
-      "applicationStartDate": "2026-12-23",
-      "lastDateToApply": "2026-12-28",
-      "examDate": "As per Official Notice",
-      "salaryDetails": "As per Government Pay Matrix",
-      "totalVacancies": 0,
-      "jobLocation": "All India",
-      "state": "All India",
-      "officialNotificationPdf": "https://cdnbbsr.s3waas.gov.in/s3ec05acf922154627f6788918f03c42b1/uploads/2026/12/2026122342.pdf",
-      "applyOnlineLink": "#",
-      "category": "State Government Jobs",
-      "qualifications": [
-        "State Government Jobs",
-        "Graduates"
-      ],
-      "ageLimit": {
-        "minAge": 18,
-        "maxAge": 30,
-        "relaxationScSt": "5 Years",
-        "relaxationObc": "3 Years",
-        "relaxationPwd": "10 Years (As per Government Rules)"
-      },
-      "shortDescription": "The official notification does not specify the age limit, the pay, the application fee or the selection process. The notification was also sent to the President, Bar Association, Criminal Courts, Hyderabad for circulation among its members for submission of applications. The official notification does not specify the minimum educational qualification beyond membership of the Bar. Candidates should check the official notification and G.O.Ms. No. 1",
-      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
-      "isTrending": false,
-      "createdAt": "2026-12-23T16:11:01.000Z"
     },
     {
       "id": "rss-mamc-mru-recruitment-2026-walkin-for-5-lab-assis",
@@ -2066,38 +2098,6 @@
       "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
       "isTrending": false,
       "createdAt": "2026-12-22T15:50:35.000Z"
-    },
-    {
-      "id": "rss-cuddalore-forest-division-recruitment-2026-apply",
-      "slug": "cuddalore-forest-division-recruitment-2026-apply-online-for-interns-naturalists-posts-freejobale",
-      "title": "Cuddalore Forest Division Recruitment 2026 – Apply Online for Interns / Naturalists Posts",
-      "departmentName": "FreeJobAlert Govt Jobs",
-      "advtNumber": "FEED/2026/039BEEA0",
-      "applicationStartDate": "2026-12-22",
-      "lastDateToApply": "2026-12-28",
-      "examDate": "As per Official Notice",
-      "salaryDetails": "As per Government Pay Matrix",
-      "totalVacancies": 0,
-      "jobLocation": "All India",
-      "state": "All India",
-      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s3a96b65a721e561e1e3de768ac819ffbb/uploads/2026/12/17979441385424.pdf",
-      "applyOnlineLink": "#",
-      "category": "State Government Jobs",
-      "qualifications": [
-        "State Government Jobs",
-        "Graduates"
-      ],
-      "ageLimit": {
-        "minAge": 18,
-        "maxAge": 30,
-        "relaxationScSt": "5 Years",
-        "relaxationObc": "3 Years",
-        "relaxationPwd": "10 Years (As per Government Rules)"
-      },
-      "shortDescription": "Cuddalore Forest Division, Cuddalore District, Tamil Nadu, has invited applications for the post of Interns / Naturalists. Applications go by email to [email protected] and must be sent by 28 December 2026. The official notification does not specify the application fee. The official notification gives the full conditions for the post, including anything not covered in the tables on this page. Read it before applying. The download link is in the I",
-      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
-      "isTrending": false,
-      "createdAt": "2026-12-22T15:50:52.000Z"
     },
     {
       "id": "rss-janpad-panchayat-narayanpur-employment-assistant",
@@ -3090,38 +3090,6 @@
       "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
       "isTrending": false,
       "createdAt": "2026-12-19T15:00:42.000Z"
-    },
-    {
-      "id": "rss-kssm-accounting-assistant-recruitment-2026-apply",
-      "slug": "kssm-accounting-assistant-recruitment-2026-apply-offline-freejobalert",
-      "title": "KSSM Accounting Assistant Recruitment 2026 – Apply Offline",
-      "departmentName": "FreeJobAlert Govt Jobs",
-      "advtNumber": "FEED/2026/77BEEA11",
-      "applicationStartDate": "2026-12-19",
-      "lastDateToApply": "2026-12-28",
-      "examDate": "As per Official Notice",
-      "salaryDetails": "As per Government Pay Matrix",
-      "totalVacancies": 0,
-      "jobLocation": "All India",
-      "state": "All India",
-      "officialNotificationPdf": "https://socialsecuritymission.gov.in/wp-content/uploads/2026/12/KSSM_WECARE_Accounting_Assistant_Notification.pdf",
-      "applyOnlineLink": "#",
-      "category": "State Government Jobs",
-      "qualifications": [
-        "State Government Jobs",
-        "Graduates"
-      ],
-      "ageLimit": {
-        "minAge": 18,
-        "maxAge": 30,
-        "relaxationScSt": "5 Years",
-        "relaxationObc": "3 Years",
-        "relaxationPwd": "10 Years (As per Government Rules)"
-      },
-      "shortDescription": "Quick answer: Kerala Social Security Mission (KSSM) has announced 1 vacancy for Accounting Assistant ( We care Project). Send the application form offline so that it reaches by 28 December 2026. Qualification: Any Post Graduate, maximum age 40 years. Job location: Kerala. The notification PDF, application form, fee, salary and selection process are given below. Kerala Social Security Mission (KSSM), Thiruvananthapuram, has invited applications fo",
-      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
-      "isTrending": false,
-      "createdAt": "2026-12-19T15:10:43.000Z"
     },
     {
       "id": "rss-bhagalpur-collectorate-recruitment-2026-apply-of",
@@ -4120,38 +4088,6 @@
       "createdAt": "2026-12-17T21:11:47.000Z"
     },
     {
-      "id": "rss-amc-recruitment-2026-walkin-for-5-deo-laboratory",
-      "slug": "amc-recruitment-2026-walkin-for-5-deo-laboratory-technician-and-more-posts-freejobalert",
-      "title": "AMC Recruitment 2026 – Walkin for 5 DEO, Laboratory Technician and More Posts",
-      "departmentName": "FreeJobAlert Govt Jobs",
-      "advtNumber": "FEED/2026/1BBB1365",
-      "applicationStartDate": "2026-12-17",
-      "lastDateToApply": "2026-12-28",
-      "examDate": "As per Official Notice",
-      "salaryDetails": "As per Government Pay Matrix",
-      "totalVacancies": 5,
-      "jobLocation": "All India",
-      "state": "All India",
-      "officialNotificationPdf": "https://amch-dibrugarh.assam.gov.in/sites/default/files/public_utility/Image_042.pdf",
-      "applyOnlineLink": "#",
-      "category": "State Government Jobs",
-      "qualifications": [
-        "State Government Jobs",
-        "Engineers"
-      ],
-      "ageLimit": {
-        "minAge": 18,
-        "maxAge": 30,
-        "relaxationScSt": "5 Years",
-        "relaxationObc": "3 Years",
-        "relaxationPwd": "10 Years (As per Government Rules)"
-      },
-      "shortDescription": "The Office of the Principal, Assam Medical College, Dibrugarh (Government of Assam) will hold a walk-in interview on 29 December 2026 , with reporting between 10.30 AM and 11:00 AM at the Dr. John Berry White Auditorium, Office of the Principal, Assam Medical College & Hospital, Dibrugarh (PIN 786 002). There are 5 posts: one Research Scientist-II (Scientist-C), one Research Scientist-I (Scientist-B), two Laboratory Technicians and one Data Entry",
-      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
-      "isTrending": false,
-      "createdAt": "2026-12-17T21:12:06.000Z"
-    },
-    {
       "id": "rss-pt-mmmh-junior-resident-doctors-recruitment-2026",
       "slug": "pt-mmmh-junior-resident-doctors-recruitment-2026-walk-in-for-2-posts-freejobalert",
       "title": "Pt. MMMH Junior Resident Doctors Recruitment 2026 – Walk-in for 2 Posts",
@@ -4889,39 +4825,6 @@
       "createdAt": "2026-12-15T13:41:08.000Z"
     },
     {
-      "id": "rss-district-magistrate-office-aligarh-recruitment-2",
-      "slug": "district-magistrate-office-aligarh-recruitment-2026-apply-offline-for-3-district-government-coun",
-      "title": "District Magistrate Office, Aligarh Recruitment 2026 – Apply Offline for 3 District Government Counsel and More Posts",
-      "departmentName": "FreeJobAlert Govt Jobs",
-      "advtNumber": "FEED/2026/623DD683",
-      "applicationStartDate": "2026-12-15",
-      "lastDateToApply": "2026-12-28",
-      "examDate": "As per Official Notice",
-      "salaryDetails": "As per Government Pay Matrix",
-      "totalVacancies": 3,
-      "jobLocation": "All India",
-      "state": "All India",
-      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s38f85517967795eeef66c225f7883bdcb/uploads/2026/12/17973164841186.pdf",
-      "applyOnlineLink": "#",
-      "category": "State Government Jobs",
-      "qualifications": [
-        "State Government Jobs",
-        "Diploma Holders",
-        "Engineers"
-      ],
-      "ageLimit": {
-        "minAge": 18,
-        "maxAge": 30,
-        "relaxationScSt": "5 Years",
-        "relaxationObc": "3 Years",
-        "relaxationPwd": "10 Years (As per Government Rules)"
-      },
-      "shortDescription": "Quick answer: Office of the District Magistrate, Aligarh (District Magistrate Office, Aligarh) has announced 3 vacancies for District Government Counsel (Revenue) and 1 other post. Send the application form offline so that it reaches by 28 December 2026. Qualification: Any Graduate, maximum age 60 years. Job location: Uttar Pradesh. The notification PDF, application form, fee, salary and selection process are given below. Office of the District M",
-      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
-      "isTrending": false,
-      "createdAt": "2026-12-15T13:50:33.000Z"
-    },
-    {
       "id": "rss-taluka-selection-committee-ahmadpur-revenue-seva",
       "slug": "taluka-selection-committee-ahmadpur-revenue-sevak-recruitment-2026-apply-offline-for-11-posts-fr",
       "title": "Taluka Selection Committee, Ahmadpur Revenue Sevak Recruitment 2026 – Apply Offline for 11 Posts",
@@ -5443,38 +5346,6 @@
       "sourcePortal": "FastJob Live Feed Live RSS",
       "isTrending": false,
       "createdAt": "2026-12-11T20:07:47.000Z"
-    },
-    {
-      "id": "rss-cdpo-basohli-recruitment-2026-apply-offline-for-",
-      "slug": "cdpo-basohli-recruitment-2026-apply-offline-for-8-anganwadi-worker-anganwadi-helper-posts-freejo",
-      "title": "CDPO Basohli Recruitment 2026 – Apply Offline for 8 Anganwadi Worker, Anganwadi Helper Posts",
-      "departmentName": "FreeJobAlert Govt Jobs",
-      "advtNumber": "FEED/2026/9EA449BE",
-      "applicationStartDate": "2026-12-12",
-      "lastDateToApply": "2026-12-28",
-      "examDate": "As per Official Notice",
-      "salaryDetails": "As per Government Pay Matrix",
-      "totalVacancies": 8,
-      "jobLocation": "All India",
-      "state": "All India",
-      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s3eb163727917cbba1eea208541a643e74/uploads/2026/12/17970725381683.pdf",
-      "applyOnlineLink": "#",
-      "category": "State Government Jobs",
-      "qualifications": [
-        "State Government Jobs",
-        "Engineers"
-      ],
-      "ageLimit": {
-        "minAge": 18,
-        "maxAge": 30,
-        "relaxationScSt": "5 Years",
-        "relaxationObc": "3 Years",
-        "relaxationPwd": "10 Years (As per Government Rules)"
-      },
-      "shortDescription": "Office of the Child Development Project Officer, POSHAN Basohli (ICDS Project Basohli) (CDPO Basohli) has invited offline applications for 8 vacancies, including Anganwadi Worker (Sangini) and Anganwadi Helper (Sahayika) posts. Applications can be submitted from 14 December 2026 to 28 December 2026.",
-      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
-      "isTrending": false,
-      "createdAt": "2026-12-12T11:40:28.000Z"
     }
   ],
   "admitCards": [
@@ -5861,6 +5732,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-bf9cba3e",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 3,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 7,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 3 open jobs (166 total open), 0 admit cards, 0 results, 0 answer keys; archived 7 expired.",
+      "executedAt": "2026-12-29T02:10:58.283Z"
+    },
+    {
       "id": "sync-48e66279",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -6171,27 +6055,14 @@
       "status": "success",
       "summary": "Verified 6 feeds: all 121 open jobs, admit cards, results & answer keys are up to date.",
       "executedAt": "2026-12-22T23:40:44.872Z"
-    },
-    {
-      "id": "sync-5be72a14",
-      "runType": "scheduled_cron",
-      "sourcesChecked": 6,
-      "jobsAdded": 7,
-      "admitCardsAdded": 0,
-      "resultsAdded": 0,
-      "answerKeysAdded": 0,
-      "expiredCleaned": 0,
-      "status": "success",
-      "summary": "Synced 6 feeds: added 7 open jobs (121 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
-      "executedAt": "2026-12-22T18:48:02.775Z"
     }
   ],
   "customFeedUrl": "https://raw.githubusercontent.com/niteshuday/sarkari-job-result/master/public/feeds/jobs.json",
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-28T18:37:00.989Z",
-    "nextRunAt": "2026-12-28T19:37:08.569Z",
+    "lastRunAt": "2026-12-29T02:10:58.283Z",
+    "nextRunAt": "2026-12-29T03:11:03.426Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
