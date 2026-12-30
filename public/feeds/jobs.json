@@ -1,15 +1,336 @@
 {
-  "generatedAt": "2026-12-30T00:07:52.877Z",
+  "generatedAt": "2026-12-30T07:38:35.105Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 173,
+    "jobs": 183,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 6
   },
   "expiredJobsCount": 42,
   "jobs": [
+    {
+      "id": "rss-kea-motor-vehicle-inspector-recruitment-2026-app",
+      "slug": "kea-motor-vehicle-inspector-recruitment-2026-apply-online-for-70-posts-freejobalert",
+      "title": "KEA Motor Vehicle Inspector Recruitment 2026 – Apply Online for 70 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/56A4CEC4",
+      "applicationStartDate": "2026-12-30",
+      "lastDateToApply": "2027-01-26",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 70,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cetonline.karnataka.gov.in/keawebentry456/rtorpc2026/Notification_RPCkannada.pdf",
+      "applyOnlineLink": "https://cetonline.karnataka.gov.in/kea/",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "This is a direct recruitment to Group-C Motor Vehicle Inspector posts in the residual parent cadre of the Transport Department, Karnataka, conducted by the Karnataka Examinations Authority (KEA) through a competitive examination. The official notification does not mention the place of posting. Online applications for KEA Motor Vehicle Inspector posts run from 29 December 2026 to 25 January 2027, with fees payable until 26 January 2027. KEA is fil",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-30T06:42:12.000Z"
+    },
+    {
+      "id": "rss-cmoh-murshidabad-recruitment-2026-apply-online-f",
+      "slug": "cmoh-murshidabad-recruitment-2026-apply-online-for-131-pharmacist-medical-officer-and-more-posts",
+      "title": "CMOH Murshidabad Recruitment 2026 – Apply Online for 131 Pharmacist, Medical Officer and More Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/BA25242C",
+      "applicationStartDate": "2026-12-30",
+      "lastDateToApply": "2027-01-22",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 131,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s3c9f0f895fb98ab9159f51fd0297e236d/uploads/2026/12/17985469599214.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Diploma Holders",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "131 contractual posts under the National Health Mission in Murshidabad district are open: 26 Medical Officer (MBBS) posts at Rs. 60,000 per month, 50 Medical Officer AYUSH (MHT) RBSK posts at Rs. 32,000, 51 Pharmacist RBSK posts at Rs. 22,000 and 4 Public Health Manager NUHM posts at Rs. 35,000. The engagement is initially up to 31 March 2027. The District Health and Family Welfare Samity and the Office of the Chief Medical Officer of Health, Mur",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-30T06:46:54.000Z"
+    },
+    {
+      "id": "rss-aiims-bhubaneswar-recruitment-2026-apply-online-",
+      "slug": "aiims-bhubaneswar-recruitment-2026-apply-online-for-3-laboratory-technician-research-assistant-p",
+      "title": "AIIMS Bhubaneswar Recruitment 2026 – Apply Online for 3 Laboratory Technician, Research Assistant Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/1A1F845D",
+      "applicationStartDate": "2026-12-30",
+      "lastDateToApply": "2026-12-31",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 3,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://aiimsbhubaneswar.nic.in/wp-content/uploads/2026/12/CMFM-9.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The Department of Community Medicine & Family Medicine of the All India Institute of Medical Sciences (AIIMS), Bhubaneswar, has invited applications for 1 Research Assistant (RA) post at Rs 36,400/- and 2 Laboratory Technician (LT) posts at Rs 18,000/-, both consolidated PM, on a purely temporary contract of 3 months. The posts are under the project 'Regional Institute for HIV Surveillance & Epidemiology', led by Dr Arvind Kumar Singh, Additional",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-30T06:50:17.000Z"
+    },
+    {
+      "id": "rss-rubber-board-secretary-recruitment-2026-apply-on",
+      "slug": "rubber-board-secretary-recruitment-2026-apply-online-freejobalert",
+      "title": "Rubber Board Secretary Recruitment 2026 – Apply Online",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/9A47C9DC",
+      "applicationStartDate": "2026-12-30",
+      "lastDateToApply": "2027-02-01",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://documents.doptcirculars.nic.in/D2/D02eod/Rubber%20boardruPF2.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Rubber Board, Kottayam, Kerala has invited applications for the post of Secretary (Level 12) under Advt No. 10/2/2026-EO(MM-II). Applications are accepted online until 1 February 2027. The official notification does not specify the application fee. Advt No. 10/2/2026-EO(MM-II) gives the full conditions for the post, including anything not covered in the tables on this page. Read it before applying. The download link is in the Important Links tabl",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-30T06:50:42.000Z"
+    },
+    {
+      "id": "rss-sjd-kerala-recruitment-2026-apply-offline-for-23",
+      "slug": "sjd-kerala-recruitment-2026-apply-offline-for-23-clerk-program-officer-and-more-posts-freejobale",
+      "title": "SJD Kerala Recruitment 2026 – Apply Offline for 23 Clerk, Program Officer and More Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/B5F7F250",
+      "applicationStartDate": "2026-12-30",
+      "lastDateToApply": "2027-01-15",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 23,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://prd.kerala.gov.in/storage/notifications/edFRhBiXODvTFgLyB6cZ0OtfVwjmIoWBOhlG5hBD.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Kerala State Government employees can apply on deputation for 23 posts – 11 Program Officer, 7 Senior Clerk and 5 Clerk – in the district-level offices of the Department of Senior Citizens. The Social Justice Directorate (Samoohikaneethi Directorate), Vikas Bhavan, Thiruvananthapuram, has invited the applications, which must be sent in the prescribed proforma with an NOC to the Director of Social Justice by 15 January 2027 (the notice gives this ",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-30T06:51:54.000Z"
+    },
+    {
+      "id": "rss-gem-manager-architect-recruitment-2026-apply-onl",
+      "slug": "gem-manager-architect-recruitment-2026-apply-online-freejobalert",
+      "title": "GeM Manager - Architect Recruitment 2026 – Apply Online",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/7962E66B",
+      "applicationStartDate": "2026-12-30",
+      "lastDateToApply": "2027-01-04",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 1,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://assets-bg.gem.gov.in/resources/upload/shared_doc/jd-manager-architect-1512_1797838459.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Government eMarketplace (GeM), a Government Company registered under Section 8 of the Companies Act and under the Ministry of Commerce & Industry, Government of India, is filling 1 post of Manager - Architect (1 – the notice does not print a number) on a contractual basis in New Delhi. Applications go by email to [email protected] with a CV and the Annex I Candidate Application Form, and must be received by 4 January 2027. The official notificati",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-30T07:05:24.000Z"
+    },
+    {
+      "id": "rss-gem-senior-manager-manager-design-and-developmen",
+      "slug": "gem-senior-manager-manager-design-and-development-recruitment-2026-apply-online-freejobalert",
+      "title": "GeM Senior Manager/Manager-Design and Development Recruitment 2026 – Apply Online",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/90375B1F",
+      "applicationStartDate": "2026-12-30",
+      "lastDateToApply": "2027-01-04",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 1,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://assets-bg.gem.gov.in/resources/upload/shared_doc/jd-senior-manager_manager-design-and-development-1_1797838493.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Government eMarketplace (GeM), a Government Company registered under Section 8 of the Companies Act and under the Ministry of Commerce & Industry, Government of India, is inviting applications for 1 post (the notice does not print a number) of Senior Manager/Manager-Design and Development on a contractual basis at New Delhi. Applications with a CV and the Annex I application form must be emailed to [email protected] by 4 January 2027, the last da",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-30T07:05:38.000Z"
+    },
+    {
+      "id": "rss-gem-sr-asst-director-asst-director-buyer-managem",
+      "slug": "gem-sr-asst-director-asst-director-buyer-management-states-and-union-territories-recruitment-202",
+      "title": "GeM Sr. Asst. Director / Asst. Director – Buyer Management – States and Union Territories Recruitment 2026 – Apply Online",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/CAFD3006",
+      "applicationStartDate": "2026-12-30",
+      "lastDateToApply": "2027-01-16",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://assets-bg.gem.gov.in/resources/upload/shared_doc/jd-senior-assistant-director_ass_1797838527.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Government eMarketplace (GeM), a Government Company registered under Section 8 of the Companies Act under the Ministry of Commerce & Industry, Government of India, is filling the post of Sr. Asst. Director / Asst. Director – Buyer Management – States and Union Territories on a contractual basis, with postings at Mumbai (Maharashtra) and Gandhinagar (Gujarat). Applications go by email to [email protected] , with the completed application form and ",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-30T07:05:54.000Z"
+    },
+    {
+      "id": "rss-mcd-recruitment-2026-walkin-for-29-senior-reside",
+      "slug": "mcd-recruitment-2026-walkin-for-29-senior-resident-junior-resident-posts-freejobalert",
+      "title": "MCD Recruitment 2026 – Walkin for 29 Senior Resident, Junior Resident Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/ED1955CF",
+      "applicationStartDate": "2026-12-30",
+      "lastDateToApply": "2027-01-12",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 29,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://mcdonline.nic.in/portal/downloadFile/corrigendum_reg._walk-in-interview_of_senior_resident_to_be_held_on_14.01.2027at_mata_gujri_hospital_(mcd),_block-11,_tilak_nagar,_new_delhi_261230113709129.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Update: A corrigendum dated 29 December 2026 adds 1 Senior Resident post (SC-01, Department of Surgery, PG candidates only), so Senior Resident posts go up from 18 to 19 and total posts from 28 to 29; Junior Resident posts and the 14 January 2027 walk-in are unchanged. The Senior Resident posts open to both PG and Non-PG candidates are now 01 EWS post in Emergency Medicine and 01 UR post and 01 OBC post in Medicine. The walk-in interview for Seni",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-30T07:08:23.000Z"
+    },
+    {
+      "id": "rss-mp-anganwadi-recruitment-2026-27-apply-online-fo",
+      "slug": "mp-anganwadi-recruitment-2026-27-apply-online-for-3-125-anganwadi-worker-and-helper-posts-freejo",
+      "title": "MP Anganwadi Recruitment 2026-27– Apply Online for 3,125 Anganwadi Worker and Helper Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/1EAA4174",
+      "applicationStartDate": "2026-12-30",
+      "lastDateToApply": "2027-01-11",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 3125,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://chayan.mponline.gov.in/Portal/services/ImageShow.aspx?src=tcTxBFkjvCVFhzMm0U4xCb7Ohs+ELORKItvvzroCej1hXJlFX+4tGvmnQQLtNtzthekmMbM+HOuOzITLhbdSTIjaIKGBcI/HeTMB7IkU3OQ=",
+      "applyOnlineLink": "https://chayan.mponline.gov.in/Portal/Services/WCDR/links.aspx?langid=en-US&Post=226",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Directorate of Women and Child Development, Madhya Pradesh (WCD MP), Bhopal, has invited applications for 3125 posts in 2 roles under Advt No. SAP-2/2026/6230. The posts include Anganwadi Worker, Anganwadi Helper. The online application is open from 31 December 2026 to 11 January 2027. Advt No. SAP-2/2026/6230 gives the full conditions for each post, including anything not covered in the tables on this page. Read it before applying. The download ",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-30T07:27:04.000Z"
+    },
     {
       "id": "rss-rcm-bhavnagar-monitoring-evaluation-expert-recru",
       "slug": "rcm-bhavnagar-monitoring-evaluation-expert-recruitment-2026-apply-offline-freejobalert",
@@ -5969,6 +6290,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-9c15f027",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 10,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 10 open jobs (183 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
+      "executedAt": "2026-12-30T07:38:30.352Z"
+    },
+    {
       "id": "sync-2c449fa6",
       "runType": "scheduled_cron",
       "sourcesChecked": 7,
@@ -6279,27 +6613,14 @@
       "status": "success",
       "summary": "Verified 6 feeds: all 128 open jobs, admit cards, results & answer keys are up to date.",
       "executedAt": "2026-12-23T23:40:27.237Z"
-    },
-    {
-      "id": "sync-44dc473d",
-      "runType": "scheduled_cron",
-      "sourcesChecked": 6,
-      "jobsAdded": 4,
-      "admitCardsAdded": 0,
-      "resultsAdded": 0,
-      "answerKeysAdded": 0,
-      "expiredCleaned": 0,
-      "status": "success",
-      "summary": "Synced 6 feeds: added 4 open jobs (128 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
-      "executedAt": "2026-12-23T18:56:21.296Z"
     }
   ],
   "customFeedUrl": "https://raw.githubusercontent.com/niteshuday/sarkari-job-result/master/public/feeds/jobs.json",
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-30T00:07:48.034Z",
-    "nextRunAt": "2026-12-30T01:07:52.877Z",
+    "lastRunAt": "2026-12-30T07:38:30.352Z",
+    "nextRunAt": "2026-12-30T08:38:35.105Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
