@@ -1,15 +1,335 @@
 {
-  "generatedAt": "2026-12-30T07:38:35.105Z",
+  "generatedAt": "2026-12-30T15:48:06.512Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 183,
+    "jobs": 193,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 6
   },
   "expiredJobsCount": 42,
   "jobs": [
+    {
+      "id": "rss-aphc-stenographer-grade-iii-recruitment-2026-app",
+      "slug": "aphc-stenographer-grade-iii-recruitment-2026-apply-online-for-113-posts-freejobalert",
+      "title": "APHC Stenographer Grade III Recruitment 2026 – Apply Online for 113 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/06463E2B",
+      "applicationStartDate": "2026-12-30",
+      "lastDateToApply": "2027-02-08",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 113,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://aphc.gov.in/docs/notification_1798637524_0.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "High Court of Andhra Pradesh at Amaravati (APHC) has invited applications for 113 posts of Stenographer Grade - III under Advt No. 1/2026-RC. The online application is open from 18 January 2027 to 8 February 2027. Advt No. 1/2026-RC gives the full conditions for the post, including anything not covered in the tables on this page. Read it before applying. The download link is in the Important Links table below. This article is based on the officia",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-30T14:42:28.000Z"
+    },
+    {
+      "id": "rss-osssc-recruitment-2026-apply-online-for-1712-jun",
+      "slug": "osssc-recruitment-2026-apply-online-for-1712-junior-assistant-posts-freejobalert",
+      "title": "OSSSC Recruitment 2026 – Apply Online for 1712 Junior Assistant Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/04A13E40",
+      "applicationStartDate": "2026-12-30",
+      "lastDateToApply": "2027-02-18",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://www.osssc.gov.in/",
+      "applyOnlineLink": "#",
+      "category": "SSC Jobs",
+      "qualifications": [
+        "SSC Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The Odisha Sub-ordinate Staff Selection Commission (OSSSC) is filling 1712 District Cadre Group-C posts of Junior Assistant (JA) and Junior Assistant (Welfare) in various district establishments under different Departments of the Government of Odisha through the Combined Recruitment Examination (CRE)-2026. Applications are accepted online only on www.osssc.gov.in : online registration or re-registration is open from 18 January 2027 to 11 February",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-30T14:50:27.000Z"
+    },
+    {
+      "id": "rss-district-ayush-society-mahendergarh-yoga-instruc",
+      "slug": "district-ayush-society-mahendergarh-yoga-instructor-recruitment-2026-apply-offline-freejobalert",
+      "title": "District AYUSH Society Mahendergarh Yoga Instructor Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/8DDF095A",
+      "applicationStartDate": "2026-12-30",
+      "lastDateToApply": "2027-01-18",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s338913e1d6a7b94cb0f55994f679f5956/uploads/2026/12/17986295654286.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Four posts of Yoga Instructor (Part Time) (3 General and 1 BCA) are open under the scheme of NAM Programmes in the office of the District Ayurvedic Officer, Narnaul, on a purely contract basis. District AYUSH Society, Mahendergarh at Narnaul accepts the duly filled application form by hand or by Registered/Speed Post at Baba Khetanath Govt. Ayurvedic College & Hospital, Patikara (Narnaul), and it must be submitted by 18 January 2027, up to 05:00 ",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-30T14:50:45.000Z"
+    },
+    {
+      "id": "rss-aphc-record-assistant-recruitment-2026-apply-onl",
+      "slug": "aphc-record-assistant-recruitment-2026-apply-online-for-10-posts-freejobalert",
+      "title": "APHC Record Assistant Recruitment 2026 – Apply Online for 10 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/CF621847",
+      "applicationStartDate": "2026-12-30",
+      "lastDateToApply": "2027-02-08",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 10,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://aphc.gov.in/docs/notification_1798638099_0.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "High Court of Andhra Pradesh at Amaravati (APHC) has invited applications for 10 posts of Record Assistant under Advt No. 8/2026-RC. The online application is open from 18 January 2027 to 8 February 2027. Advt No. 8/2026-RC gives the full conditions for the post, including anything not covered in the tables on this page. Read it before applying. The download link is in the Important Links table below. This article is based on the official notific",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-30T14:51:00.000Z"
+    },
+    {
+      "id": "rss-aphc-process-server-recruitment-2026-apply-onlin",
+      "slug": "aphc-process-server-recruitment-2026-apply-online-for-213-posts-freejobalert",
+      "title": "APHC Process Server Recruitment 2026 – Apply Online for 213 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/759F97BB",
+      "applicationStartDate": "2026-12-30",
+      "lastDateToApply": "2027-02-08",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 213,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://aphc.gov.in/docs/notification_1798638119_0.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "High Court of Andhra Pradesh at Amaravati (APHC) has invited applications for 213 posts of Process Server under Advt No. 9/2026-RC. The online application is open from 18 January 2027 to 8 February 2027. Advt No. 9/2026-RC gives the full conditions for the post, including anything not covered in the tables on this page. Read it before applying. The download link is in the Important Links table below. This article is based on the official notifica",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-30T14:51:53.000Z"
+    },
+    {
+      "id": "rss-aphc-office-subordinate-recruitment-2026-apply-o",
+      "slug": "aphc-office-subordinate-recruitment-2026-apply-online-for-1063-posts-freejobalert",
+      "title": "APHC Office Subordinate Recruitment 2026 – Apply Online for 1063 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/84691A39",
+      "applicationStartDate": "2026-12-30",
+      "lastDateToApply": "2027-02-08",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 1063,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://aphc.gov.in/docs/notification_1798638137_0.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "High Court of Andhra Pradesh at Amaravati (APHC) has invited applications for 1063 posts of Office Subordinate under Advt No. 10/2026-RC. The online application is open from 18 January 2027 to 8 February 2027. Advt No. 10/2026-RC gives the full conditions for the post, including anything not covered in the tables on this page. Read it before applying. The download link is in the Important Links table below. This article is based on the official n",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-30T14:52:15.000Z"
+    },
+    {
+      "id": "rss-cdpo-recruitment-2026-apply-offline-for-11-angan",
+      "slug": "cdpo-recruitment-2026-apply-offline-for-11-anganwadi-worker-anganwadi-helper-posts-freejobalert",
+      "title": "CDPO Recruitment 2026 – Apply Offline for 11 Anganwadi Worker, Anganwadi Helper Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/2D2DDF21",
+      "applicationStartDate": "2026-12-30",
+      "lastDateToApply": "2026-12-31",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 11,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s3eb163727917cbba1eea208541a643e74/uploads/2026/12/17982775971645.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Women candidates living in the concerned wards can apply for 11 posts – 4 Sanginis (Anganwadi Workers) and 7 Sahayikas (Anganwadi Helpers) – in the Anganwadi Centres of Poshan Project Barnoti under the Office of the Child Development Project Officer, Government of Jammu and Kashmir (Advertisement Notice No.24 of 2026). Applications in the prescribed proforma (Annexure A) are accepted from 17 December 2026 until 31 December 2026 during office hour",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-30T15:01:13.000Z"
+    },
+    {
+      "id": "rss-wbprb-rifleman-recruitment-2026-apply-online-for",
+      "slug": "wbprb-rifleman-recruitment-2026-apply-online-for-985-posts-freejobalert",
+      "title": "WBPRB Rifleman Recruitment 2026 – Apply Online for 985 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/8F76E88B",
+      "applicationStartDate": "2026-12-30",
+      "lastDateToApply": "2027-01-31",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 985,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://prb.wb.gov.in/uploads/recruitment/179863425656807.pdf",
+      "applyOnlineLink": "#",
+      "category": "Police Jobs",
+      "qualifications": [
+        "Police Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The West Bengal Police Recruitment Board (WBPRB) is filling 985 posts of Rifleman in Eastern Frontier Rifles Battalions under West Bengal Police, open only to male candidates of Indian nationality from the Gorkha and Jharua (Meche, Kachari and Rabha) communities who have passed Madhyamik or equivalent. The age limit is 18 to 35 years as on 01.01.2026. Online applications run from 10.01.2027 (00:01 hrs.) to 31.01.2027 (23:59 hrs.) on prb.wb.gov.in",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-30T15:11:19.000Z"
+    },
+    {
+      "id": "rss-wbprb-constable-recruitment-2026-apply-online-fr",
+      "slug": "wbprb-constable-recruitment-2026-apply-online-freejobalert",
+      "title": "WBPRB Constable Recruitment 2026 – Apply Online",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/0F0A7081",
+      "applicationStartDate": "2026-12-30",
+      "lastDateToApply": "2027-02-15",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 1,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://prb.wb.gov.in/uploads/recruitment/179863406046034.pdf",
+      "applyOnlineLink": "#",
+      "category": "Police Jobs",
+      "qualifications": [
+        "Police Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The West Bengal Police Recruitment Board (WBPRB) is filling the post of Constable in West Bengal Police - 2026 (1 post counted, as the notice does not print a number), and the selection process is described as transparent and purely merit-based. Applicants must be 18 to 35 years old as on 01.01.2026, have passed Madhyamik or equivalent, and be able to speak, read and write Bengali. Online applications open on 15.01.2027 (00:01 hrs.) and close on ",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-30T15:20:39.000Z"
+    },
+    {
+      "id": "rss-sjhifm-recruitment-2026-apply-online-for-9-state",
+      "slug": "sjhifm-recruitment-2026-apply-online-for-9-state-programme-officer-team-lead-posts-freejobalert",
+      "title": "SJHIFM Recruitment 2026 – Apply Online for 9 State Programme Officer, Team Lead Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/79D05E8E",
+      "applicationStartDate": "2026-12-30",
+      "lastDateToApply": "2027-01-20",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 9,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdnbbsr.s3waas.gov.in/s38b4224068a41c5d37f5e2d54f3995089/uploads/2026/12/202612301984714208.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The Swarna Jayanti Haryana Institute for Fiscal Management (SJHIFM), Government of Haryana, Panchkula, has invited applications for 9 posts on deputation or contractual basis: 5 State Programme Officer and 4 Team Lead. The filled application form is to be emailed to [email protected] latest by 20 January 2027, and a hard copy must also be submitted to the Director General at IP-09, Sector-03, Panchkula (134109), Haryana. The official notification",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-30T15:20:50.000Z"
+    },
     {
       "id": "rss-kea-motor-vehicle-inspector-recruitment-2026-app",
       "slug": "kea-motor-vehicle-inspector-recruitment-2026-apply-online-for-70-posts-freejobalert",
@@ -6290,6 +6610,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-bed897e1",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 10,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 10 open jobs (193 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
+      "executedAt": "2026-12-30T15:47:59.705Z"
+    },
+    {
       "id": "sync-9c15f027",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -6600,27 +6933,14 @@
       "status": "success",
       "summary": "Synced 6 feeds: added 9 open jobs (137 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
       "executedAt": "2026-12-24T04:59:33.918Z"
-    },
-    {
-      "id": "sync-902d54e2",
-      "runType": "scheduled_cron",
-      "sourcesChecked": 6,
-      "jobsAdded": 0,
-      "admitCardsAdded": 0,
-      "resultsAdded": 0,
-      "answerKeysAdded": 0,
-      "expiredCleaned": 0,
-      "status": "success",
-      "summary": "Verified 6 feeds: all 128 open jobs, admit cards, results & answer keys are up to date.",
-      "executedAt": "2026-12-23T23:40:27.237Z"
     }
   ],
   "customFeedUrl": "https://raw.githubusercontent.com/niteshuday/sarkari-job-result/master/public/feeds/jobs.json",
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-30T07:38:30.352Z",
-    "nextRunAt": "2026-12-30T08:38:35.105Z",
+    "lastRunAt": "2026-12-30T15:47:59.705Z",
+    "nextRunAt": "2026-12-30T16:48:06.512Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
