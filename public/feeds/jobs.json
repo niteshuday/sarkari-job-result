@@ -1,15 +1,273 @@
 {
-  "generatedAt": "2026-12-31T10:14:42.578Z",
+  "generatedAt": "2026-12-31T18:25:36.678Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 203,
+    "jobs": 211,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 6
   },
   "expiredJobsCount": 48,
   "jobs": [
+    {
+      "id": "rss-dw-cw-eo-ananthapuramu-recruitment-2026-apply-of",
+      "slug": "dw-cw-eo-ananthapuramu-recruitment-2026-apply-offline-for-160-anganwadi-helper-anganwadi-worker-",
+      "title": "DW & CW & EO, Ananthapuramu Recruitment 2026 – Apply Offline for 160 Anganwadi Helper, Anganwadi Worker Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/4810E89C",
+      "applicationStartDate": "2026-12-31",
+      "lastDateToApply": "2027-01-08",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 160,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s333e8075e9970de0cfea955afd4644bb2/uploads/2026/12/17987161974291.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "District Women & Child Welfare & Empowerment Officer, Ananthapuramu (DW & CW & EO, Ananthapuramu), Andhra Pradesh, has invited applications for 160 posts in 2 roles under Advt No. 233226. The posts include Anganwadi Worker, Anganwadi Helper. Applications are to be sent offline and must reach the organisation by 8 January 2027. The official notification does not specify the application fee. Advt No. 233226 gives the full conditions for each post, ",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-31T14:20:30.000Z"
+    },
+    {
+      "id": "rss-hbch-mpmmcc-varanasi-genetic-counsellor-recruitm",
+      "slug": "hbch-mpmmcc-varanasi-genetic-counsellor-recruitment-2026-apply-online-freejobalert",
+      "title": "HBCH MPMMCC Varanasi Genetic Counsellor Recruitment 2026 – Apply Online",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/4C0D10D4",
+      "applicationStartDate": "2026-12-31",
+      "lastDateToApply": "2027-01-06",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2917",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Homi Bhabha Cancer Hospital & Mahamana Pandit Madan Mohan Malviya Cancer Centre, Varanasi (HBCH and MPMMCC) has one contract vacancy for a Genetic Counsellor at a consolidated remuneration of Rs. 50,000/- a month. The appointment is initially for six months. Applicants need an MSc/MTech or PhD in Life Sciences, Human Genetics, or Genetic Counselling and 1 year of full-time cancer genetic counselling experience; the age limit is 35 years. Apply on",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-31T14:20:46.000Z"
+    },
+    {
+      "id": "rss-uksssc-recruitment-2026-apply-online-for-297-ins",
+      "slug": "uksssc-recruitment-2026-apply-online-for-297-instructor-electrician-instructor-and-more-posts-fr",
+      "title": "UKSSSC Recruitment 2026 – Apply Online for 297 Instructor Electrician, Instructor and More Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/4E450DC0",
+      "applicationStartDate": "2026-12-31",
+      "lastDateToApply": "2027-02-11",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 297,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261231556416573.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Diploma Holders",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Uttarakhand Subordinate Service Selection Commission (UKSSSC), Dehradun, has invited applications for 297 posts in 45 roles under Advt No. 89/उ0अ0से0च0आ0/2026. The posts include Instructor Cosmetology (Diploma/Degree), Instructor Cosmetology (ITI/NAC), Instructor Carpenter (Diploma/Degree), Instructor Carpenter (ITI/NAC) and 41 more. The online application is open from 12 January 2027 to 11 February 2027. The official notification does not specif",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-31T14:50:38.000Z"
+    },
+    {
+      "id": "rss-crc-kozhikode-recruitment-2026-walkin-for-7-proj",
+      "slug": "crc-kozhikode-recruitment-2026-walkin-for-7-project-manager-physiotherapist-and-more-posts-freej",
+      "title": "CRC Kozhikode Recruitment 2026 – Walkin for 7 Project Manager, Physiotherapist and More Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/54DC441D",
+      "applicationStartDate": "2026-12-31",
+      "lastDateToApply": "2027-01-04",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 7,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdnbbsr.s3waas.gov.in/s3ab8aa05e782481f55fc1412a97e7ac34/uploads/2026/12/202612311474622204.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Diploma Holders"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The walk-in interview of the Composite Regional Centre for Skill Development, Rehabilitation & Empowerment of Persons with Disabilities (CRC Kozhikode) is on 12 January 2027 (Tuesday); candidates are asked to report at 10.00, and the notice prints the interview time as 11:00 A.M. The venue is CRC Kozhikode Campus, Golf Link Road, Chevayur P.O., Kozhikode, Kerala – 673 017. The centre, under the administrative control of NIEPMD, Chennai, invites a",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-31T15:00:39.000Z"
+    },
+    {
+      "id": "rss-cmo-auraiya-recruitment-2026-apply-offline-for-8",
+      "slug": "cmo-auraiya-recruitment-2026-apply-offline-for-8-mbbs-doctor-posts-freejobalert",
+      "title": "CMO Auraiya Recruitment 2026 – Apply Offline for 8 MBBS Doctor Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/E796B904",
+      "applicationStartDate": "2026-12-31",
+      "lastDateToApply": "2027-01-05",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 8,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s3f718499c1c8cef6730f9fd03c8125cab/uploads/2026/12/17987068228536.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Office of the Chief Medical Officer, Auraiya (CMO Auraiya), Uttar Pradesh, has invited applications for 8 posts in 4 roles under Advt No. मु0चि0अ0/मेडिकल ऑफीसर/संविदा-नियुक्ति/2026-27. The posts include MBBS Doctor (Telemedicine Programme), MBBS Doctor (NCD Clinic CHC (NPNCD)), MBBS Doctor (NUHM Programme Urban PHC), MBBS Doctor (NUHM Programme Urban AAM). Applications are to be sent offline and must reach the organisation by 5 January 2027. The ",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-31T15:10:40.000Z"
+    },
+    {
+      "id": "rss-wbpsc-sub-inspector-of-schools-recruitment-2026-",
+      "slug": "wbpsc-sub-inspector-of-schools-recruitment-2026-apply-online-for-296-posts-freejobalert",
+      "title": "WBPSC Sub-Inspector of Schools Recruitment 2026 – Apply Online for 296 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/4C068B4C",
+      "applicationStartDate": "2026-12-31",
+      "lastDateToApply": "2027-01-28",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 296,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://psc.wb.gov.in/Download?param1=Ad_20261231200815_Detailed_Advt_09-2026_SI_of_Schools.pdf&param2=advertisement",
+      "applyOnlineLink": "#",
+      "category": "Police Jobs",
+      "qualifications": [
+        "Police Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The Public Service Commission, West Bengal (WBPSC) will fill 296 posts of Sub-Inspector of Schools in the School Education Department, Government of West Bengal, on pay Level 14 (Rs. 39,900 - Rs. 1,02,800). Selection is through a Part-I written examination and a Part-II Personality Test. The age limit is not more than 41 years on 01.01.2026, and ability to read, write and speak Bengali is essential (not mandatory for candidates whose mother tongu",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-31T15:20:26.000Z"
+    },
+    {
+      "id": "rss-opsc-recruitment-2026-apply-online-for-187-odish",
+      "slug": "opsc-recruitment-2026-apply-online-for-187-odisha-administrative-service-odisha-police-service-a",
+      "title": "OPSC Recruitment 2026 – Apply Online for 187 Odisha Administrative Service, Odisha Police Service and More Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/EF2C2F0C",
+      "applicationStartDate": "2026-12-31",
+      "lastDateToApply": "2027-02-10",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 187,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://opsc.gov.in/wp-content/uploads/2026/12/172627_OCS26_Advt.pdf",
+      "applyOnlineLink": "#",
+      "category": "Police Jobs",
+      "qualifications": [
+        "Police Jobs",
+        "Diploma Holders",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Odisha Public Service Commission (OPSC), Kataka, has invited applications for 187 posts in 11 roles under Advt No. 17 OF 2026-27. The posts include Odisha Administrative Service, Group-A (Junior Branch), Odisha Finance Service, Group-A (Junior Branch), Odisha Police Service, Group-A (Junior Branch), Odisha Revenue Service, Group-B and 7 more. The online application is open from 18 January 2027 to 10 February 2027. Advt No. 17 OF 2026-27 gives the",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-31T15:30:43.000Z"
+    },
+    {
+      "id": "rss-bmc-part-time-dentist-recruitment-2026-apply-off",
+      "slug": "bmc-part-time-dentist-recruitment-2026-apply-offline-for-10-posts-freejobalert",
+      "title": "BMC Part-time Dentist Recruitment 2026 – Apply Offline for 10 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/80C7D316",
+      "applicationStartDate": "2026-12-31",
+      "lastDateToApply": "2027-01-15",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 10,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://www.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Chief%20Personnel%20Officer/Recruitment%20Notice/Part%20-Time%20Dentist%20Recruitment%20Advertisement%20dated%2030.12.2026.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Brihanmumbai Municipal Corporation (BMC), Maharashtra, has invited applications for 10 posts of Part-time Dentist under Advt No. 10688. Applications are to be sent offline and must reach the organisation by 15 January 2027. The official notification does not specify the application fee. Advt No. 10688 gives the full conditions for the post, including anything not covered in the tables on this page. Read it before applying. The download link is in",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-31T16:30:18.000Z"
+    },
     {
       "id": "rss-air-patna-recruitment-2026-apply-offline-for-2-c",
       "slug": "air-patna-recruitment-2026-apply-offline-for-2-casual-news-reader-and-translator-posts-freejobal",
@@ -6930,6 +7188,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-d4018a09",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 8,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 8 open jobs (211 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
+      "executedAt": "2026-12-31T18:25:30.721Z"
+    },
+    {
       "id": "sync-f0cfebd5",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -7240,27 +7511,14 @@
       "status": "success",
       "summary": "Synced 6 feeds: added 0 open jobs (147 total open), 0 admit cards, 0 results, 0 answer keys; archived 6 expired.",
       "executedAt": "2026-12-25T04:49:38.048Z"
-    },
-    {
-      "id": "sync-9413e87c",
-      "runType": "scheduled_cron",
-      "sourcesChecked": 7,
-      "jobsAdded": 3,
-      "admitCardsAdded": 0,
-      "resultsAdded": 0,
-      "answerKeysAdded": 0,
-      "expiredCleaned": 0,
-      "status": "success",
-      "summary": "Synced 7 feeds: added 3 open jobs (153 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
-      "executedAt": "2026-12-24T23:55:42.201Z"
     }
   ],
   "customFeedUrl": "https://raw.githubusercontent.com/niteshuday/sarkari-job-result/master/public/feeds/jobs.json",
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-31T10:14:36.391Z",
-    "nextRunAt": "2026-12-31T11:14:42.578Z",
+    "lastRunAt": "2026-12-31T18:25:30.721Z",
+    "nextRunAt": "2026-12-31T19:25:36.678Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
