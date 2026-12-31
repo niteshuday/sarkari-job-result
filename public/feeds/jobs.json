@@ -1,15 +1,239 @@
 {
-  "generatedAt": "2026-12-31T02:11:42.142Z",
+  "generatedAt": "2026-12-31T10:14:42.578Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 196,
+    "jobs": 203,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 6
   },
   "expiredJobsCount": 48,
   "jobs": [
+    {
+      "id": "rss-air-patna-recruitment-2026-apply-offline-for-2-c",
+      "slug": "air-patna-recruitment-2026-apply-offline-for-2-casual-news-reader-and-translator-posts-freejobal",
+      "title": "AIR Patna Recruitment 2026 – Apply Offline for 2 Casual News Reader and Translator Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/85870F3C",
+      "applicationStartDate": "2026-12-31",
+      "lastDateToApply": "2027-01-15",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://newsonair.gov.in/wp-content/uploads/2026/12/Application-1_merged.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Prasar Bharati (India's Public Service Broadcaster), Regional News Unit, Akashvani (All India Radio), Patna is forming a panel of Casual News Reader-cum-Translator (Aakasmik Samachar Vachak-cum-Anuvadak) for two languages, Bhojpuri and Urdu, on assignment basis. Only candidates living within Patna Municipal Corporation limits can apply, by registered post to the Deputy Director General (Engineering) cum Head of Station, Akashvani, Patna, PIN Code",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-31T09:00:54.000Z"
+    },
+    {
+      "id": "rss-mgpgids-consultant-cum-registrar-recruitment-202",
+      "slug": "mgpgids-consultant-cum-registrar-recruitment-2026-apply-offline-freejobalert",
+      "title": "MGPGIDS Consultant cum Registrar Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/E873D677",
+      "applicationStartDate": "2026-12-31",
+      "lastDateToApply": "2027-01-13",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://mgpgi.py.gov.in/sites/default/files/notrecregis.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Retired Senior Accounts Officers, Deputy Secretaries and Joint Secretaries (or equivalent) of the Govt. of Puducherry, with at least 3 years' experience in that capacity, can apply for one Consultant-cum-Registrar post on contract at the Mahatma Gandhi Postgraduate Institute of Dental Sciences (MGPGIDS), Govt. of Puducherry Instn., Puducherry. The initial engagement is 6 months, the remuneration is fixed under Finance Department, Puducherry guide",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-31T09:10:30.000Z"
+    },
+    {
+      "id": "rss-deputy-commissioner-bilaspur-kanungo-recruitment",
+      "slug": "deputy-commissioner-bilaspur-kanungo-recruitment-2026-apply-offline-freejobalert",
+      "title": "Deputy Commissioner Bilaspur Kanungo Recruitment 2026 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/520F6CD1",
+      "applicationStartDate": "2026-12-31",
+      "lastDateToApply": "2027-01-11",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s38d7d8ee069cb0cbbf816bbb65d56947e/uploads/2026/12/17986987943860.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Office of Deputy Commissioner, Bilaspur, District Bilaspur (HP) (Deputy Commissioner Bilaspur), Himachal Pradesh, has invited applications for the post of Kanungo under Advt No. BLS-SK-12(370)/2023-52620-35. Applications are to be sent offline and must reach the organisation by 11 January 2027. The official notification does not specify the application fee. Advt No. BLS-SK-12(370)/2023-52620-35 gives the full conditions for the post, including an",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-31T09:10:44.000Z"
+    },
+    {
+      "id": "rss-h-udd-chairperson-recruitment-2026-apply-online-",
+      "slug": "h-udd-chairperson-recruitment-2026-apply-online-freejobalert",
+      "title": "H&UDD Chairperson Recruitment 2026 – Apply Online",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/1C65550B",
+      "applicationStartDate": "2026-12-31",
+      "lastDateToApply": "2027-01-18",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://hudd.jk.gov.in/portal/assets/uploads/notifications/20261231072041_e9D0EROEOmYjWk0i9CJBXExf.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The official notification does not specify the age limit for applying, the application fee or the minimum educational qualification. A person who is, or has been, in the service of the State Government shall not be appointed as Chairperson unless that person has held the post of Additional Secretary to the Central Government or any equivalent post in the Central Government or State Government. The official notification does not specify the minimu",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-31T09:20:46.000Z"
+    },
+    {
+      "id": "rss-zp-latur-part-time-lady-attendant-recruitment-20",
+      "slug": "zp-latur-part-time-lady-attendant-recruitment-2026-apply-offline-for-35-posts-freejobalert",
+      "title": "ZP Latur Part Time Lady Attendant Recruitment 2026 – Apply Offline for 35 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/28F06359",
+      "applicationStartDate": "2026-12-31",
+      "lastDateToApply": "2027-01-15",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 35,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdnbbsr.s3waas.gov.in/s3b557b8d9acc4c2257c1e4a8766012ccc/uploads/2026/12/202612311451875853.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Zilla Parishad, Latur (ZP Latur), Maharashtra, has invited applications for 35 posts of Part Time Lady Attendant under Advt No. 01/2026. Applications are to be sent offline and must reach the organisation by 15 January 2027. The official notification does not specify the application fee. Advt No. 01/2026 gives the full conditions for the post, including anything not covered in the tables on this page. Read it before applying. The download link is",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-31T09:30:22.000Z"
+    },
+    {
+      "id": "rss-district-programme-officer-ambedkar-nagar-anganw",
+      "slug": "district-programme-officer-ambedkar-nagar-anganwadi-worker-recruitment-2026-apply-online-for-154",
+      "title": "District Programme Officer, Ambedkar Nagar Anganwadi Worker Recruitment 2026 – Apply Online for 154 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/08750AC1",
+      "applicationStartDate": "2026-12-31",
+      "lastDateToApply": "2026-12-31",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 154,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s3bd686fd640be98efaae0091fa301e613/uploads/2026/12/17986980625531.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Office of the District Programme Officer, Ambedkar Nagar, Uttar Pradesh, has invited applications for 154 posts of Anganwadi Worker under Advt No. C-1710/जि0का0आध0/आं0बा0चयन/2026-27. Applications are accepted online until 31 December 2026. The official notification does not specify the application fee. Advt No. C-1710/जि0का0आध0/आं0बा0चयन/2026-27 gives the full conditions for the post, including anything not covered in the tables on this page. Rea",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-31T09:30:30.000Z"
+    },
+    {
+      "id": "rss-zilla-parishad-latur-medical-officer-recruitment",
+      "slug": "zilla-parishad-latur-medical-officer-recruitment-2026-walkin-freejobalert",
+      "title": "Zilla Parishad Latur Medical Officer Recruitment 2026 – Walkin",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2026/EC89BFC5",
+      "applicationStartDate": "2026-12-31",
+      "lastDateToApply": "2027-01-14",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdnbbsr.s3waas.gov.in/s3b557b8d9acc4c2257c1e4a8766012ccc/uploads/2026/12/202612311010734773.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The Health Department (Arogya Vibhag), Zilla Parishad, Latur will hold a walk-in interview on 01 January 2027 at the Health Department, Zilla Parishad, Latur for the post of Contractual Medical Officer (Kantrati Vaidyakiya Adhikari) in Primary Health Centres. The posts are open to MBBS and BAMS qualification holders and will be filled purely on a temporary contract basis, full time, on a consolidated honorarium. Interested candidates must attend ",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2026-12-31T09:30:42.000Z"
+    },
     {
       "id": "rss-mppsc-assistant-director-gramodyog-recruitment-2",
       "slug": "mppsc-assistant-director-gramodyog-recruitment-2026-apply-online-freejobalert",
@@ -6706,6 +6930,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-f0cfebd5",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 7,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 7 open jobs (203 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
+      "executedAt": "2026-12-31T10:14:36.391Z"
+    },
+    {
       "id": "sync-c312ba07",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -7016,27 +7253,14 @@
       "status": "success",
       "summary": "Synced 7 feeds: added 3 open jobs (153 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
       "executedAt": "2026-12-24T23:55:42.201Z"
-    },
-    {
-      "id": "sync-f6326d5a",
-      "runType": "scheduled_cron",
-      "sourcesChecked": 6,
-      "jobsAdded": 7,
-      "admitCardsAdded": 0,
-      "resultsAdded": 0,
-      "answerKeysAdded": 0,
-      "expiredCleaned": 0,
-      "status": "success",
-      "summary": "Synced 6 feeds: added 7 open jobs (150 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
-      "executedAt": "2026-12-24T19:24:55.678Z"
     }
   ],
   "customFeedUrl": "https://raw.githubusercontent.com/niteshuday/sarkari-job-result/master/public/feeds/jobs.json",
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2026-12-31T02:11:36.985Z",
-    "nextRunAt": "2026-12-31T03:11:42.142Z",
+    "lastRunAt": "2026-12-31T10:14:36.391Z",
+    "nextRunAt": "2026-12-31T11:14:42.578Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
