@@ -1,15 +1,112 @@
 {
-  "generatedAt": "2027-01-01T15:37:17.609Z",
+  "generatedAt": "2027-01-01T21:58:18.057Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 190,
+    "jobs": 193,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 6
   },
   "expiredJobsCount": 83,
   "jobs": [
+    {
+      "id": "rss-gkk-recruitment-2027-apply-offline-for-8-peon-zo",
+      "slug": "gkk-recruitment-2027-apply-offline-for-8-peon-zonal-assistant-and-more-posts-freejobalert",
+      "title": "GKK Recruitment 2027 – Apply Offline for 8 Peon, Zonal Assistant and More Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2027/BE857868",
+      "applicationStartDate": "2027-01-01",
+      "lastDateToApply": "2027-01-20",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 8,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://master-dopt.digifootprint.gov.in/static/uploads/2027/01/a0f0f73bb1716fc8eda541b0df747d3c.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Diploma Holders",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Grih Kalyan Kendra (HQ) (GKK), New Delhi, Delhi, has invited applications for 8 posts in 8 roles under Advt No. 08/02/2023-GKK-1559. The posts include Nursery Teacher, Day Care Attendant (Nursery), Day Care Teacher for Creche, Day Care Attendants (Creche) and 4 more. Applications are to be sent offline and must reach the organisation by 20 January 2027. The official notification does not specify the application fee. Advt No. 08/02/2023-GKK-1559 g",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2027-01-01T15:50:40.000Z"
+    },
+    {
+      "id": "rss-nam-medical-officer-recruitment-2027-apply-onlin",
+      "slug": "nam-medical-officer-recruitment-2027-apply-online-freejobalert",
+      "title": "NAM Medical Officer Recruitment 2027 – Apply Online",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2027/79514AD6",
+      "applicationStartDate": "2027-01-01",
+      "lastDateToApply": "2027-01-15",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://www.nam.kerala.gov.in/images/careers/1798800877682.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The Office of the National AYUSH Mission (NAM), Thiruvananthapuram, is recruiting a Medical Officer (Unani) on contract basis at a consolidated pay of 35,700/-. Applicants need a BUMS degree and TCMC/Kerala State Medical Council registration, and must be at most 40 years old as on 01-12-2026. Applications are to be submitted online at https://careers.nam.kerala.gov.in by 15 January 2027 (Advertisement No. NAM/1277/2026-A1, dated 01-01-2027). The ",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2027-01-01T16:20:30.000Z"
+    },
+    {
+      "id": "rss-innovsource-technician-cssd-recruitment-2026-wal",
+      "slug": "innovsource-technician-cssd-recruitment-2026-walkin-freejobalert",
+      "title": "Innovsource Technician (CSSD) Recruitment 2026 – Walkin",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2027/D9E02F1E",
+      "applicationStartDate": "2027-01-01",
+      "lastDateToApply": "2027-01-20",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 2,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://tmc.gov.in/postmaster/ViewFile.aspx?FileId=LvktJPW6Y9bCQrhC96ifpg==",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The walk-in interview for Technician (CSSD) will be held on 11 January 2027, with reporting between 09:30 A.M and 10:30 A.M at the HRD Department, first floor, Homi Bhabha Cancer Hospital Research Centre, Visakhapatnam. There are 2 posts at a consolidated salary of Rs. 24,260 per month. The posts are filled through M/s Innovsource Services Pvt. Ltd. (Advt. No. OS/VIZAG/26/44, dated 31.12.2026) for deployment at Homi Bhabha Cancer Hospital & Resea",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2027-01-01T16:20:38.000Z"
+    },
     {
       "id": "rss-district-health-society-nabarangapur-recruitment",
       "slug": "district-health-society-nabarangapur-recruitment-2027-walkin-for-5-nutritionist-clinical-psychol",
@@ -6515,6 +6612,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-fac24dd2",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 3,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 3 open jobs (193 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
+      "executedAt": "2027-01-01T21:58:13.282Z"
+    },
+    {
       "id": "sync-5545833b",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -6825,27 +6935,14 @@
       "status": "success",
       "summary": "Synced 6 feeds: added 1 open jobs (151 total open), 0 admit cards, 0 results, 0 answer keys; archived 2 expired.",
       "executedAt": "2026-12-26T04:44:52.302Z"
-    },
-    {
-      "id": "sync-218d78c7",
-      "runType": "scheduled_cron",
-      "sourcesChecked": 6,
-      "jobsAdded": 1,
-      "admitCardsAdded": 0,
-      "resultsAdded": 0,
-      "answerKeysAdded": 0,
-      "expiredCleaned": 0,
-      "status": "success",
-      "summary": "Synced 6 feeds: added 1 open jobs (152 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
-      "executedAt": "2026-12-25T23:19:26.193Z"
     }
   ],
   "customFeedUrl": "https://raw.githubusercontent.com/niteshuday/sarkari-job-result/master/public/feeds/jobs.json",
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2027-01-01T15:37:11.666Z",
-    "nextRunAt": "2027-01-01T16:37:17.609Z",
+    "lastRunAt": "2027-01-01T21:58:13.282Z",
+    "nextRunAt": "2027-01-01T22:58:18.057Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
