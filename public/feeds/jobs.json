@@ -1,15 +1,239 @@
 {
-  "generatedAt": "2027-01-02T02:33:42.303Z",
+  "generatedAt": "2027-01-02T09:55:50.951Z",
   "portal": "Bharat Sarkari Jobs Portal",
   "adminCredentialHash": "pbkdf2_sha256$120000$7525de87c97dce236942a075678c0640$fb5edc0876d4fc0db2306952e6fc58920809b36a8f5c4faabf4209c0d6a3be3a",
   "counts": {
-    "jobs": 188,
+    "jobs": 195,
     "admitCards": 7,
     "results": 7,
     "answerKeys": 6
   },
   "expiredJobsCount": 88,
   "jobs": [
+    {
+      "id": "rss-upsssc-assistant-deputy-controller-recruitment-2",
+      "slug": "upsssc-assistant-deputy-controller-recruitment-2027-apply-online-for-105-posts-freejobalert",
+      "title": "UPSSSC Assistant Deputy Controller Recruitment 2027 – Apply Online for 105 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2027/CDA77D69",
+      "applicationStartDate": "2027-01-02",
+      "lastDateToApply": "2027-02-05",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 105,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://upsssc.gov.in/ViewPdf.aspx?ropTJRYN83gVoPTV+148LjPqsrs45NedcnQ+dPA1aTA=",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The Uttar Pradesh Subordinate Services Selection Commission, Lucknow (उत्तर प्रदेश अधीनस्थ सेवा चयन आयोग, लखनऊ) is filling 105 posts of Assistant Deputy Controller (सहायक उप नियंत्रक) (Ordinary Pay Scale) by direct recruitment under Advertisement No. 01-परीक्षा/2027. Selection is through a written main examination followed by a qualifying physical measurement test, and only candidates who appeared in the Preliminary Eligibility Test (PET)-2025 or",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2027-01-02T06:53:06.000Z"
+    },
+    {
+      "id": "rss-ordnance-factory-khamari-tenure-based-dbw-recrui",
+      "slug": "ordnance-factory-khamari-tenure-based-dbw-recruitment-2026-apply-offline-for-54-posts-freejobale",
+      "title": "Ordnance Factory Khamari Tenure Based DBW Recruitment 2026 – Apply Offline for 54 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2027/C519F30F",
+      "applicationStartDate": "2027-01-02",
+      "lastDateToApply": "2027-01-31",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 54,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://ddpdoo.gov.in/storage/document/6b1bea29effbc.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Diploma Holders"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Ordnance Factory Khamari, Jabalpur, Madhya Pradesh, has invited applications for 54 posts of Tenure Based DBW (Danger Building Worker) under Advt No. OFK/GA(RC)/004/TB-DBW(7th Batch). Applications are to be sent offline and must reach the organisation by 01-01- 2027. The official notification does not specify the application fee. Advt No. OFK/GA(RC)/004/TB-DBW(7th Batch) gives the full conditions for the post, including anything not covered in th",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2027-01-02T07:23:44.000Z"
+    },
+    {
+      "id": "rss-gtdc-lower-division-clerk-recruitment-2027-apply",
+      "slug": "gtdc-lower-division-clerk-recruitment-2027-apply-offline-for-10-posts-freejobalert",
+      "title": "GTDC Lower Division Clerk Recruitment 2027 – Apply Offline for 10 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2027/1EB1C31B",
+      "applicationStartDate": "2027-01-02",
+      "lastDateToApply": "2027-01-09",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 10,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://www.goa.gov.in/wp-content/uploads/2027/01/Goa-Tourism-Development-Corporation-Ltd02012027.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "Goa Tourism Development Corporation Ltd. (GTDC), a Government of Goa Undertaking, is filling 10 regular Lower Division Clerk (LDC) vacancies at Pay Matrix Level 2 (5200-20200). Applications go on paper to the Managing Director, GTDC, Paryatan Bhavan, Panaji, by hand delivery, registered post or speed post, and must reach the Corporation on or before 9 January 2027, up to 5.00 p.m. The official notification does not specify the application fee. GT",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2027-01-02T07:30:32.000Z"
+    },
+    {
+      "id": "rss-dlsa-karwar-para-legal-volunteers-recruitment-20",
+      "slug": "dlsa-karwar-para-legal-volunteers-recruitment-2026-apply-offline-for-100-posts-freejobalert",
+      "title": "DLSA Karwar Para Legal Volunteers Recruitment 2026 – Apply Offline for 100 Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2027/0F38711E",
+      "applicationStartDate": "2027-01-02",
+      "lastDateToApply": "2027-01-31",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 100,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdnbbsr.s3waas.gov.in/s3ec01e5522f7ac7cd76f19b396595c9c2/uploads/2027/01/2027010267.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The official notification does not specify the age limit or the application fee. Applications for the DLSA Karwar Para Legal Volunteer posts must reach the DLSA Chairman before 5.00 PM on 12 January 2027; the notice itself is dated 23 December 2026. Candidates should check the official notification for the full eligibility wording for the post. The notice does not name the mode of sending (post or by hand). For queries, the office phone number is",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2027-01-02T08:00:32.000Z"
+    },
+    {
+      "id": "rss-district-health-society-tirupathur-yoga-and-natu",
+      "slug": "district-health-society-tirupathur-yoga-and-naturopathy-medical-consultant-recruitment-2027-appl",
+      "title": "District Health Society, Tirupathur Yoga and Naturopathy Medical Consultant Recruitment 2027 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2027/496F77BE",
+      "applicationStartDate": "2027-01-02",
+      "lastDateToApply": "2027-01-11",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 1,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s37f6ffaa6bb0b408017b62254211691b5/uploads/2027/01/17988671833951.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Graduates"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "District Health Society, Tirupathur District has invited applications for 1 post of Yoga and Naturopathy Medical Consultant (subject to change) on contract basis / purely temporary in nature, at Rs.40,000 a month. The post is under the RBSK Ayurvedha scheme in the Government Community Health Centre, Alangayam. Filled application forms with self-attested photocopies of documents must reach the District Health Office, Tirupathur by post or in perso",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2027-01-02T08:40:43.000Z"
+    },
+    {
+      "id": "rss-dhs-tirupathur-yoga-and-naturopathy-consultant-r",
+      "slug": "dhs-tirupathur-yoga-and-naturopathy-consultant-recruitment-2027-apply-offline-freejobalert",
+      "title": "DHS Tirupathur Yoga and Naturopathy Consultant Recruitment 2027 – Apply Offline",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2027/D6A2D8B2",
+      "applicationStartDate": "2027-01-02",
+      "lastDateToApply": "2027-01-11",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 0,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://cdn.s3waas.gov.in/s37f6ffaa6bb0b408017b62254211691b5/uploads/2027/01/17988671829619.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "One Yoga and Naturopathy Consultant (Yoga Matrum Iyarkai Maruthuva Aalosagar) post is vacant at the Alangayam Block Community Health Centre under the RBSK Ayurveda wing, on a purely temporary contract up to 31 March 2027 at a consolidated Rs. 40,000 a month. The Health and Family Welfare Department (Maruthuvam Matrum Makkal Nalvazhvu Thurai), Tirupathur District, is filling it through the District Health Society (DHS). Applications are accepted i",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2027-01-02T08:40:52.000Z"
+    },
+    {
+      "id": "rss-mamc-recruitment-2027-walkin-for-3-laboratory-te",
+      "slug": "mamc-recruitment-2027-walkin-for-3-laboratory-technician-scientist-c-and-more-posts-freejobalert",
+      "title": "MAMC Recruitment 2027 – Walkin for 3 Laboratory Technician, Scientist-C and More Posts",
+      "departmentName": "FreeJobAlert Govt Jobs",
+      "advtNumber": "FEED/2027/167380DB",
+      "applicationStartDate": "2027-01-02",
+      "lastDateToApply": "2027-01-07",
+      "examDate": "As per Official Notice",
+      "salaryDetails": "As per Government Pay Matrix",
+      "totalVacancies": 3,
+      "jobLocation": "All India",
+      "state": "All India",
+      "officialNotificationPdf": "https://mamc.delhi.gov.in/sites/default/files/mamc/circulars-orders/404.pdf",
+      "applyOnlineLink": "#",
+      "category": "State Government Jobs",
+      "qualifications": [
+        "State Government Jobs",
+        "Engineers"
+      ],
+      "ageLimit": {
+        "minAge": 18,
+        "maxAge": 30,
+        "relaxationScSt": "5 Years",
+        "relaxationObc": "3 Years",
+        "relaxationPwd": "10 Years (As per Government Rules)"
+      },
+      "shortDescription": "The walk-in interview is on 20 January 2027 at 9.30 am in room no 323, 3rd floor Pathology Block, Dept. of Community Medicine, MAMC, New Delhi, and applications received till 9.40 am that day will be considered. The Office of the Centre for Occupational and Environmental Health, Maulana Azad Medical College, Bahadhur Shah Zafar Marg, New Delhi - 110002, is filling one post each of Scientist-C (Non-Medical), Project Consultant and Laboratory Techn",
+      "sourcePortal": "FreeJobAlert Govt Jobs Live RSS",
+      "isTrending": false,
+      "createdAt": "2027-01-02T08:50:20.000Z"
+    },
     {
       "id": "rss-gkk-recruitment-2027-apply-offline-for-8-peon-zo",
       "slug": "gkk-recruitment-2027-apply-offline-for-8-peon-zonal-assistant-and-more-posts-freejobalert",
@@ -6452,6 +6676,19 @@
   ],
   "syncLogs": [
     {
+      "id": "sync-229b15f9",
+      "runType": "scheduled_cron",
+      "sourcesChecked": 6,
+      "jobsAdded": 7,
+      "admitCardsAdded": 0,
+      "resultsAdded": 0,
+      "answerKeysAdded": 0,
+      "expiredCleaned": 0,
+      "status": "success",
+      "summary": "Synced 6 feeds: added 7 open jobs (195 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
+      "executedAt": "2027-01-02T09:55:43.943Z"
+    },
+    {
       "id": "sync-adb976e9",
       "runType": "scheduled_cron",
       "sourcesChecked": 6,
@@ -6762,27 +6999,14 @@
       "status": "success",
       "summary": "Synced 6 feeds: added 4 open jobs (157 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
       "executedAt": "2026-12-26T17:22:54.896Z"
-    },
-    {
-      "id": "sync-c5601edf",
-      "runType": "scheduled_cron",
-      "sourcesChecked": 6,
-      "jobsAdded": 2,
-      "admitCardsAdded": 0,
-      "resultsAdded": 0,
-      "answerKeysAdded": 0,
-      "expiredCleaned": 0,
-      "status": "success",
-      "summary": "Synced 6 feeds: added 2 open jobs (153 total open), 0 admit cards, 0 results, 0 answer keys; archived 0 expired.",
-      "executedAt": "2026-12-26T11:27:18.439Z"
     }
   ],
   "customFeedUrl": "https://raw.githubusercontent.com/niteshuday/sarkari-job-result/master/public/feeds/jobs.json",
   "cronStatus": {
     "enabled": true,
     "intervalHours": 1,
-    "lastRunAt": "2027-01-02T02:33:37.960Z",
-    "nextRunAt": "2027-01-02T03:33:42.303Z",
+    "lastRunAt": "2027-01-02T09:55:43.943Z",
+    "nextRunAt": "2027-01-02T10:55:50.951Z",
     "feedSources": [
       {
         "id": "feed-github-repo",
